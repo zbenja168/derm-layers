@@ -134,7 +134,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Mechanic's hands (antisynthetase syndrome)",
@@ -153,7 +154,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Hyperkeratosis",
@@ -172,7 +174,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Munro microabscess",
@@ -191,7 +194,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Parakeratosis",
@@ -210,7 +214,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Pustule",
@@ -231,7 +236,8 @@
    "bands": [
     "corneum",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Scale (hyperkeratosis)",
@@ -250,7 +256,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Vesicle / bulla",
@@ -271,7 +278,8 @@
    "bands": [
     "corneum",
     "dej"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Cutaneous candidiasis",
@@ -290,7 +298,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Pityriasis (tinea) versicolor",
@@ -309,7 +318,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Tinea corporis / faciei",
@@ -328,7 +338,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Tinea cruris / pedis / manuum",
@@ -347,7 +358,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Tinea nigra",
@@ -366,7 +378,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Bullous impetigo",
@@ -387,7 +400,8 @@
    "bands": [
     "corneum",
     "granulosum"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Burrow (scabies)",
@@ -406,7 +420,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Crusted scabies",
@@ -425,7 +440,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Scabies",
@@ -444,7 +460,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Asteatotic eczema",
@@ -463,7 +480,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Atopic dermatitis",
@@ -486,7 +504,8 @@
     "corneum",
     "fullepi",
     "papillary"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Irritant contact dermatitis",
@@ -505,7 +524,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Generalized pustular psoriasis (von Zumbusch)",
@@ -525,7 +545,8 @@
    "band": "corneum",
    "bands": [
     "corneum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Guttate psoriasis",
@@ -546,7 +567,8 @@
    "bands": [
     "corneum",
     "spinosum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Inverse psoriasis",
@@ -567,7 +589,8 @@
    "bands": [
     "corneum",
     "spinosum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Plaque psoriasis",
@@ -594,7 +617,8 @@
     "spinosum",
     "papillary",
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Stratum lucidum",
@@ -613,7 +637,8 @@
    "band": "lucidum",
    "bands": [
     "lucidum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Thick vs thin skin",
@@ -634,7 +659,8 @@
    "bands": [
     "corneum",
     "lucidum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Stratum granulosum",
@@ -653,7 +679,8 @@
    "band": "granulosum",
    "bands": [
     "granulosum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Pemphigus foliaceus",
@@ -674,7 +701,8 @@
    "bands": [
     "corneum",
     "granulosum"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Breslow thickness",
@@ -695,7 +723,8 @@
    "bands": [
     "granulosum",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Hypogranulosis (absent stratum granulosum)",
@@ -714,7 +743,8 @@
    "band": "granulosum",
    "bands": [
     "granulosum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Acrodermatitis enteropathica",
@@ -737,7 +767,8 @@
     "corneum",
     "granulosum",
     "spinosum"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Langerhans cells",
@@ -758,7 +789,8 @@
    "bands": [
     "spinosum",
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Stratum spinosum",
@@ -777,7 +809,8 @@
    "band": "spinosum",
    "bands": [
     "spinosum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Pemphigus vulgaris",
@@ -797,7 +830,8 @@
    "band": "spinosum",
    "bands": [
     "spinosum"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Acantholysis",
@@ -816,7 +850,8 @@
    "band": "spinosum",
    "bands": [
     "spinosum"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Acanthosis",
@@ -837,7 +872,8 @@
    "bands": [
     "spinosum",
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Elongated rete pegs",
@@ -858,7 +894,8 @@
    "bands": [
     "spinosum",
     "papillary"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Pautrier microabscess",
@@ -877,7 +914,8 @@
    "band": "spinosum",
    "bands": [
     "spinosum"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Spongiosis",
@@ -898,7 +936,8 @@
    "bands": [
     "spinosum",
     "fullepi"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Subepidermal vs intraepidermal blister (Nikolsky sign)",
@@ -919,7 +958,8 @@
    "bands": [
     "spinosum",
     "dej"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Cutaneous larva migrans",
@@ -940,7 +980,8 @@
    "bands": [
     "spinosum",
     "basale"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Allergic contact dermatitis",
@@ -962,7 +1003,8 @@
    "bands": [
     "spinosum",
     "papillary"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Dyshidrotic eczema (pompholyx)",
@@ -983,7 +1025,8 @@
    "bands": [
     "corneum",
     "spinosum"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Pityriasis rosea",
@@ -1006,7 +1049,8 @@
     "corneum",
     "spinosum",
     "papillary"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Epidermal turnover",
@@ -1027,7 +1071,8 @@
    "bands": [
     "corneum",
     "basale"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Melanocytes",
@@ -1047,7 +1092,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Merkel cells / Merkel disc",
@@ -1069,7 +1115,8 @@
    "bands": [
     "basale",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Stratum basale",
@@ -1088,7 +1135,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Acute cutaneous lupus (malar rash)",
@@ -1109,7 +1157,8 @@
    "bands": [
     "basale",
     "dej"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Dermatomyositis (heliotrope, Gottron papules, shawl sign)",
@@ -1130,7 +1179,8 @@
    "bands": [
     "basale",
     "dej"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Discoid (chronic cutaneous) lupus",
@@ -1155,7 +1205,8 @@
     "dej",
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Neonatal lupus (skin)",
@@ -1176,7 +1227,8 @@
    "bands": [
     "basale",
     "dej"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Subacute cutaneous lupus (SCLE)",
@@ -1197,7 +1249,8 @@
    "bands": [
     "basale",
     "dej"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Epidermolysis bullosa simplex",
@@ -1216,7 +1269,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Epidermotropism",
@@ -1237,7 +1291,8 @@
    "bands": [
     "spinosum",
     "basale"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Halo nevus",
@@ -1258,7 +1313,8 @@
    "bands": [
     "basale",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Acral lentiginous melanoma",
@@ -1278,7 +1334,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Actinic keratosis (incl. actinic cheilitis)",
@@ -1299,7 +1356,8 @@
    "bands": [
     "spinosum",
     "basale"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Basal cell carcinoma (classic histology)",
@@ -1320,7 +1378,8 @@
    "bands": [
     "basale",
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Gorlin syndrome (nevoid BCC syndrome)",
@@ -1341,7 +1400,8 @@
    "bands": [
     "basale",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Lentigo maligna (melanoma in situ)",
@@ -1361,7 +1421,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Lentigo maligna melanoma",
@@ -1382,7 +1443,8 @@
    "bands": [
     "basale",
     "papillary"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Melanoma in situ",
@@ -1403,7 +1465,8 @@
    "bands": [
     "basale",
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Merkel cell carcinoma",
@@ -1424,7 +1487,8 @@
    "bands": [
     "basale",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Superficial BCC",
@@ -1445,7 +1509,8 @@
    "bands": [
     "basale",
     "papillary"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Superficial spreading melanoma",
@@ -1468,7 +1533,8 @@
     "basale",
     "fullepi",
     "papillary"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Poikiloderma of Civatte",
@@ -1489,7 +1555,8 @@
    "bands": [
     "basale",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Addison disease hyperpigmentation",
@@ -1508,7 +1575,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Albinism (oculocutaneous)",
@@ -1527,7 +1595,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Cafe-au-lait macules",
@@ -1547,7 +1616,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Freckle (ephelis)",
@@ -1567,7 +1637,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Melasma",
@@ -1587,7 +1658,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Piebaldism",
@@ -1606,7 +1678,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Simple lentigo",
@@ -1626,7 +1699,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Solar lentigo",
@@ -1646,7 +1720,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Tanning",
@@ -1666,7 +1741,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Vitiligo",
@@ -1685,7 +1761,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Vitiligo (trichrome)",
@@ -1704,7 +1781,8 @@
    "band": "basale",
    "bands": [
     "basale"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Keratinocytes (immune role)",
@@ -1723,7 +1801,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Vitamin D synthesis",
@@ -1742,7 +1821,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Lichen sclerosus et atrophicus",
@@ -1763,7 +1843,8 @@
    "bands": [
     "fullepi",
     "papillary"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Stevens-Johnson syndrome",
@@ -1784,7 +1865,8 @@
    "bands": [
     "fullepi",
     "dej"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Toxic epidermal necrolysis",
@@ -1805,7 +1887,8 @@
    "bands": [
     "fullepi",
     "dej"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Atrophy",
@@ -1828,7 +1911,8 @@
     "fullepi",
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Clark level 1",
@@ -1847,7 +1931,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Cryosurgery effect",
@@ -1866,7 +1951,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Erosion",
@@ -1885,7 +1971,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Excoriation",
@@ -1904,7 +1991,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Fissure",
@@ -1925,7 +2013,8 @@
    "bands": [
     "fullepi",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Lichenification",
@@ -1946,7 +2035,8 @@
    "bands": [
     "corneum",
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Pagetoid spread",
@@ -1965,7 +2055,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Ulcer",
@@ -1986,7 +2077,8 @@
    "bands": [
     "fullepi",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Nummular eczema",
@@ -2005,7 +2097,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Prurigo nodularis",
@@ -2027,7 +2120,8 @@
    "bands": [
     "fullepi",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Seborrheic dermatitis",
@@ -2049,7 +2143,8 @@
    "bands": [
     "fullepi",
     "adnexa"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Acrochordon (skin tag)",
@@ -2070,7 +2165,8 @@
    "bands": [
     "fullepi",
     "papillary"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Seborrheic keratosis (incl. DPN)",
@@ -2091,7 +2187,8 @@
    "bands": [
     "corneum",
     "fullepi"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Actinic (solar) keratosis",
@@ -2110,7 +2207,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Bowen disease (SCC in situ)",
@@ -2129,7 +2227,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Invasive squamous cell carcinoma",
@@ -2151,7 +2250,8 @@
    "bands": [
     "fullepi",
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Keratoacanthoma",
@@ -2172,7 +2272,8 @@
    "bands": [
     "fullepi",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "UV-induced skin cancer (BCC, SCC, melanoma)",
@@ -2193,7 +2294,8 @@
    "bands": [
     "basale",
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Erythrodermic psoriasis",
@@ -2214,7 +2316,8 @@
    "bands": [
     "fullepi",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Drug photoallergy",
@@ -2235,7 +2338,8 @@
    "bands": [
     "fullepi",
     "papillary"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Drug phototoxicity",
@@ -2254,7 +2358,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Sunburn",
@@ -2273,7 +2378,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Xeroderma pigmentosum",
@@ -2294,7 +2400,8 @@
    "bands": [
     "basale",
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Acanthosis nigricans",
@@ -2315,7 +2422,8 @@
    "bands": [
     "spinosum",
     "fullepi"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Pityriasis alba",
@@ -2336,7 +2444,8 @@
    "bands": [
     "corneum",
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Post-inflammatory hyperpigmentation",
@@ -2355,7 +2464,8 @@
    "band": "fullepi",
    "bands": [
     "fullepi"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Bullous pemphigoid",
@@ -2375,7 +2485,8 @@
    "band": "dej",
    "bands": [
     "dej"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Dystrophic epidermolysis bullosa",
@@ -2397,7 +2508,8 @@
    "bands": [
     "dej",
     "papillary"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Epidermolysis bullosa acquisita",
@@ -2417,7 +2529,8 @@
    "band": "dej",
    "bands": [
     "dej"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Junctional epidermolysis bullosa",
@@ -2437,7 +2550,8 @@
    "band": "dej",
    "bands": [
     "dej"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Linear IgA bullous dermatosis",
@@ -2457,7 +2571,8 @@
    "band": "dej",
    "bands": [
     "dej"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Lichenoid (interface) reaction",
@@ -2478,7 +2593,8 @@
    "bands": [
     "basale",
     "dej"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Fixed drug eruption",
@@ -2501,7 +2617,8 @@
     "basale",
     "dej",
     "papillary"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Atypical (dysplastic/Clark) nevus",
@@ -2522,7 +2639,8 @@
    "bands": [
     "dej",
     "papillary"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Compound nevus",
@@ -2543,7 +2661,8 @@
    "bands": [
     "dej",
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Congenital melanocytic nevus",
@@ -2566,7 +2685,8 @@
     "dej",
     "reticular",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Junctional nevus",
@@ -2587,7 +2707,8 @@
    "bands": [
     "basale",
     "dej"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Lichen planus",
@@ -2610,7 +2731,8 @@
     "basale",
     "dej",
     "papillary"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Lichen striatus",
@@ -2631,7 +2753,8 @@
    "bands": [
     "basale",
     "dej"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Lichenoid drug eruption",
@@ -2652,7 +2775,8 @@
    "bands": [
     "basale",
     "dej"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Porphyria cutanea tarda",
@@ -2672,7 +2796,8 @@
    "band": "dej",
    "bands": [
     "dej"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Pseudoporphyria",
@@ -2692,7 +2817,8 @@
    "band": "dej",
    "bands": [
     "dej"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Meissner corpuscle",
@@ -2713,7 +2839,8 @@
    "bands": [
     "papillary",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Papillary dermis",
@@ -2732,7 +2859,8 @@
    "band": "papillary",
    "bands": [
     "papillary"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Dermatitis herpetiformis",
@@ -2754,7 +2882,8 @@
    "bands": [
     "dej",
     "papillary"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Milia",
@@ -2773,7 +2902,8 @@
    "band": "papillary",
    "bands": [
     "papillary"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Clark level 2",
@@ -2792,7 +2922,8 @@
    "band": "papillary",
    "bands": [
     "papillary"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Clark level 3",
@@ -2811,7 +2942,8 @@
    "band": "papillary",
    "bands": [
     "papillary"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Suprapapillary thinning / dilated papillary capillaries (Auspitz sign)",
@@ -2832,7 +2964,8 @@
    "bands": [
     "papillary",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "DRESS syndrome",
@@ -2853,7 +2986,8 @@
    "bands": [
     "papillary",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Granuloma annulare",
@@ -2874,7 +3008,8 @@
    "bands": [
     "papillary",
     "reticular"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Simple (morbilliform) drug eruption",
@@ -2895,7 +3030,8 @@
    "bands": [
     "papillary",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Mycosis fungoides, patch stage",
@@ -2918,7 +3054,8 @@
     "spinosum",
     "basale",
     "papillary"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Nodular melanoma",
@@ -2939,7 +3076,8 @@
    "bands": [
     "papillary",
     "reticular"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Wheal (urticaria)",
@@ -2960,7 +3098,8 @@
    "bands": [
     "papillary",
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Pacinian corpuscle",
@@ -2981,7 +3120,8 @@
    "bands": [
     "reticular",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Reticular dermis",
@@ -3000,7 +3140,8 @@
    "band": "reticular",
    "bands": [
     "reticular"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Ruffini ending",
@@ -3021,7 +3162,8 @@
    "bands": [
     "reticular",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Clark level 4",
@@ -3040,7 +3182,8 @@
    "band": "reticular",
    "bands": [
     "reticular"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Blue nevus",
@@ -3061,7 +3204,8 @@
    "bands": [
     "reticular",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Keloid",
@@ -3082,7 +3226,8 @@
    "bands": [
     "reticular",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Dermal melanocytosis (Mongolian spot)",
@@ -3103,7 +3248,8 @@
    "bands": [
     "reticular",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Dermal dendritic cells",
@@ -3122,7 +3268,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Itch transmission (free nerve endings)",
@@ -3141,7 +3288,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Macrophages and mast cells",
@@ -3163,7 +3311,8 @@
    "bands": [
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Skin T cells (SALT)",
@@ -3184,7 +3333,8 @@
    "bands": [
     "fullepi",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Acral purpura/necrosis (APLA syndrome)",
@@ -3203,7 +3353,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "ANCA-associated cutaneous vasculitis",
@@ -3224,7 +3375,8 @@
    "bands": [
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Behcet disease",
@@ -3243,7 +3395,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Calcinosis cutis (juvenile DM, CREST)",
@@ -3264,7 +3417,8 @@
    "bands": [
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Diffuse systemic sclerosis",
@@ -3283,7 +3437,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Henoch-Schonlein purpura (IgA vasculitis)",
@@ -3302,7 +3457,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Leukocytoclastic vasculitis (cutaneous small vessel vasculitis)",
@@ -3323,7 +3479,8 @@
    "bands": [
     "papillary",
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Limited scleroderma (CREST)",
@@ -3343,7 +3500,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Livedo reticularis (APLA syndrome)",
@@ -3362,7 +3520,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Morphea (localized scleroderma)",
@@ -3381,7 +3540,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Nail fold telangiectasia (SLE/CTD)",
@@ -3402,7 +3562,8 @@
    "bands": [
     "dermis",
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Raynaud phenomenon",
@@ -3421,7 +3582,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Pilonidal cyst/sinus",
@@ -3442,7 +3604,8 @@
    "bands": [
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Rosacea, erythematotelangiectatic",
@@ -3461,7 +3624,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Erythema",
@@ -3480,7 +3644,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Keratin pearls",
@@ -3499,7 +3664,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Peripheral palisading + retraction clefting",
@@ -3518,7 +3684,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Purpura / petechiae / ecchymosis",
@@ -3538,7 +3705,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Scar",
@@ -3557,7 +3725,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Telangiectasia",
@@ -3576,7 +3745,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Deep fungal infections (blasto, histo, crypto)",
@@ -3597,7 +3767,8 @@
    "bands": [
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Chagoma (Chagas disease)",
@@ -3618,7 +3789,8 @@
    "bands": [
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Cutaneous leishmaniasis",
@@ -3637,7 +3809,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Erysipelas",
@@ -3656,7 +3829,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Erythema migrans (Lyme disease)",
@@ -3676,7 +3850,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Rocky Mountain spotted fever (rash)",
@@ -3695,7 +3870,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Arthropod bite reaction (bed bugs, fleas, mosquitoes, chiggers)",
@@ -3715,7 +3891,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Brown recluse spider bite (necrotic arachnidism)",
@@ -3737,7 +3914,8 @@
    "bands": [
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Furuncular myiasis",
@@ -3758,7 +3936,8 @@
    "bands": [
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Larva currens (strongyloidiasis)",
@@ -3777,7 +3956,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Periumbilical thumbprint purpura (disseminated strongyloidiasis)",
@@ -3797,7 +3977,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Tick foreign body granuloma",
@@ -3816,7 +3997,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Cutaneous sarcoidosis",
@@ -3835,7 +4017,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Pernio (chilblains)",
@@ -3855,7 +4038,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Stasis dermatitis",
@@ -3875,7 +4059,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Capillary malformation (port-wine stain)",
@@ -3896,7 +4081,8 @@
    "bands": [
     "papillary",
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Cherry angioma",
@@ -3917,7 +4103,8 @@
    "bands": [
     "papillary",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Cutaneous lymphoid hyperplasia (persistent bite)",
@@ -3936,7 +4123,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Dermatofibroma",
@@ -3955,7 +4143,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Epidermal inclusion cyst",
@@ -3974,7 +4163,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Hypertrophic scar",
@@ -3993,7 +4183,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Infantile hemangioma",
@@ -4015,7 +4206,8 @@
    "bands": [
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Intradermal nevus",
@@ -4034,7 +4226,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "In-transit / cutaneous metastatic melanoma",
@@ -4055,7 +4248,8 @@
    "bands": [
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Marjolin ulcer (SCC in scar)",
@@ -4074,7 +4268,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Morpheaform BCC",
@@ -4095,7 +4290,8 @@
    "bands": [
     "reticular",
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Mycosis fungoides, plaque/tumor stage",
@@ -4114,7 +4310,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Nodular BCC",
@@ -4133,7 +4330,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Sezary syndrome",
@@ -4155,7 +4353,8 @@
    "bands": [
     "fullepi",
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Photoaging / wrinkles (rhytides)",
@@ -4174,7 +4373,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Polymorphous light eruption (PMLE)",
@@ -4193,7 +4393,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Solar elastosis",
@@ -4212,7 +4413,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Solar purpura",
@@ -4232,7 +4434,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Drug-induced hyperpigmentation",
@@ -4251,7 +4454,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Erythema ab igne",
@@ -4271,7 +4475,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Physical urticaria / dermatographism",
@@ -4291,7 +4496,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Urticarial vasculitis",
@@ -4310,7 +4516,8 @@
    "band": "dermis",
    "bands": [
     "dermis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Polyarteritis nodosa (skin)",
@@ -4331,7 +4538,8 @@
    "bands": [
     "dermis",
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Clark level 5",
@@ -4350,7 +4558,8 @@
    "band": "subcutis",
    "bands": [
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Cellulitis",
@@ -4369,7 +4578,8 @@
    "band": "subcutis",
    "bands": [
     "subcutis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Erythema nodosum",
@@ -4388,7 +4598,8 @@
    "band": "subcutis",
    "bands": [
     "subcutis"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Lipoma",
@@ -4407,7 +4618,8 @@
    "band": "subcutis",
    "bands": [
     "subcutis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Angioedema",
@@ -4426,7 +4638,8 @@
    "band": "subcutis",
    "bands": [
     "subcutis"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Apocrine sweat gland",
@@ -4450,7 +4663,8 @@
     "reticular",
     "subcutis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Eccrine sweat gland",
@@ -4473,7 +4687,8 @@
     "reticular",
     "subcutis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Pilosebaceous unit",
@@ -4495,7 +4710,8 @@
    "bands": [
     "reticular",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Sebaceous gland",
@@ -4515,7 +4731,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Acne vulgaris (inflammatory)",
@@ -4537,7 +4754,8 @@
    "bands": [
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Comedone",
@@ -4556,7 +4774,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Favre-Racouchot syndrome",
@@ -4577,7 +4796,8 @@
    "bands": [
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Hidradenitis suppurativa",
@@ -4600,7 +4820,8 @@
     "dermis",
     "subcutis",
     "adnexa"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Hidrocystoma",
@@ -4621,7 +4842,8 @@
    "bands": [
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Hyperhidrosis",
@@ -4640,7 +4862,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Nevus sebaceus",
@@ -4662,7 +4885,8 @@
    "bands": [
     "fullepi",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Pilar (trichilemmal) cyst",
@@ -4683,7 +4907,8 @@
    "bands": [
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Pseudofolliculitis barbae",
@@ -4702,7 +4927,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Rosacea, papulopustular",
@@ -4724,7 +4950,8 @@
    "bands": [
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Rosacea, phymatous (rhinophyma)",
@@ -4745,7 +4972,8 @@
    "bands": [
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Sebaceous hyperplasia",
@@ -4764,7 +4992,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Syringoma",
@@ -4785,7 +5014,8 @@
    "bands": [
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Acne keloidalis nuchae",
@@ -4806,7 +5036,8 @@
    "bands": [
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Alopecia areata",
@@ -4827,7 +5058,8 @@
    "bands": [
     "adnexa",
     "nail"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Anagen effluvium",
@@ -4846,7 +5078,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Androgenetic alopecia",
@@ -4865,7 +5098,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Central centrifugal cicatricial alopecia (CCCA)",
@@ -4886,7 +5120,8 @@
    "bands": [
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Discoid lupus of scalp (scarring alopecia)",
@@ -4909,7 +5144,8 @@
     "dej",
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Dissecting cellulitis of the scalp",
@@ -4932,7 +5168,8 @@
     "dermis",
     "subcutis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Lichen planopilaris (incl. frontal fibrosing alopecia)",
@@ -4951,7 +5188,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Telogen effluvium",
@@ -4970,7 +5208,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Traction alopecia",
@@ -4989,7 +5228,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Trichotillomania",
@@ -5010,7 +5250,8 @@
    "bands": [
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Follicular hyperkeratosis",
@@ -5029,7 +5270,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Scarring vs non-scarring alopecia",
@@ -5050,7 +5292,8 @@
    "bands": [
     "dermis",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Malassezia folliculitis",
@@ -5069,7 +5312,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Tinea barbae",
@@ -5090,7 +5334,8 @@
    "bands": [
     "corneum",
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Tinea capitis",
@@ -5111,7 +5356,8 @@
    "bands": [
     "corneum",
     "adnexa"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Head lice (pediculosis capitis)",
@@ -5130,7 +5376,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": true
   },
   {
    "condition": "Pityriasis folliculorum (Demodex)",
@@ -5149,7 +5396,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Pubic lice (pediculosis pubis)",
@@ -5168,7 +5416,8 @@
    "band": "adnexa",
    "bands": [
     "adnexa"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Green nail syndrome",
@@ -5187,7 +5436,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Paronychia",
@@ -5208,7 +5458,8 @@
    "bands": [
     "dermis",
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Beau's lines",
@@ -5227,7 +5478,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Clubbing",
@@ -5246,7 +5498,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Digital mucous (myxoid) cyst",
@@ -5267,7 +5520,8 @@
    "bands": [
     "dermis",
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Habit-tic deformity",
@@ -5286,7 +5540,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Half-and-half (Lindsay's) nails",
@@ -5305,7 +5560,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Koilonychia (spoon nails)",
@@ -5324,7 +5580,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Longitudinal melanonychia (benign causes)",
@@ -5345,7 +5602,8 @@
    "bands": [
     "basale",
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Nail psoriasis",
@@ -5364,7 +5622,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Onychocryptosis (ingrown nail)",
@@ -5385,7 +5644,8 @@
    "bands": [
     "dermis",
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Onychogryphosis",
@@ -5404,7 +5664,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Onycholysis",
@@ -5423,7 +5684,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "SCC of nail apparatus",
@@ -5442,7 +5704,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Splinter hemorrhages",
@@ -5463,7 +5726,8 @@
    "bands": [
     "dermis",
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Subungual hematoma",
@@ -5482,7 +5746,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Subungual melanoma",
@@ -5503,7 +5768,8 @@
    "bands": [
     "basale",
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Terry's nails",
@@ -5522,7 +5788,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   },
   {
    "condition": "Tinea unguium (onychomycosis)",
@@ -5541,7 +5808,8 @@
    "band": "nail",
    "bands": [
     "nail"
-   ]
+   ],
+   "hy": false
   }
  ],
  "lectures": [
