@@ -1,0 +1,5291 @@
+{
+ "bands": [
+  {
+   "key": "corneum",
+   "label": "Stratum corneum",
+   "group": "Epidermis",
+   "compartments": [
+    "Stratum corneum",
+    "Intraepidermal (subcorneal)"
+   ]
+  },
+  {
+   "key": "lucidum",
+   "label": "Stratum lucidum",
+   "group": "Epidermis",
+   "compartments": [
+    "Stratum lucidum"
+   ]
+  },
+  {
+   "key": "granulosum",
+   "label": "Stratum granulosum",
+   "group": "Epidermis",
+   "compartments": [
+    "Stratum granulosum"
+   ]
+  },
+  {
+   "key": "spinosum",
+   "label": "Stratum spinosum",
+   "group": "Epidermis",
+   "compartments": [
+    "Stratum spinosum",
+    "Suprabasal split",
+    "Langerhans cells"
+   ]
+  },
+  {
+   "key": "basale",
+   "label": "Stratum basale",
+   "group": "Epidermis",
+   "compartments": [
+    "Stratum basale",
+    "Melanocytes (basal layer)",
+    "Merkel cells"
+   ]
+  },
+  {
+   "key": "fullepi",
+   "label": "Whole epidermis",
+   "group": "Epidermis",
+   "compartments": [
+    "Full-thickness epidermis"
+   ]
+  },
+  {
+   "key": "dej",
+   "label": "Dermal–epidermal junction",
+   "group": "Junction",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Subepidermal split"
+   ]
+  },
+  {
+   "key": "papillary",
+   "label": "Papillary dermis",
+   "group": "Dermis",
+   "compartments": [
+    "Papillary dermis"
+   ]
+  },
+  {
+   "key": "reticular",
+   "label": "Reticular dermis",
+   "group": "Dermis",
+   "compartments": [
+    "Reticular dermis"
+   ]
+  },
+  {
+   "key": "dermis",
+   "label": "Dermis (whole), vessels, nerves",
+   "group": "Dermis",
+   "compartments": [
+    "Dermis (whole)",
+    "Dermal vessels",
+    "Cutaneous nerves"
+   ]
+  },
+  {
+   "key": "subcutis",
+   "label": "Subcutis / fat",
+   "group": "Below the dermis",
+   "compartments": [
+    "Subcutis / fat"
+   ]
+  },
+  {
+   "key": "adnexa",
+   "label": "Hair follicles & glands",
+   "group": "Adnexa",
+   "compartments": [
+    "Hair follicle",
+    "Sebaceous gland",
+    "Eccrine gland",
+    "Apocrine gland"
+   ]
+  },
+  {
+   "key": "nail",
+   "label": "Nail unit",
+   "group": "Nail",
+   "compartments": [
+    "Nail unit"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "condition": "Stratum corneum",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Outermost; 10-30 layers anucleate corneocytes (~200 on palms/soles)",
+   "target_or_mechanism": "Main barrier; keratin in lipid matrix; acidic pH <=5.5; AMPs retained",
+   "key_clue": "Dead, no nuclei; sloughing blocks microbes",
+   "inferred": false,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Mechanic's hands (antisynthetase syndrome)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Hyperkeratotic, fissured palms/digits",
+   "target_or_mechanism": "Anti-Jo-1; DM + ILD",
+   "key_clue": "Thick scaly fissured fingers in DM with lung disease",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Hyperkeratosis",
+   "lecture": "Dermatitis",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Thickened stratum corneum",
+   "target_or_mechanism": "Increased keratin layer",
+   "key_clue": "Chronic atopic dermatitis; chronic scaly lesions",
+   "inferred": false,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Munro microabscess",
+   "lecture": "Psoriasis and Psoriatic Arthritis",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Neutrophil collections in parakeratotic stratum corneum",
+   "target_or_mechanism": "Neutrophil recruitment (IL-17)",
+   "key_clue": "Psoriasis",
+   "inferred": false,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Parakeratosis",
+   "lecture": "Psoriasis and Psoriatic Arthritis",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Nuclei retained in stratum corneum",
+   "target_or_mechanism": "Rapid keratinocyte turnover",
+   "key_clue": "Psoriasis scale",
+   "inferred": false,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Pustule",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Intraepidermal (subcorneal)",
+    "Hair follicle"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Pus collection in epidermis or follicle",
+   "target_or_mechanism": "Neutrophils",
+   "key_clue": "Pus-filled; AGEP vs pustular psoriasis",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Scale (hyperkeratosis)",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Thickened dead skin cells at surface",
+   "target_or_mechanism": "Epidermal hyperproliferation or increased corneocyte cohesion",
+   "key_clue": "Dry flaky surface (psoriasis)",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Vesicle / bulla",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Intraepidermal (subcorneal)",
+    "Subepidermal split"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Fluid-filled cavity in skin (<1 cm vesicle, >1 cm bulla); level varies by disease",
+   "target_or_mechanism": "Fluid accumulation",
+   "key_clue": "Clear fluid; tense bullae in bullous pemphigoid",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Cutaneous candidiasis",
+   "lecture": "Cutaneous Fungal Infections",
+   "category": "Infection-fungal",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Superficial skin/mucosal infection",
+   "target_or_mechanism": "Candida albicans; risk: immunosuppression, DM, zinc deficiency",
+   "key_clue": "Bright red intertrigo with satellite papules/pustules; pseudohyphae",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Pityriasis (tinea) versicolor",
+   "lecture": "Cutaneous Fungal Infections",
+   "category": "Infection-fungal",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Limited to stratum corneum",
+   "target_or_mechanism": "Malassezia furfur (lipophilic normal flora)",
+   "key_clue": "Fine-scaled hypo/hyper/pink patches on chest/back; KOH spaghetti and meatballs; yellow-orange Wood's",
+   "inferred": false,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Tinea corporis / faciei",
+   "lecture": "Cutaneous Fungal Infections",
+   "category": "Infection-fungal",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Keratinized epidermis",
+   "target_or_mechanism": "T. rubrum; M. canis (animal, more inflamed/blistery)",
+   "key_clue": "Annular scaly border with central clearing",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Tinea cruris / pedis / manuum",
+   "lecture": "Cutaneous Fungal Infections",
+   "category": "Infection-fungal",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Keratinized epidermis of groin, feet, palm",
+   "target_or_mechanism": "T. rubrum",
+   "key_clue": "Advancing scaly border; spares scrotum; one hand-two feet",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Tinea nigra",
+   "lecture": "Cutaneous Fungal Infections",
+   "category": "Infection-fungal",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Superficial fungal infection",
+   "target_or_mechanism": "Hortaea werneckii (pigmented mold)",
+   "key_clue": "Brown-black palm macule mimics melanoma",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Bullous impetigo",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Infection-other",
+   "compartments": [
+    "Intraepidermal (subcorneal)",
+    "Stratum granulosum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Intraepidermal (superficial) blister -> quickly crusts",
+   "target_or_mechanism": "Staph epidermolytic (exfoliative) toxin",
+   "key_clue": "Fragile blisters turning to crusts in kids; mimic of LABD",
+   "inferred": false,
+   "band": "corneum",
+   "bands": [
+    "corneum",
+    "granulosum"
+   ]
+  },
+  {
+   "condition": "Burrow (scabies)",
+   "lecture": "Description of Skin Lesions",
+   "category": "Infestation",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Thread-like scaly line made by mite tunneling",
+   "target_or_mechanism": "Sarcoptes scabiei",
+   "key_clue": "Web spaces, wrists, genitals",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Crusted scabies",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infestation",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Thick hyperkeratotic crust packed with thousands of mites",
+   "target_or_mechanism": "S. scabiei in immunodeficient host",
+   "key_clue": "Psoriasis-like crusts; highly contagious",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Scabies",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infestation",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Female mite burrows within stratum corneum and lays eggs",
+   "target_or_mechanism": "Sarcoptes scabiei",
+   "key_clue": "Night itch, burrows in finger webs/wrists/genitals; spares face in adults",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Asteatotic eczema",
+   "lecture": "Dermatitis",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Dry, cracked barrier (stratum corneum) dermatitis",
+   "target_or_mechanism": "Xerosis-driven eczematous dermatitis",
+   "key_clue": "Broad areas of red cracked skin",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Atopic dermatitis",
+   "lecture": "Dermatitis",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Stratum corneum",
+    "Full-thickness epidermis",
+    "Papillary dermis"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Barrier defect in stratum corneum; early superficial dermal perivascular lymphocytes; chronic spongiosis, hyperkeratosis, acanthosis",
+   "target_or_mechanism": "FLG (filaggrin) loss-of-barrier + Th2 (IL-4, -5, -13, IL-31 itch) + low antimicrobial peptides",
+   "key_clue": "Atopic triad; flexural itchy plaques (cheeks/extensors in infants); Dennie-Morgan folds; staph superinfection",
+   "inferred": false,
+   "band": "corneum",
+   "bands": [
+    "corneum",
+    "fullepi",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Irritant contact dermatitis",
+   "lecture": "Dermatitis",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Direct chemical damage to the epidermal barrier",
+   "target_or_mechanism": "Cumulative toxicity of chemicals/solvents/water (not immune)",
+   "key_clue": "Dry, chapped, fissured hands (frequent washing, retinoids)",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Generalized pustular psoriasis (von Zumbusch)",
+   "lecture": "Psoriasis and Psoriatic Arthritis",
+   "category": "Papulosquamous",
+   "compartments": [
+    "Intraepidermal (subcorneal)",
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Superficial (subcorneal) neutrophilic pustules",
+   "target_or_mechanism": "IL-36 pathway (spesolimab); triggers: steroid withdrawal, pregnancy, infection, drugs",
+   "key_clue": "Abrupt erythema + pustules, fever, leukocytosis, hypocalcemia; life-threatening",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum"
+   ]
+  },
+  {
+   "condition": "Guttate psoriasis",
+   "lecture": "Psoriasis and Psoriatic Arthritis",
+   "category": "Papulosquamous",
+   "compartments": [
+    "Stratum corneum",
+    "Stratum spinosum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Psoriasiform epidermal changes in small lesions",
+   "target_or_mechanism": "Triggered by prior strep pharyngitis",
+   "key_clue": "Sudden many <1 cm papules on trunk in young adult after sore throat",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum",
+    "spinosum"
+   ]
+  },
+  {
+   "condition": "Inverse psoriasis",
+   "lecture": "Psoriasis and Psoriatic Arthritis",
+   "category": "Papulosquamous",
+   "compartments": [
+    "Stratum corneum",
+    "Stratum spinosum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Psoriasiform epidermis; less scale in moist folds",
+   "target_or_mechanism": "Same IL-23/Th17 pathogenesis",
+   "key_clue": "Red, well-defined intertriginous plaques involving scrotum/vulva (tinea spares genitals)",
+   "inferred": true,
+   "band": "corneum",
+   "bands": [
+    "corneum",
+    "spinosum"
+   ]
+  },
+  {
+   "condition": "Plaque psoriasis",
+   "lecture": "Psoriasis and Psoriatic Arthritis",
+   "category": "Papulosquamous",
+   "compartments": [
+    "Stratum corneum",
+    "Stratum granulosum",
+    "Stratum spinosum",
+    "Papillary dermis",
+    "Dermal vessels"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Parakeratosis, absent granular layer, acanthosis with elongated rete; Munro microabscesses; dilated papillary capillaries under thin epidermis",
+   "target_or_mechanism": "IL-23/Th17 axis (IL-17, IL-22) + TNF-a -> keratinocyte hyperproliferation",
+   "key_clue": "Salmon plaques with silvery scale on extensors/scalp; Auspitz, Koebner; nail pits",
+   "inferred": false,
+   "band": "corneum",
+   "bands": [
+    "corneum",
+    "granulosum",
+    "spinosum",
+    "papillary",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Stratum lucidum",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Stratum lucidum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "3-5 layers dead keratinocytes; thick skin (palms/soles) only",
+   "target_or_mechanism": "Contains eleiden -> keratin",
+   "key_clue": "Absent in thin skin",
+   "inferred": false,
+   "band": "lucidum",
+   "bands": [
+    "lucidum"
+   ]
+  },
+  {
+   "condition": "Thick vs thin skin",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Stratum lucidum",
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Thick skin has all 5 layers (lucidum); thin lacks lucidum",
+   "target_or_mechanism": "Thick skin lacks hair, sebaceous + apocrine glands",
+   "key_clue": "Palms/soles; plantar wart cryo more painful",
+   "inferred": false,
+   "band": "lucidum",
+   "bands": [
+    "corneum",
+    "lucidum"
+   ]
+  },
+  {
+   "condition": "Stratum granulosum",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Stratum granulosum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Thin granular layer",
+   "target_or_mechanism": "Keratohyalin granules (keratin cross-linking); lamellar bodies (lipid water barrier)",
+   "key_clue": "Granules visible",
+   "inferred": false,
+   "band": "granulosum",
+   "bands": [
+    "granulosum"
+   ]
+  },
+  {
+   "condition": "Pemphigus foliaceus",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Blistering",
+   "compartments": [
+    "Stratum granulosum",
+    "Intraepidermal (subcorneal)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Superficial intraepidermal split (Dsg1-rich upper epidermis); skin only, no mucosa",
+   "target_or_mechanism": "IgG vs desmoglein 1 only",
+   "key_clue": "Cutaneous-only disease; responds better than PV",
+   "inferred": true,
+   "band": "granulosum",
+   "bands": [
+    "corneum",
+    "granulosum"
+   ]
+  },
+  {
+   "condition": "Breslow thickness",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum granulosum",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Measured from granular layer to deepest tumor cell",
+   "target_or_mechanism": "Depth of invasion",
+   "key_clue": "Single most important prognostic factor; <1 mm WLE only, >=1 mm + SLNB",
+   "inferred": false,
+   "band": "granulosum",
+   "bands": [
+    "granulosum",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Hypogranulosis (absent stratum granulosum)",
+   "lecture": "Psoriasis and Psoriatic Arthritis",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum granulosum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Loss of granular layer",
+   "target_or_mechanism": "Accelerated maturation skips granular layer",
+   "key_clue": "Psoriasis",
+   "inferred": false,
+   "band": "granulosum",
+   "bands": [
+    "granulosum"
+   ]
+  },
+  {
+   "condition": "Acrodermatitis enteropathica",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Stratum granulosum",
+    "Stratum spinosum",
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Upper epidermal pallor/necrosis with confluent parakeratosis",
+   "target_or_mechanism": "Zinc deficiency (SLC39A4); acquired in Crohn's",
+   "key_clue": "Scaly erosive periorificial/acral rash at weaning + diarrhea + alopecia",
+   "inferred": true,
+   "band": "granulosum",
+   "bands": [
+    "corneum",
+    "granulosum",
+    "spinosum"
+   ]
+  },
+  {
+   "condition": "Langerhans cells",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Langerhans cells",
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Only dendritic cell type in epidermis",
+   "target_or_mechanism": "Primary skin APC; Birbeck (tennis-racket) granules; S100+, CD207/langerin+",
+   "key_clue": "Birbeck granules on EM",
+   "inferred": false,
+   "band": "spinosum",
+   "bands": [
+    "spinosum",
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Stratum spinosum",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Stratum spinosum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Second-deepest; several layers, large nuclei; keratinization begins",
+   "target_or_mechanism": "Tonofibrils end at numerous desmosomes",
+   "key_clue": "'Spines'/prickles at cell surface",
+   "inferred": false,
+   "band": "spinosum",
+   "bands": [
+    "spinosum"
+   ]
+  },
+  {
+   "condition": "Pemphigus vulgaris",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Blistering",
+   "compartments": [
+    "Stratum spinosum",
+    "Suprabasal split"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Intraepidermal blister; acantholysis of keratinocytes in stratum spinosum",
+   "target_or_mechanism": "Type II HSR: IgG vs desmoglein 3 (+/- 1) in desmosomes",
+   "key_clue": "Flaccid bullae, + Nikolsky, oral erosions first; DIF net-like intercellular IgG",
+   "inferred": false,
+   "band": "spinosum",
+   "bands": [
+    "spinosum"
+   ]
+  },
+  {
+   "condition": "Acantholysis",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum spinosum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Loss of keratinocyte-keratinocyte adhesion (desmosomes) in spinous layer",
+   "target_or_mechanism": "Desmosome disruption (e.g., anti-desmoglein)",
+   "key_clue": "Intraepidermal blister of pemphigus; + Nikolsky",
+   "inferred": false,
+   "band": "spinosum",
+   "bands": [
+    "spinosum"
+   ]
+  },
+  {
+   "condition": "Acanthosis",
+   "lecture": "Dermatitis",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum spinosum",
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Thickened epidermis (mainly spinous layer); psoriasis adds rete elongation",
+   "target_or_mechanism": "Keratinocyte hyperplasia",
+   "key_clue": "Chronic atopic dermatitis; psoriasis",
+   "inferred": false,
+   "band": "spinosum",
+   "bands": [
+    "spinosum",
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Elongated rete pegs",
+   "lecture": "Psoriasis and Psoriatic Arthritis",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum spinosum",
+    "Papillary dermis"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Thick spinous layer pushes rete ridges down into dermis",
+   "target_or_mechanism": "Keratinocyte hyperproliferation",
+   "key_clue": "Regular psoriasiform hyperplasia",
+   "inferred": false,
+   "band": "spinosum",
+   "bands": [
+    "spinosum",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Pautrier microabscess",
+   "lecture": "Cutaneous T cell Lymphoma",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum spinosum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Small intraepidermal clusters of lymphoma cells (not neutrophils)",
+   "target_or_mechanism": "Atypical T cells",
+   "key_clue": "Lymphocytic (not neutrophilic) microabscess = MF",
+   "inferred": true,
+   "band": "spinosum",
+   "bands": [
+    "spinosum"
+   ]
+  },
+  {
+   "condition": "Spongiosis",
+   "lecture": "Dermatitis",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum spinosum",
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Intercellular edema within epidermis widening spaces between keratinocytes",
+   "target_or_mechanism": "Fluid accumulation between keratinocytes",
+   "key_clue": "Hallmark of dermatitis/eczema",
+   "inferred": false,
+   "band": "spinosum",
+   "bands": [
+    "spinosum",
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Subepidermal vs intraepidermal blister (Nikolsky sign)",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Histologic term",
+   "compartments": [
+    "Suprabasal split",
+    "Subepidermal split"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Intraepidermal = thin roof, flaccid, + Nikolsky; subepidermal = full epidermis roof, tense, - Nikolsky",
+   "target_or_mechanism": "Level of split determines blister roof thickness",
+   "key_clue": "Flaccid (PV, bullous impetigo) vs tense (BP, LABD, DH)",
+   "inferred": false,
+   "band": "spinosum",
+   "bands": [
+    "spinosum",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Cutaneous larva migrans",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infestation",
+   "compartments": [
+    "Stratum spinosum",
+    "Stratum basale"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Larva tunnels within epidermis (cannot cross basement membrane)",
+   "target_or_mechanism": "Dog/cat hookworm (Ancylostoma) larvae via bare feet",
+   "key_clue": "Slow serpiginous track on foot after beach/sand",
+   "inferred": true,
+   "band": "spinosum",
+   "bands": [
+    "spinosum",
+    "basale"
+   ]
+  },
+  {
+   "condition": "Allergic contact dermatitis",
+   "lecture": "Dermatitis",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Langerhans cells",
+    "Stratum spinosum",
+    "Papillary dermis"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Langerhans/dermal dendritic cells present hapten; T cells act in epidermis and dermis; spongiotic vesicles",
+   "target_or_mechanism": "Type IV (delayed) HSR to hapten-protein complex; T cells effectors",
+   "key_clue": "Geometric/linear weepy rash at contact site 48-72 h after exposure (nickel, poison ivy); patch test",
+   "inferred": false,
+   "band": "spinosum",
+   "bands": [
+    "spinosum",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Dyshidrotic eczema (pompholyx)",
+   "lecture": "Dermatitis",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Stratum spinosum",
+    "Intraepidermal (subcorneal)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Spongiotic intraepidermal vesicles (thick palmar/digital skin)",
+   "target_or_mechanism": "Eczematous dermatitis",
+   "key_clue": "Vesicles on the digits",
+   "inferred": true,
+   "band": "spinosum",
+   "bands": [
+    "corneum",
+    "spinosum"
+   ]
+  },
+  {
+   "condition": "Pityriasis rosea",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Papulosquamous",
+   "compartments": [
+    "Stratum spinosum",
+    "Stratum corneum",
+    "Papillary dermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Mild spongiosis with focal parakeratosis; superficial perivascular infiltrate",
+   "target_or_mechanism": "HHV-6/7 reactivation",
+   "key_clue": "Herald patch then Christmas-tree trunk rash; spares face/hands (vs 2nd syphilis)",
+   "inferred": true,
+   "band": "spinosum",
+   "bands": [
+    "corneum",
+    "spinosum",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Epidermal turnover",
+   "lecture": "Supplemental Material: An Introduction to the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Stratum basale",
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Cells rise from basal layer to corneum and shed",
+   "target_or_mechanism": "~28-day cycle",
+   "key_clue": "Only dermal injury scars",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "corneum",
+    "basale"
+   ]
+  },
+  {
+   "condition": "Melanocytes",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Melanocytes (basal layer)",
+    "Stratum basale"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "In stratum basale (~1 per 10 basal keratinocytes)",
+   "target_or_mechanism": "Neural crest-derived; melanin in melanosomes transferred to keratinocytes",
+   "key_clue": "Melanin caps nucleus like umbrella",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Merkel cells / Merkel disc",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Merkel cells",
+    "Stratum basale",
+    "Cutaneous nerves"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Basal layer cell + dermal afferent nerve = Merkel disc",
+   "target_or_mechanism": "Slow-adapting light touch/pressure receptor",
+   "key_clue": "Abundant in fingertips",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Stratum basale",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Stratum basale"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Deepest single layer of keratinocyte stem cells",
+   "target_or_mechanism": "Hemidesmosomes anchor to basal lamina; desmosomes laterally",
+   "key_clue": "Houses melanocytes + Merkel cells",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Acute cutaneous lupus (malar rash)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Stratum basale",
+    "Dermal-epidermal junction / basement membrane"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Interface dermatitis (basal vacuolar change); non-scarring",
+   "target_or_mechanism": "SLE autoimmunity; ANA and dsDNA +",
+   "key_clue": "Butterfly rash sparing nasolabial folds; nearly always SLE",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Dermatomyositis (heliotrope, Gottron papules, shawl sign)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Stratum basale",
+    "Dermal-epidermal junction / basement membrane"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Interface dermatitis (similar to lupus)",
+   "target_or_mechanism": "Autoimmune; anti-TIF1-gamma (malignancy), Jo-1 (ILD)",
+   "key_clue": "Violaceous eyelids + papules over knuckles; screen for cancer",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Discoid (chronic cutaneous) lupus",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Stratum basale",
+    "Dermal-epidermal junction / basement membrane",
+    "Hair follicle",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Interface + follicular involvement with dermal scarring; scarring alopecia on scalp",
+   "target_or_mechanism": "Cutaneous autoimmunity; smoking risk; only ~20% ANA +",
+   "key_clue": "Scarred scaly plaques on face/scalp/ears, hypopigmentation",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "dej",
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Neonatal lupus (skin)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Stratum basale",
+    "Dermal-epidermal junction / basement membrane"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Interface-type annular lesions (as in SCLE)",
+   "target_or_mechanism": "Maternal anti-Ro/La IgG crossing placenta",
+   "key_clue": "Annular periorbital/scalp macules + congenital heart block",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Subacute cutaneous lupus (SCLE)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Stratum basale",
+    "Dermal-epidermal junction / basement membrane"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Interface dermatitis; non-scarring",
+   "target_or_mechanism": "Anti-Ro/SSA (~90%); 1/3 drug-induced (HCTZ, PPI, ACEi, terbinafine)",
+   "key_clue": "Annular scaly patches on V of chest, back, dorsal forearms",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Epidermolysis bullosa simplex",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Blistering",
+   "compartments": [
+    "Stratum basale"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Intraepidermal split within basal keratinocytes",
+   "target_or_mechanism": "Hereditary: keratin 5/14 mutation",
+   "key_clue": "Inherited mechanical blistering; intraepidermal level",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Epidermotropism",
+   "lecture": "Cutaneous T cell Lymphoma",
+   "category": "Histologic term",
+   "compartments": [
+    "Stratum basale",
+    "Stratum spinosum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Malignant lymphocytes migrate from dermis into epidermis",
+   "target_or_mechanism": "Skin-homing neoplastic T cells",
+   "key_clue": "Hallmark of mycosis fungoides",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "spinosum",
+    "basale"
+   ]
+  },
+  {
+   "condition": "Halo nevus",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Melanocytes (basal layer)",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Lymphocytes attack nevus; bystander epidermal melanocytes around it destroyed",
+   "target_or_mechanism": "T-cell attack on melanocytes",
+   "key_clue": "Mole with depigmented ring; kids/vitiligo; solitary in adult -> biopsy",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Acral lentiginous melanoma",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Melanocytes (basal layer)",
+    "Stratum basale"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Lentiginous (along basal layer) melanocyte proliferation on palms/soles",
+   "target_or_mechanism": "Malignant melanocytes; not UV-linked",
+   "key_clue": "Irregular tan-brown patch on sole/palm; most common in dark-skinned pts",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Actinic keratosis (incl. actinic cheilitis)",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Stratum basale",
+    "Stratum spinosum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Partial-thickness keratinocyte atypia limited to lower epidermis",
+   "target_or_mechanism": "UV damage; SCC precursor (0.1-10% progress)",
+   "key_clue": "Scaly papule with yellow scale-crust on sun-exposed skin, no thick base; on lip = actinic cheilitis",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "spinosum",
+    "basale"
+   ]
+  },
+  {
+   "condition": "Basal cell carcinoma (classic histology)",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Stratum basale",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Basaloid keratinocyte nests in dermis; peripheral palisading, retraction clefts, mucin; no precursor lesion",
+   "target_or_mechanism": "PTCH loss -> constitutive SMO/Hedgehog -> GLI (Rx vismodegib, sonidegib)",
+   "key_clue": "Pearly papule, arborizing telangiectasias, rolled border; upper lip; locally destructive, ~0.1% mets",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Gorlin syndrome (nevoid BCC syndrome)",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Stratum basale",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Numerous BCCs (same location as sporadic BCC)",
+   "target_or_mechanism": "Germline PTCH mutation, autosomal dominant",
+   "key_clue": "Many BCCs before age 20, palmar/plantar pits, odontogenic keratocysts, medulloblastoma",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Lentigo maligna (melanoma in situ)",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Melanocytes (basal layer)",
+    "Stratum basale"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Melanoma in situ of sun-damaged skin; limited to epidermis",
+   "target_or_mechanism": "Chronic UV; precursor to LMM",
+   "key_clue": "Slow freckle-like patch on heavily sun-damaged face; mistaken for solar lentigo",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Lentigo maligna melanoma",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Melanocytes (basal layer)",
+    "Papillary dermis"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Invasive form of lentigo maligna; dermal invasion after long in-situ phase",
+   "target_or_mechanism": "Chronic UV",
+   "key_clue": "Very slow-growing; better prognosis than nodular/ALM",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Melanoma in situ",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Melanocytes (basal layer)",
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Atypical melanocytes confined to epidermis (Clark level 1)",
+   "target_or_mechanism": "Malignant melanocytes (from stratum basale)",
+   "key_clue": "Very good prognosis",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Merkel cell carcinoma",
+   "lecture": "Histology of the Skin",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Merkel cells",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Named for basal-layer Merkel cells but exact cell of origin uncertain; presents as dermal nodule",
+   "target_or_mechanism": "UV damage + Merkel cell polyomavirus; aggressive neuroendocrine",
+   "key_clue": "AEIOU; painless red-violet nodule head/neck",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Superficial BCC",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Stratum basale",
+    "Papillary dermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Basaloid buds hanging off underside of epidermis into papillary dermis",
+   "target_or_mechanism": "Hedgehog pathway (PTCH); topical 5-FU or imiquimod OK",
+   "key_clue": "Erythematous well-circumscribed patch/plaque on upper trunk/shoulders",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Superficial spreading melanoma",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Melanocytes (basal layer)",
+    "Full-thickness epidermis",
+    "Papillary dermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Long radial (horizontal, intraepidermal) phase with pagetoid spread before vertical dermal invasion",
+   "target_or_mechanism": "Atypical melanocytes; BRAF V600E ~50% of melanomas",
+   "key_clue": "Most common (~70%); flat variegated ABCDE lesion; back (men), legs (women)",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "fullepi",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Poikiloderma of Civatte",
+   "lecture": "Sunlight and the Skin",
+   "category": "Photodermatosis",
+   "compartments": [
+    "Stratum basale",
+    "Dermal vessels"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Red (vascular) + brown (pigment) change",
+   "target_or_mechanism": "Chronic sun",
+   "key_clue": "V-shaped neck/chest, central neck spared",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Addison disease hyperpigmentation",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Diffuse excess melanin production",
+   "target_or_mechanism": "High ACTH/MSH stimulates melanocytes",
+   "key_clue": "Palmar creases, buccal mucosa, new scars",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Albinism (oculocutaneous)",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Melanocytes present but melanin synthesis/transport defective",
+   "target_or_mechanism": "AR; tyrosinase (OCA1), OCA2, TYRP1 (OCA3), MATP (OCA4)",
+   "key_clue": "Diffuse pale skin, white hair, eye problems; skin cancer risk",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Cafe-au-lait macule",
+   "lecture": "Benign Skin Lesions",
+   "category": "Pigmentation",
+   "compartments": [
+    "Stratum basale",
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Increased basal melanin, normal melanocyte number",
+   "target_or_mechanism": "Congenital fixed melanin increase",
+   "key_clue": "Does not darken with sun; >=6 suggests neurofibromatosis",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Cafe-au-lait macules",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Stratum basale",
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Increased epidermal melanin",
+   "target_or_mechanism": "Multiple -> NF1 (>=6)",
+   "key_clue": "Uniform tan-brown patches from birth/childhood",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Freckle (ephelis)",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Melanocytes (basal layer)",
+    "Stratum basale"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Normal melanocyte number, locally increased melanin output",
+   "target_or_mechanism": "UV response; MC1R variants",
+   "key_clue": "Darken in summer, fade in winter",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Freckle (ephelis)",
+   "lecture": "Benign Skin Lesions",
+   "category": "Pigmentation",
+   "compartments": [
+    "Stratum basale",
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "More melanin, normal melanocyte number (basal layer)",
+   "target_or_mechanism": "Local increase in melanin; UV-induced",
+   "key_clue": "Small macules face/forearms, darken with sun, early childhood",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Melasma",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Melanocytes (basal layer)",
+    "Stratum basale"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Sun-stimulated melanocytes make more melanin",
+   "target_or_mechanism": "Hormonal (pregnancy, OCPs) + sun",
+   "key_clue": "Brown facial patches, 'mask of pregnancy'",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Piebaldism",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Congenital absence of melanocytes in localized sites",
+   "target_or_mechanism": "AD",
+   "key_clue": "White forelock; + deafness/heterochromia = Waardenburg",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Simple lentigo",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Stratum basale",
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Increased basal pigmentation",
+   "target_or_mechanism": "Not sun-related",
+   "key_clue": "<5 mm tan macules in children; mucosa too",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Solar lentigo",
+   "lecture": "Sunlight and the Skin",
+   "category": "Pigmentation",
+   "compartments": [
+    "Stratum basale",
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Increased basal-layer pigment",
+   "target_or_mechanism": "Chronic sun exposure",
+   "key_clue": "Brown macules dorsal hands, face, chest",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Tanning",
+   "lecture": "Sunlight and the Skin",
+   "category": "Pigmentation",
+   "compartments": [
+    "Melanocytes (basal layer)",
+    "Stratum basale"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "More melanin + melanosome transfer to keratinocytes",
+   "target_or_mechanism": "UVA = immediate darkening (oxidation); UVB = delayed (2-3 d) new synthesis",
+   "key_clue": "Response to DNA damage; beta-endorphins",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Vitiligo",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Autoimmune destruction of epidermal melanocytes",
+   "target_or_mechanism": "Immune dysregulation; assoc autoimmune thyroid, T1DM, pernicious anemia, Addison",
+   "key_clue": "Depigmented macules/patches face, hands, genitals",
+   "inferred": false,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Vitiligo (trichrome)",
+   "lecture": "Description of Skin Lesions",
+   "category": "Pigmentation",
+   "compartments": [
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Depigmented center, hypopigmented middle zone, normal skin",
+   "target_or_mechanism": "Melanocyte loss",
+   "key_clue": "Trichrome pattern",
+   "inferred": true,
+   "band": "basale",
+   "bands": [
+    "basale"
+   ]
+  },
+  {
+   "condition": "Keratinocytes (immune role)",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Made in basal layer, shed at corneum; AMPs made in nucleated layers",
+   "target_or_mechanism": "PRRs (TLRs, NLRs); beta-defensins; IL-1b, IL-6, TNF-a, IL-10, TGF-b",
+   "key_clue": "Immunologically active cytokine producers",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Vitamin D synthesis",
+   "lecture": "Sunlight and the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Epidermal 7-dehydrocholesterol -> previtamin D3",
+   "target_or_mechanism": "UVB",
+   "key_clue": "Sun benefit",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Lichen sclerosus et atrophicus",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Papillary dermis"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Atrophic epidermis over sclerotic (homogenized) dermis",
+   "target_or_mechanism": "Autoimmune; anti-ECM-1 antibodies",
+   "key_clue": "Postmenopausal vulvar white atrophic plaques, purpura, introital narrowing; Rx clobetasol; SCC risk",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Stevens-Johnson syndrome",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Blistering",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Subepidermal split"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Epidermal necrosis and sloughing; <10% BSA, mostly mucosal",
+   "target_or_mechanism": "Drug-induced keratinocyte apoptosis (anticonvulsants, sulfa)",
+   "key_clue": "Eyes, mouth, genital mucositis; target-like lesions; ocular scarring",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Toxic epidermal necrolysis",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Blistering",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Subepidermal split"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Full-thickness epidermal necrosis detaching >=30% BSA",
+   "target_or_mechanism": "Drug-induced keratinocyte death; Rx cyclosporine/IVIG, no steroids",
+   "key_clue": "Sheet-like sloughing; 30-50% mortality (sepsis); SCORTEN",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Atrophy",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Dermis (whole)",
+    "Subcutis / fat"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Thinning of any layer (epidermis, dermis or subcutis)",
+   "target_or_mechanism": "Varies",
+   "key_clue": "Thin skin (striae)",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Clark level 1",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Histologic term",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Epidermis only (in situ)",
+   "target_or_mechanism": "Deepest layer involved",
+   "key_clue": "Clark staging of melanoma",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Cryosurgery effect",
+   "lecture": "Supplemental Material: An Introduction to the Skin",
+   "category": "Histologic term",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Freezes water in epidermal cells -> lysis -> blister",
+   "target_or_mechanism": "Liquid nitrogen",
+   "key_clue": "Pigment change common; scarring rare",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Erosion",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Partial loss of epidermis only",
+   "target_or_mechanism": "Superficial loss",
+   "key_clue": "Heals without scarring",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Excoriation",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Erosion induced by scratching",
+   "target_or_mechanism": "External trauma",
+   "key_clue": "Linear, scratch-induced",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Excoriation",
+   "lecture": "Urticaria and Pruritus",
+   "category": "Histologic term",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Erosion (epidermal loss) from fingernail trauma",
+   "target_or_mechanism": "Scratching",
+   "key_clue": "Linear erosions; mid-back spared in chronic itch",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Fissure",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Vertical crack through epidermis into dermis, sharp walls",
+   "target_or_mechanism": "Caused by disease process itself",
+   "key_clue": "Linear crack (hand eczema)",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Lichenification",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Thickened, scaly, hardened skin",
+   "target_or_mechanism": "Chronic rubbing/scratching",
+   "key_clue": "Accentuated skin lines (lichen simplex chronicus)",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "corneum",
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Lichenification",
+   "lecture": "Dermatitis",
+   "category": "Histologic term",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Epidermal thickening (acanthosis + hyperkeratosis) from chronic scratching/rubbing",
+   "target_or_mechanism": "Chronic rubbing/scratching",
+   "key_clue": "Thick leathery plaques, accentuated skin lines; lichen simplex chronicus",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "corneum",
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Pagetoid spread",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Histologic term",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Atypical melanocytes scattered at all levels of epidermis (vs benign nests at rete tips)",
+   "target_or_mechanism": "Malignant melanocyte migration upward",
+   "key_clue": "Hallmark of melanoma (SSM)",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Ulcer",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Full-thickness epidermal loss + part of dermis",
+   "target_or_mechanism": "Deep tissue loss",
+   "key_clue": "Heals with scarring",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Nummular eczema",
+   "lecture": "Dermatitis",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Spongiotic eczematous dermatitis",
+   "target_or_mechanism": "Eczematous dermatitis",
+   "key_clue": "Coin-shaped plaques",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Prurigo nodularis",
+   "lecture": "Urticaria and Pruritus",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Dermis (whole)",
+    "Cutaneous nerves"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Firm hyperkeratotic nodules from chronic scratching (epidermal hyperplasia + dermal inflammation)",
+   "target_or_mechanism": "Chronic itch-scratch cycle; primary or secondary (lymphoma, neuropathic, atopic)",
+   "key_clue": "Symmetric very itchy nodules on extensors; more common in Black patients; dupilumab/nemolizumab",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Seborrheic dermatitis",
+   "lecture": "Dermatitis",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Hair follicle",
+    "Sebaceous gland"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Spongiosis + epidermal hyperplasia + scale; neutrophils at follicular openings; sebaceous-rich sites",
+   "target_or_mechanism": "Malassezia lipases on sebum -> oleic/arachidonic acid, ROS -> inflammation",
+   "key_clue": "Greasy yellow scale on scalp (dandruff/cradle cap), face, ears; Parkinson disease",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Acrochordon (skin tag)",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Papillary dermis"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Pedunculated outgrowth of normal skin (epidermis over loose dermal stalk)",
+   "target_or_mechanism": "Friction; obesity, diabetes",
+   "key_clue": "Soft stalked papule in axilla/groin",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Seborrheic keratosis (incl. DPN)",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Benign proliferation of epidermal keratinocytes; keratotic surface",
+   "target_or_mechanism": "Benign keratinocyte growth",
+   "key_clue": "Waxy stuck-on rough plaque; sudden eruption = Leser-Trelat (GI/lung ca)",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "corneum",
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Actinic (solar) keratosis",
+   "lecture": "Sunlight and the Skin",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Precancer from UV DNA mutations in epidermal keratinocytes",
+   "target_or_mechanism": "Pyrimidine (thymine) dimers -> C->T signature mutations",
+   "key_clue": "Chronic sun-exposed skin",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Bowen disease (SCC in situ)",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Full-thickness keratinocyte atypia; confined to epidermis (BM intact)",
+   "target_or_mechanism": "UV (p53); SCC precursor",
+   "key_clue": "Enlarging well-demarcated red scaly/crusted plaque",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Invasive squamous cell carcinoma",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Dermis (whole)",
+    "Cutaneous nerves"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Atypical keratinocyte islands break into dermis with keratin pearls; can spread along nerves",
+   "target_or_mechanism": "UV-induced TP53 mutation; immunosuppression, HPV",
+   "key_clue": "Hyperkeratotic crusted tender papule/plaque, keratin horn; lower lip; high risk >2 cm, >=4 mm deep, ear/lip/genitals, scar",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Keratoacanthoma",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Low-grade SCC; keratin-filled crater of well-differentiated squamous epithelium into dermis",
+   "target_or_mechanism": "Low-grade SCC variant; also from BRAF inhibitors",
+   "key_clue": "Erupts quickly; smooth border, cup-shaped with central keratin",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "UV-induced skin cancer (BCC, SCC, melanoma)",
+   "lecture": "Sunlight and the Skin",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Mutations in epidermal keratinocytes and melanocytes",
+   "target_or_mechanism": "UVB particularly carcinogenic; thymine dimers",
+   "key_clue": "Cumulative sun exposure",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "basale",
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Erythrodermic psoriasis",
+   "lecture": "Psoriasis and Psoriatic Arthritis",
+   "category": "Papulosquamous",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Dermal vessels"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Psoriatic inflammation over entire skin surface",
+   "target_or_mechanism": "Unstable psoriasis; topical steroid withdrawal",
+   "key_clue": "Red and scaly head to toe; sepsis, heart failure risk",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Drug photoallergy",
+   "lecture": "Sunlight and the Skin",
+   "category": "Photodermatosis",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Papillary dermis"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Acute papular dermatitis in sun-exposed skin",
+   "target_or_mechanism": "Delayed-type hypersensitivity: sulfa, HCTZ, amiodarone, oxybenzone/PABA",
+   "key_clue": "Itchy > painful",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "fullepi",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Drug phototoxicity",
+   "lecture": "Sunlight and the Skin",
+   "category": "Photodermatosis",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Looks exactly like sunburn (epidermal keratinocyte injury)",
+   "target_or_mechanism": "Drug lowers burn threshold: doxycycline, naproxen, FQs, voriconazole, vemurafenib",
+   "key_clue": "Painful > itchy; photo-onycholysis",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Sunburn",
+   "lecture": "Sunlight and the Skin",
+   "category": "Photodermatosis",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Acute toxic reaction in epidermis; necrotic (pink, anucleate) keratinocytes",
+   "target_or_mechanism": "UVB (280-315 nm) toxic to keratinocytes",
+   "key_clue": "Erythema -> blister if severe -> desquamation",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Xeroderma pigmentosum",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Photodermatosis",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "UV-damaged keratinocytes + melanocytes -> BCC, SCC, melanoma in childhood",
+   "target_or_mechanism": "AR defect in nucleotide excision repair (pyrimidine dimers unrepaired)",
+   "key_clue": "Extreme photosensitivity, early freckling, ~1000x skin cancer risk, +/- neurodegeneration",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "basale",
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Acanthosis nigricans",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Stratum spinosum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Epidermal thickening (acanthosis) with hyperpigmentation",
+   "target_or_mechanism": "Hyperinsulinemia/insulin resistance; paraneoplastic (gastric adenoCA)",
+   "key_clue": "Velvety plaques axilla, posterior neck",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "spinosum",
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Pityriasis alba",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Full-thickness epidermis",
+    "Stratum corneum"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Fine scale with post-inflammatory hypopigmentation",
+   "target_or_mechanism": "Dry sensitive skin",
+   "key_clue": "Kids; face and arms",
+   "inferred": true,
+   "band": "fullepi",
+   "bands": [
+    "corneum",
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Post-inflammatory hyperpigmentation",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Full-thickness epidermis"
+   ],
+   "primary": "Epidermis",
+   "layer_detail": "Excess melanin deposited in the epidermal layer",
+   "target_or_mechanism": "Cytokines after inflammation (acne, psoriasis, burns)",
+   "key_clue": "Darker skin at higher risk; slow to resolve",
+   "inferred": false,
+   "band": "fullepi",
+   "bands": [
+    "fullepi"
+   ]
+  },
+  {
+   "condition": "Bullous pemphigoid",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Blistering",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Subepidermal split"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Subepidermal blister; basal layer detaches from BM; eosinophils in superficial dermis",
+   "target_or_mechanism": "Type II HSR: IgG vs hemidesmosome BP180 (NC16A) and BP230",
+   "key_clue": "Elderly; urticarial prodrome then tense pruritic bullae, - Nikolsky; DIF linear IgG at DEJ; DPP-4 inhibitors",
+   "inferred": false,
+   "band": "dej",
+   "bands": [
+    "dej"
+   ]
+  },
+  {
+   "condition": "Dystrophic epidermolysis bullosa",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Blistering",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Subepidermal split",
+    "Papillary dermis"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Sublamina densa split (below BM)",
+   "target_or_mechanism": "Hereditary: COL7A1 (type VII collagen, anchoring fibrils)",
+   "key_clue": "Inherited blistering with scarring",
+   "inferred": false,
+   "band": "dej",
+   "bands": [
+    "dej",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Epidermolysis bullosa acquisita",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Blistering",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Subepidermal split"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Sublamina densa (anchoring fibril) split",
+   "target_or_mechanism": "IgG vs type VII collagen",
+   "key_clue": "Trauma-induced blisters, scarring, milia in adults; +/- Crohn disease",
+   "inferred": true,
+   "band": "dej",
+   "bands": [
+    "dej"
+   ]
+  },
+  {
+   "condition": "Junctional epidermolysis bullosa",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Blistering",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Subepidermal split"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Split within the basement membrane zone (lamina lucida)",
+   "target_or_mechanism": "Hereditary: laminin-332 or collagen XVII mutation",
+   "key_clue": "Inherited blistering at the junction",
+   "inferred": true,
+   "band": "dej",
+   "bands": [
+    "dej"
+   ]
+  },
+  {
+   "condition": "Linear IgA bullous dermatosis",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Blistering",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Subepidermal split"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Subepidermal blister with eosinophils",
+   "target_or_mechanism": "IgA vs BP180 (hemidesmosome); drugs esp. vancomycin",
+   "key_clue": "Children ('chronic bullous disease of childhood') or older adults; 'string of pearls' tense bullae; DIF linear IgA at DEJ",
+   "inferred": false,
+   "band": "dej",
+   "bands": [
+    "dej"
+   ]
+  },
+  {
+   "condition": "Lichenoid (interface) reaction",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Histologic term",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Stratum basale"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Lymphocytic infiltrate at DEJ damaging basal keratinocytes",
+   "target_or_mechanism": "Cytotoxic T cells vs basal layer",
+   "key_clue": "LP, lichenoid drug eruption, lichen striatus",
+   "inferred": false,
+   "band": "dej",
+   "bands": [
+    "basale",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Fixed drug eruption",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Stratum basale",
+    "Papillary dermis"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Interface damage with keratinocyte necrosis; pigment drops into dermis -> lasting hyperpigmentation",
+   "target_or_mechanism": "Resident T cells re-activated by intermittent drug (naproxen, sulfa, fluconazole)",
+   "key_clue": "Same round dusky patch recurs at same site (lip, genitals, hands)",
+   "inferred": true,
+   "band": "dej",
+   "bands": [
+    "basale",
+    "dej",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Atypical (dysplastic/Clark) nevus",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Papillary dermis"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Atypical junctional melanocytes with architectural disorder; graded mild/moderate/severe",
+   "target_or_mechanism": "FAMMM: CDKN2A (also pancreatic cancer)",
+   "key_clue": "ABCDE-like mole; re-excise moderate/severe",
+   "inferred": true,
+   "band": "dej",
+   "bands": [
+    "dej",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Compound nevus",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Nests at DEJ plus in dermis",
+   "target_or_mechanism": "Benign melanocyte proliferation",
+   "key_clue": "Raised and pigmented; hair growth common",
+   "inferred": false,
+   "band": "dej",
+   "bands": [
+    "dej",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Congenital melanocytic nevus",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Reticular dermis",
+    "Subcutis / fat"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Nevus cells extend deep into dermis/subcutis, around adnexa",
+   "target_or_mechanism": "Present at birth; melanoma risk rises with size",
+   "key_clue": "Large, cobblestone, hairy; giant ones -> neurocutaneous melanosis",
+   "inferred": true,
+   "band": "dej",
+   "bands": [
+    "dej",
+    "reticular",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Junctional nevus",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Nevus cell nests at DEJ (tips of rete ridges)",
+   "target_or_mechanism": "Benign melanocyte proliferation",
+   "key_clue": "Flat and pigmented",
+   "inferred": false,
+   "band": "dej",
+   "bands": [
+    "basale",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Lichen planus",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Papulosquamous",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Stratum basale",
+    "Papillary dermis"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Band of lymphocytes at DEJ damaging basal keratinocytes (prototype lichenoid)",
+   "target_or_mechanism": "T-cell mediated, idiopathic; assoc hepatitis C",
+   "key_clue": "Purple pruritic polygonal papules, Wickham striae, Koebner; oral lacy plaques -> oral SCC risk",
+   "inferred": false,
+   "band": "dej",
+   "bands": [
+    "basale",
+    "dej",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Lichen striatus",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Papulosquamous",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Stratum basale"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Lichenoid (interface) dermatosis",
+   "target_or_mechanism": "Presumed viral trigger, not contagious",
+   "key_clue": "Child with single linear band of papules; resolves ~1 yr",
+   "inferred": true,
+   "band": "dej",
+   "bands": [
+    "basale",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Lichenoid drug eruption",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Papulosquamous",
+   "compartments": [
+    "Dermal-epidermal junction / basement membrane",
+    "Stratum basale"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "LP-like interface infiltrate, may have eosinophils",
+   "target_or_mechanism": "Checkpoint inhibitors, beta blockers, ACEi, HCTZ",
+   "key_clue": "LP mimic without oral lesions, larger BSA",
+   "inferred": false,
+   "band": "dej",
+   "bands": [
+    "basale",
+    "dej"
+   ]
+  },
+  {
+   "condition": "Porphyria cutanea tarda",
+   "lecture": "Sunlight and the Skin",
+   "category": "Photodermatosis",
+   "compartments": [
+    "Subepidermal split",
+    "Dermal-epidermal junction / basement membrane"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Fragile subepidermal bullae, erosions, scars on dorsal hands",
+   "target_or_mechanism": "Uroporphyrinogen decarboxylase deficiency; iron, HCV, HIV, estrogen, alcohol",
+   "key_clue": "Pink urine fluorescence on Wood's lamp; hypertrichosis",
+   "inferred": true,
+   "band": "dej",
+   "bands": [
+    "dej"
+   ]
+  },
+  {
+   "condition": "Pseudoporphyria",
+   "lecture": "Sunlight and the Skin",
+   "category": "Photodermatosis",
+   "compartments": [
+    "Subepidermal split",
+    "Dermal-epidermal junction / basement membrane"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Mimics PCT clinically and on biopsy",
+   "target_or_mechanism": "Phototoxic drug (naproxen, voriconazole, doxycycline) or hemodialysis",
+   "key_clue": "Normal urine porphyrins",
+   "inferred": true,
+   "band": "dej",
+   "bands": [
+    "dej"
+   ]
+  },
+  {
+   "condition": "Meissner corpuscle",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Papillary dermis",
+    "Cutaneous nerves"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "In dermal papillae; abundant in thick skin/fingertips",
+   "target_or_mechanism": "Fast-adapting; light touch, low-freq vibration",
+   "key_clue": "Fingertips",
+   "inferred": false,
+   "band": "papillary",
+   "bands": [
+    "papillary",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Papillary dermis",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Papillary dermis"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Loose CT directly under epidermis; papillae interdigitate with epidermis",
+   "target_or_mechanism": "Contains capillaries + Meissner corpuscles",
+   "key_clue": "First dermal layer below epidermis",
+   "inferred": false,
+   "band": "papillary",
+   "bands": [
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Dermatitis herpetiformis",
+   "lecture": "Vesiculobullous Skin Disorders",
+   "category": "Blistering",
+   "compartments": [
+    "Papillary dermis",
+    "Dermal-epidermal junction / basement membrane",
+    "Subepidermal split"
+   ],
+   "primary": "Dermal-epidermal junction",
+   "layer_detail": "Neutrophilic papillary-tip microabscesses with dermal-epidermal separation",
+   "target_or_mechanism": "IgA anti-tTG cross-reacts with epidermal transglutaminase (TG3); granular IgA at papillary tips",
+   "key_clue": "Celiac disease; grouped very itchy vesicles on extensors (elbows, knees, buttocks); dapsone + GFD",
+   "inferred": false,
+   "band": "papillary",
+   "bands": [
+    "dej",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Milia",
+   "lecture": "Benign Skin Lesions",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Papillary dermis"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Tiny keratin cysts in superficial dermis",
+   "target_or_mechanism": "Keratinous microcyst",
+   "key_clue": "1-2 mm white papules around eyes; adult women",
+   "inferred": true,
+   "band": "papillary",
+   "bands": [
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Clark level 2",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Histologic term",
+   "compartments": [
+    "Papillary dermis"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Part of papillary dermis",
+   "target_or_mechanism": "Deepest layer involved",
+   "key_clue": "Clark staging of melanoma",
+   "inferred": false,
+   "band": "papillary",
+   "bands": [
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Clark level 3",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Histologic term",
+   "compartments": [
+    "Papillary dermis"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Fills full thickness of papillary dermis",
+   "target_or_mechanism": "Deepest layer involved",
+   "key_clue": "Clark staging of melanoma",
+   "inferred": false,
+   "band": "papillary",
+   "bands": [
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Suprapapillary thinning / dilated papillary capillaries (Auspitz sign)",
+   "lecture": "Psoriasis and Psoriatic Arthritis",
+   "category": "Histologic term",
+   "compartments": [
+    "Papillary dermis",
+    "Dermal vessels"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Dilated capillaries in dermal papillae with thin epidermis above",
+   "target_or_mechanism": "Neovascularization",
+   "key_clue": "Pinpoint bleeding when scale is removed (Auspitz)",
+   "inferred": true,
+   "band": "papillary",
+   "bands": [
+    "papillary",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "DRESS syndrome",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Papillary dermis",
+    "Dermal vessels"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Edematous dermis with perivascular infiltrate (+/- eosinophils)",
+   "target_or_mechanism": "Drug metabolites + HHV-6 reactivation; allopurinol, sulfa, anticonvulsants",
+   "key_clue": "Rash involving face + fever, LAD, liver injury 1-3 wks after drug; Rx long steroid taper",
+   "inferred": true,
+   "band": "papillary",
+   "bands": [
+    "papillary",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Granuloma annulare",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Papillary dermis",
+    "Reticular dermis"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Palisading granulomas around degenerated collagen + mucin in dermis",
+   "target_or_mechanism": "Immune-mediated; assoc thyroid dz, DM, hyperlipidemia",
+   "key_clue": "Non-scaly annular plaques, dorsal hands/feet; no organ involvement",
+   "inferred": true,
+   "band": "papillary",
+   "bands": [
+    "papillary",
+    "reticular"
+   ]
+  },
+  {
+   "condition": "Simple (morbilliform) drug eruption",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Papillary dermis",
+    "Dermal vessels"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Superficial perivascular lymphocytes/eosinophils, mild interface change",
+   "target_or_mechanism": "Hypersensitivity; antibiotics, anticonvulsants",
+   "key_clue": "Measles-like trunk rash days after drug start; face spared",
+   "inferred": true,
+   "band": "papillary",
+   "bands": [
+    "papillary",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Mycosis fungoides, patch stage",
+   "lecture": "Cutaneous T cell Lymphoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Papillary dermis",
+    "Stratum basale",
+    "Stratum spinosum"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Atypical lymphocytes in upper dermis extending into epidermis (epidermotropism)",
+   "target_or_mechanism": "Clonal CD4+ T cells with cerebriform nuclei",
+   "key_clue": "Scaly patches in bathing-suit area misdiagnosed as eczema/psoriasis",
+   "inferred": false,
+   "band": "papillary",
+   "bands": [
+    "spinosum",
+    "basale",
+    "papillary"
+   ]
+  },
+  {
+   "condition": "Nodular melanoma",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Papillary dermis",
+    "Reticular dermis"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Grows deeper (vertical) rather than wider; early dermal invasion",
+   "target_or_mechanism": "Malignant melanocytes",
+   "key_clue": "Rapidly growing dark nodule, ulcerates/bleeds; worst prognosis of main subtypes",
+   "inferred": true,
+   "band": "papillary",
+   "bands": [
+    "papillary",
+    "reticular"
+   ]
+  },
+  {
+   "condition": "Urticaria (wheal)",
+   "lecture": "Urticaria and Pruritus",
+   "category": "Urticarial",
+   "compartments": [
+    "Papillary dermis",
+    "Dermis (whole)",
+    "Dermal vessels"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Dermal edema from leaky dermal vessels; no epidermal change (no scale)",
+   "target_or_mechanism": "Type I HSR: IgE mast cell degranulation (histamine, LTC4, PGD2); chronic: anti-FceRI autoAb",
+   "key_clue": "Transient (<24 h) non-scaly wheals; acute <6 wk, chronic >6 wk (H. pylori, autoimmune thyroid)",
+   "inferred": false,
+   "band": "papillary",
+   "bands": [
+    "papillary",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Wheal (urticaria)",
+   "lecture": "Description of Skin Lesions",
+   "category": "Urticarial",
+   "compartments": [
+    "Papillary dermis",
+    "Dermal vessels"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Dermal edema, non-scaly surface",
+   "target_or_mechanism": "Edematous plateau lesion",
+   "key_clue": "Edematous, erythematous, no scale",
+   "inferred": true,
+   "band": "papillary",
+   "bands": [
+    "papillary",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Pacinian corpuscle",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Reticular dermis",
+    "Cutaneous nerves"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Deep reticular dermis; thick and thin skin",
+   "target_or_mechanism": "Fast-adapting; deep pressure, high-freq vibration",
+   "key_clue": "Deep pressure/vibration",
+   "inferred": false,
+   "band": "reticular",
+   "bands": [
+    "reticular",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Reticular dermis",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Reticular dermis"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Thicker dense irregular CT (collagen, elastic, reticular fibers)",
+   "target_or_mechanism": "Contains follicles, sweat + sebaceous glands, Pacinian corpuscles, Ruffini endings",
+   "key_clue": "Strength + elasticity",
+   "inferred": false,
+   "band": "reticular",
+   "bands": [
+    "reticular"
+   ]
+  },
+  {
+   "condition": "Ruffini ending",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Reticular dermis",
+    "Cutaneous nerves"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Reticular dermis",
+   "target_or_mechanism": "Slow-adapting; skin stretch, sustained pressure",
+   "key_clue": "Stretch",
+   "inferred": false,
+   "band": "reticular",
+   "bands": [
+    "reticular",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Epidermal inclusion cyst",
+   "lecture": "Benign Skin Lesions",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Reticular dermis",
+    "Subcutis / fat"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Invaginated epidermis lining a keratin-filled sac in dermis/subcutis; rupture -> sterile dermal inflammation",
+   "target_or_mechanism": "Keratin-producing epidermal lining (not sebum)",
+   "key_clue": "Firm nodule with central punctum; ruptured = sterile, no anti-staph abx",
+   "inferred": false,
+   "band": "reticular",
+   "bands": [
+    "reticular",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Clark level 4",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Histologic term",
+   "compartments": [
+    "Reticular dermis"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Into reticular dermis, not subcutis",
+   "target_or_mechanism": "Deepest layer involved",
+   "key_clue": "Clark staging of melanoma",
+   "inferred": false,
+   "band": "reticular",
+   "bands": [
+    "reticular"
+   ]
+  },
+  {
+   "condition": "Blue nevus",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Reticular dermis",
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Pigmented melanocytes deep in dermis (Tyndall effect -> blue)",
+   "target_or_mechanism": "Dermal melanocyte proliferation",
+   "key_clue": "Uniform blue papule; face, scalp, dorsal hands/feet, sacrum; little melanoma risk",
+   "inferred": true,
+   "band": "reticular",
+   "bands": [
+    "reticular",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Keloid",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Reticular dermis",
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Fibroproliferative dermal scar, excess collagen extending beyond wound",
+   "target_or_mechanism": "TGF-beta1 driven collagen excess",
+   "key_clue": "Grows past wound edge, no regression, recurs; sternum, shoulders, earlobes",
+   "inferred": false,
+   "band": "reticular",
+   "bands": [
+    "reticular",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Dermal melanocytosis (Mongolian spot)",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Reticular dermis",
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Melanocytes stuck in dermis instead of epidermis",
+   "target_or_mechanism": "Failed neural crest migration",
+   "key_clue": "Blue-gray sacral patch in infants",
+   "inferred": false,
+   "band": "reticular",
+   "bands": [
+    "reticular",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Dermal dendritic cells",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Resident dDCs plus migrating LCs in dermis",
+   "target_or_mechanism": "Resident dDCs express CD206 (vs LC)",
+   "key_clue": "CD206+",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Itch transmission (free nerve endings)",
+   "lecture": "Urticaria and Pruritus",
+   "category": "Normal structure",
+   "compartments": [
+    "Cutaneous nerves"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Mediators (histamine, IL-31) hit free nerve endings; unmyelinated C fibers -> DRG -> contralateral spinothalamic tract",
+   "target_or_mechanism": "Histamine, IL-31, neurotransmitters",
+   "key_clue": "Itch carried by C fibers with pain/temperature; neuropathic itch = nerve root, not skin",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Macrophages and mast cells",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Dermis (whole)",
+    "Subcutis / fat",
+    "Dermal vessels"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Macrophages in dermis + subcutis; mast cells perivascular in dermis",
+   "target_or_mechanism": "Inflammation/wound healing; mast cell granule mediators (allergy)",
+   "key_clue": "Mast cells near vessels",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Skin T cells (SALT)",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Dermis (whole)",
+    "Full-thickness epidermis"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "CD4+ (20-25% Treg) mostly dermis; few CD8+ in epidermis; gamma-delta T cells mostly dermis",
+   "target_or_mechanism": "Memory T cells home via CLA -> E-selectin",
+   "key_clue": "~2x T cells vs blood; essentially no B cells",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "fullepi",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Acral purpura/necrosis (APLA syndrome)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermal vessels"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Thromboemboli occlude distal digital vessels -> ischemic necrosis",
+   "target_or_mechanism": "Antiphospholipid Abs; thrombosis",
+   "key_clue": "Purpura and necrosis of fingertips/toes",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "ANCA-associated cutaneous vasculitis",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermal vessels",
+    "Subcutis / fat"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Small + medium vessels (deeper dermis/subcutis) -> ischemic necrosis",
+   "target_or_mechanism": "ANCA vs PR3/MPO activate neutrophils; no immune complexes",
+   "key_clue": "Palpable purpura plus necrosis/gangrene",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Behcet disease",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermal vessels"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Variable-vessel vasculitis causing mucosal ulcers",
+   "target_or_mechanism": "HLA-B51; Rx apremilast, colchicine",
+   "key_clue": "Recurrent oral + anogenital ulcers, uveitis; Mediterranean/West Asian",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Calcinosis cutis (juvenile DM, CREST)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermis (whole)",
+    "Subcutis / fat"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Calcium deposits in dermis/subcutis, incl. scarred fingertips",
+   "target_or_mechanism": "Dystrophic calcification in damaged tissue",
+   "key_clue": "Firm white deposits; children with DM or CREST",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Diffuse systemic sclerosis",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Sclerosis (hardening/thickening) of the dermis from excess collagen",
+   "target_or_mechanism": "TGF-beta upregulation -> collagen overproduction; anti-Scl-70",
+   "key_clue": "Diffuse skin thickening, mask-like face, early lung/kidney",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Henoch-Schonlein purpura (IgA vasculitis)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermal vessels"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Granular IgA deposits in dermal vessel walls on DIF",
+   "target_or_mechanism": "IgA immune complexes",
+   "key_clue": "Child with palpable purpura, arthritis, abdominal pain, orchitis, nephritis",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Leukocytoclastic vasculitis (cutaneous small vessel vasculitis)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermal vessels",
+    "Papillary dermis"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Post-capillary venules: fibrinoid necrosis, neutrophils, nuclear dust, RBC extravasation",
+   "target_or_mechanism": "Immune complex (IgG/IgM/IgA) deposition; infections, drugs",
+   "key_clue": "Non-blanching palpable purpura on dependent legs",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "papillary",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Limited scleroderma (CREST)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermis (whole)",
+    "Dermal vessels"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Dermal sclerosis of hands/face/neck (sclerodactyly) + telangiectasias",
+   "target_or_mechanism": "Anti-centromere Abs; TGF-beta fibrosis",
+   "key_clue": "Calcinosis, Raynaud, esophageal dysmotility, sclerodactyly, telangiectasias",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Livedo reticularis (APLA syndrome)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermal vessels"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Net-like pattern from sluggish/clotted dermal vascular flow",
+   "target_or_mechanism": "Antiphospholipid Abs -> hypercoagulability",
+   "key_clue": "Net-like violaceous mottling; miscarriages, DVT",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Morphea (localized scleroderma)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Circumscribed dermal sclerosis; no internal organs",
+   "target_or_mechanism": "Localized collagen overproduction",
+   "key_clue": "Indurated ivory-white plaque with lilac border",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Nail fold telangiectasia (SLE/CTD)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermal vessels",
+    "Nail unit"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Dilated capillary loops in proximal nail fold",
+   "target_or_mechanism": "CTD microvasculopathy",
+   "key_clue": "Nail fold erythema; dilated loops on magnification",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis",
+    "nail"
+   ]
+  },
+  {
+   "condition": "Raynaud phenomenon",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Dermal vessels"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Digital vasospasm; chronic vessel narrowing in scleroderma",
+   "target_or_mechanism": "Endothelial dysfunction, inflammation, fibrosis",
+   "key_clue": "White -> blue -> red digits with cold",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Pilonidal cyst/sinus",
+   "lecture": "Benign Skin Lesions",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Dermis (whole)",
+    "Subcutis / fat"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Hairs penetrate skin into dermis/subcutis -> foreign-body reaction",
+   "target_or_mechanism": "Foreign-body reaction to hair",
+   "key_clue": "Sacrococcygeal cleft, young men; mimics infection",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Rosacea, erythematotelangiectatic",
+   "lecture": "Acne, Rosacea, and Other Follicular Disorders",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Dermal vessels"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Exaggerated dermal vasodilation; telangiectasias",
+   "target_or_mechanism": "Vascular hyperreactivity; LL-37 promotes angiogenesis (VEGF)",
+   "key_clue": "Central facial flushing/erythema with triggers (alcohol, heat, spice)",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Erythema",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Dermal vessels"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Capillary dilation/hyperemia",
+   "target_or_mechanism": "Increased blood flow, usually inflammation",
+   "key_clue": "Blanches with pressure",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Keratin pearls",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Histologic term",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Whorled keratin within nests of atypical keratinocytes invading dermis",
+   "target_or_mechanism": "Keratinization by SCC cells",
+   "key_clue": "Hallmark of invasive SCC",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Peripheral palisading + retraction clefting",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Histologic term",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Basaloid nests in dermis with palisaded edge, clefts from stroma, peripheral mucin",
+   "target_or_mechanism": "BCC tumor-stroma interface",
+   "key_clue": "Hallmark of BCC",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Purpura / petechiae / ecchymosis",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Dermal vessels",
+    "Dermis (whole)"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Blood extravasated out of vessels into skin",
+   "target_or_mechanism": "Petechiae <5 mm (platelets), purpura 5-9 mm (vessel), ecchymosis >1 cm (coagulation)",
+   "key_clue": "Does NOT blanch; palpable round = vasculitis",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Scar",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "New connective tissue after injury to the dermis",
+   "target_or_mechanism": "Dermal injury -> repair (only dermal injury scars)",
+   "key_clue": "Color/texture deformity",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Telangiectasia",
+   "lecture": "Description of Skin Lesions",
+   "category": "Histologic term",
+   "compartments": [
+    "Dermal vessels"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Visible dilated dermal blood vessel",
+   "target_or_mechanism": "Vessel dilation",
+   "key_clue": "Visible vessel (e.g., necrobiosis lipoidica)",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Deep fungal infections (blasto, histo, crypto)",
+   "lecture": "Cutaneous Fungal Infections",
+   "category": "Infection-fungal",
+   "compartments": [
+    "Dermis (whole)",
+    "Subcutis / fat"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Disseminated systemic fungi infect dermis and subcutis",
+   "target_or_mechanism": "Blastomyces, Histoplasma, Cryptococcus",
+   "key_clue": "Non-healing crusted ulcerated papules; dx biopsy",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Chagoma (Chagas disease)",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infection-other",
+   "compartments": [
+    "Dermis (whole)",
+    "Subcutis / fat"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Inflammatory nodule and edema at bite site",
+   "target_or_mechanism": "Trypanosoma cruzi via reduviid bug feces",
+   "key_clue": "Unilateral periorbital edema (Romana sign)",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Cutaneous leishmaniasis",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infection-other",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Dermal macrophages full of amastigotes; ulcerates",
+   "target_or_mechanism": "Leishmania spp. via sandfly",
+   "key_clue": "Nonhealing ulcer or crust; mucocutaneous form destroys nasal midline",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Erysipelas",
+   "lecture": "Description of Skin Lesions",
+   "category": "Infection-other",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Inflammation in more superficial plane (dermis)",
+   "target_or_mechanism": "Infection",
+   "key_clue": "Well-defined border vs cellulitis",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Erythema migrans (Lyme disease)",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infection-other",
+   "compartments": [
+    "Dermis (whole)",
+    "Dermal vessels"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Perivascular dermal inflammation spreading from bite",
+   "target_or_mechanism": "Borrelia burgdorferi via tick attached 24-36 h",
+   "key_clue": "Expanding annular rash after tick bite; doxycycline",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Rocky Mountain spotted fever (rash)",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infection-other",
+   "compartments": [
+    "Dermal vessels"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Rickettsiae infect endothelium -> vasculitis and petechiae",
+   "target_or_mechanism": "Rickettsia rickettsii (tick)",
+   "key_clue": "Fever, headache, petechiae starting distally and spreading centrally",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Arthropod bite reaction (bed bugs, fleas, mosquitoes, chiggers)",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infestation",
+   "compartments": [
+    "Dermis (whole)",
+    "Dermal vessels"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Superficial and deep perivascular inflammation; chiggers do not burrow",
+   "target_or_mechanism": "Hypersensitivity to bite saliva",
+   "key_clue": "Itchy papules with central punctum; bed bugs in 'breakfast, lunch, dinner' line",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Brown recluse spider bite (necrotic arachnidism)",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infestation",
+   "compartments": [
+    "Dermis (whole)",
+    "Subcutis / fat",
+    "Dermal vessels"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Full-thickness necrosis can expose tendon/muscle; heals with sunken scar",
+   "target_or_mechanism": "Sphingomyelinase D venom",
+   "key_clue": "Painful purpuric blister becoming necrotic; hemolysis rare",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Furuncular myiasis",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infestation",
+   "compartments": [
+    "Dermis (whole)",
+    "Subcutis / fat"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Fly larva in dermal cavity with breathing punctum to surface",
+   "target_or_mechanism": "Dermatobia hominis (human botfly)",
+   "key_clue": "Boil-like nodule with central punctum after Latin America travel",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Larva currens (strongyloidiasis)",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infestation",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Larvae migrate rapidly through dermis",
+   "target_or_mechanism": "Strongyloides stercoralis",
+   "key_clue": "Fast-moving urticarial track, often perianal",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Periumbilical thumbprint purpura (disseminated strongyloidiasis)",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infestation",
+   "compartments": [
+    "Dermal vessels",
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Dermal hemorrhage with larvae in dermis around vessels",
+   "target_or_mechanism": "Hyperinfection in immunocompromised host",
+   "key_clue": "Purpura around umbilicus in immunosuppressed patient",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Tick foreign body granuloma",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infestation",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Granuloma around retained tick mouthparts in dermis",
+   "target_or_mechanism": "Tick head left in skin after pulling by body",
+   "key_clue": "Persistent nodule at old tick bite",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Cutaneous sarcoidosis",
+   "lecture": "Inflammatory Skin Diseases",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Naked non-caseating epithelioid granulomas in dermis",
+   "target_or_mechanism": "Idiopathic granulomatous; elevated ACE",
+   "key_clue": "Red-brown non-annular papules/plaques; hilar adenopathy; Lofgren = EN + hilar LAD + arthritis",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Pernio (chilblains)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Dermal vessels",
+    "Dermis (whole)"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Perivascular inflammation around dermal vessels",
+   "target_or_mechanism": "Inflammatory response to cold, damp, nonfreezing exposure",
+   "key_clue": "Tender violaceous papules on fingers/toes/ears; check for lupus if persistent",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Stasis dermatitis",
+   "lecture": "Dermatitis",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Dermal vessels",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Dermatitis overlying chronic dermal/limb edema",
+   "target_or_mechanism": "Venous edema of the extremity",
+   "key_clue": "Bright red weepy itchy leg rash mistaken for cellulitis; not painful",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Capillary malformation (port-wine stain)",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermal vessels",
+    "Papillary dermis"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Excess/ectatic capillaries in superficial dermis",
+   "target_or_mechanism": "Congenital vascular malformation; Rx vascular laser",
+   "key_clue": "Flat red patch at birth, darkens/cobblestones, no regression; V1 -> Sturge-Weber",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "papillary",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Cherry angioma",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermal vessels",
+    "Papillary dermis"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Benign vascular tumor (dilated capillaries in papillary dermis)",
+   "target_or_mechanism": "Vascular proliferation; increases with age",
+   "key_clue": "Red dome papules on trunk, more with age",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "papillary",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Cutaneous lymphoid hyperplasia (persistent bite)",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Dense benign lymphocytic infiltrate in dermis mimicking lymphoma",
+   "target_or_mechanism": "Persistent lymphocytic reaction to bite",
+   "key_clue": "Bite that won't resolve; exaggerated bites suggest CLL",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Dermatofibroma",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Proliferation of dermal fibroblasts and histiocytes",
+   "target_or_mechanism": "Reaction to minor trauma/bite/folliculitis",
+   "key_clue": "Firm small papule; dimple sign on pinch",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Epidermal inclusion cyst",
+   "lecture": "Description of Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Fluid/soft-centered cyst in dermis",
+   "target_or_mechanism": "Cyst",
+   "key_clue": "Central punctum",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Hypertrophic scar",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Excess dermal collagen confined to wound boundaries",
+   "target_or_mechanism": "Tension/burn wound healing",
+   "key_clue": "Stays within wound, improves in months-1 yr",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Infantile hemangioma",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermal vessels",
+    "Dermis (whole)",
+    "Subcutis / fat"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Proliferating endothelial vascular tumor in dermis (+/- subcutis)",
+   "target_or_mechanism": "Vascular tumor; Rx propranolol / topical timolol",
+   "key_clue": "Absent at birth, grows ~6 mo, then involutes to fibrofatty scar",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Intradermal nevus",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Nevus cells in dermis only",
+   "target_or_mechanism": "Benign melanocyte proliferation",
+   "key_clue": "Raised, NOT pigmented (skin-colored)",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "In-transit / cutaneous metastatic melanoma",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Dermis (whole)",
+    "Subcutis / fat"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Melanoma cells in dermal lymphatics/skin en route to node basin",
+   "target_or_mechanism": "Lymphovascular spread",
+   "key_clue": "Satellite papules/nodules (often amelanotic) between primary and nodes; worst prognosis",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Marjolin ulcer (SCC in scar)",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Invasive SCC arising in chronic dermal scar (burn)",
+   "target_or_mechanism": "Chronic inflammation/scarring",
+   "key_clue": "SCC in scar present ~30-35 yrs; high-risk SCC",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Morpheaform BCC",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Dermis (whole)",
+    "Reticular dermis"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Thin infiltrative cords in sclerotic (fibrotic) dermal stroma",
+   "target_or_mechanism": "Hedgehog pathway (PTCH)",
+   "key_clue": "White/pink firm scar-like depressed plaque",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "reticular",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Mycosis fungoides, plaque/tumor stage",
+   "lecture": "Cutaneous T cell Lymphoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Larger, diffuse sheets of atypical lymphocytes in dermis",
+   "target_or_mechanism": "Clonal CD4+ T cells (monoclonal TCR rearrangement)",
+   "key_clue": "Thick plaques then tumor nodules; erythroderma late",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Nodular BCC",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Most common subtype; basaloid tumor islands in dermis",
+   "target_or_mechanism": "Hedgehog pathway (PTCH)",
+   "key_clue": "Pearly pink papule with telangiectasias, central umbilication/ulcer",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Sezary syndrome",
+   "lecture": "Cutaneous T cell Lymphoma",
+   "category": "Neoplasm-malignant",
+   "compartments": [
+    "Dermis (whole)",
+    "Full-thickness epidermis",
+    "Dermal vessels"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Erythrodermic skin infiltrate plus circulating Sezary cells in blood",
+   "target_or_mechanism": "Leukemic CTCL; >1000 Sezary cells/mL",
+   "key_clue": "Erythroderma >80% BSA with chills; dx by peripheral smear",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "fullepi",
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Photoaging / wrinkles (rhytides)",
+   "lecture": "Sunlight and the Skin",
+   "category": "Photodermatosis",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "UVA penetrates dermis; free radicals destroy fibroblasts -> loss of collagen",
+   "target_or_mechanism": "UVA (315-400 nm)",
+   "key_clue": "Wrinkles, atrophy, lost elasticity",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Polymorphous light eruption (PMLE)",
+   "lecture": "Sunlight and the Skin",
+   "category": "Photodermatosis",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Itchy inflammatory papules",
+   "target_or_mechanism": "Idiopathic; first intense spring sun on winter-covered skin",
+   "key_clue": "Forearms/trunk; recurs yearly; dx of exclusion",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Solar elastosis",
+   "lecture": "Sunlight and the Skin",
+   "category": "Photodermatosis",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Degeneration of dermal elastic tissue",
+   "target_or_mechanism": "Chronic cumulative UV (UVA)",
+   "key_clue": "Yellow skin; cutis rhomboidalis nuchae on neck",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Solar purpura",
+   "lecture": "Sunlight and the Skin",
+   "category": "Photodermatosis",
+   "compartments": [
+    "Dermal vessels",
+    "Dermis (whole)"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Loss of collagen cushion around dermal vessels -> bleeding",
+   "target_or_mechanism": "Chronic sun + age >60",
+   "key_clue": "Bruises on forearms/dorsal hands from minor trauma",
+   "inferred": false,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Drug-induced hyperpigmentation",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Dermis (whole)"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Pigment/drug deposition",
+   "target_or_mechanism": "Amiodarone, minocycline, hydroxychloroquine, silver, alkylators, kratom",
+   "key_clue": "Blue-gray, sun-exposed (amiodarone nose)",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Erythema ab igne",
+   "lecture": "Disorders of Pigmentation",
+   "category": "Pigmentation",
+   "compartments": [
+    "Dermis (whole)",
+    "Dermal vessels"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Reticular hyperpigmentation at site of heat",
+   "target_or_mechanism": "Chronic heat (heating pad, space heater)",
+   "key_clue": "Net-like pattern on back/legs",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Physical urticaria / dermatographism",
+   "lecture": "Urticaria and Pruritus",
+   "category": "Urticarial",
+   "compartments": [
+    "Dermis (whole)",
+    "Dermal vessels"
+   ],
+   "primary": "Dermis",
+   "layer_detail": "Dermal wheal induced by stimulus",
+   "target_or_mechanism": "Mast cell degranulation by pressure, cold, heat, water, exercise, sun",
+   "key_clue": "Linear wheal after stroking skin ('skin writing'); pressure most common",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Urticarial vasculitis",
+   "lecture": "Urticaria and Pruritus",
+   "category": "Urticarial",
+   "compartments": [
+    "Dermal vessels"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Small dermal vessel vasculitis presenting as wheals",
+   "target_or_mechanism": "Vasculitis; low complement = systemic disease",
+   "key_clue": "Painful > itchy wheals lasting >24 h that leave bruising",
+   "inferred": true,
+   "band": "dermis",
+   "bands": [
+    "dermis"
+   ]
+  },
+  {
+   "condition": "Polyarteritis nodosa (skin)",
+   "lecture": "The Skin in Autoimmune Diseases",
+   "category": "Autoimmune/CTD",
+   "compartments": [
+    "Subcutis / fat",
+    "Dermal vessels"
+   ],
+   "primary": "Vessels",
+   "layer_detail": "Medium-sized arteries at dermis-subcutis junction",
+   "target_or_mechanism": "Medium-vessel vasculitis",
+   "key_clue": "Necrosis/gangrene suggests medium-vessel disease",
+   "inferred": true,
+   "band": "subcutis",
+   "bands": [
+    "dermis",
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Clark level 5",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Histologic term",
+   "compartments": [
+    "Subcutis / fat"
+   ],
+   "primary": "Subcutis",
+   "layer_detail": "Into subcutaneous tissue",
+   "target_or_mechanism": "Deepest layer involved",
+   "key_clue": "Clark staging of melanoma",
+   "inferred": false,
+   "band": "subcutis",
+   "bands": [
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Cellulitis",
+   "lecture": "Description of Skin Lesions",
+   "category": "Infection-other",
+   "compartments": [
+    "Subcutis / fat"
+   ],
+   "primary": "Subcutis",
+   "layer_detail": "Deeper inflammation in subcutis",
+   "target_or_mechanism": "Infection",
+   "key_clue": "Diffuse, ill-defined border",
+   "inferred": false,
+   "band": "subcutis",
+   "bands": [
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Erythema nodosum",
+   "lecture": "Description of Skin Lesions",
+   "category": "Inflammatory/Dermatitis",
+   "compartments": [
+    "Subcutis / fat"
+   ],
+   "primary": "Subcutis",
+   "layer_detail": "Inflammation of subcutaneous fat (septal panniculitis)",
+   "target_or_mechanism": "Panniculitis",
+   "key_clue": "Tender nodules",
+   "inferred": true,
+   "band": "subcutis",
+   "bands": [
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Lipoma",
+   "lecture": "Description of Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Subcutis / fat"
+   ],
+   "primary": "Subcutis",
+   "layer_detail": "Fat tumor in subcutis",
+   "target_or_mechanism": "Benign adipocyte tumor",
+   "key_clue": "Large soft nodule",
+   "inferred": true,
+   "band": "subcutis",
+   "bands": [
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Lipoma",
+   "lecture": "Benign Skin Lesions",
+   "category": "Neoplasm-benign",
+   "compartments": [
+    "Subcutis / fat"
+   ],
+   "primary": "Subcutis",
+   "layer_detail": "Encapsulated benign adipose tumor in subcutis",
+   "target_or_mechanism": "Fat; familial multiple lipomatosis",
+   "key_clue": "Soft compressible subcutaneous mass; <1% liposarcoma",
+   "inferred": false,
+   "band": "subcutis",
+   "bands": [
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Angioedema",
+   "lecture": "Urticaria and Pruritus",
+   "category": "Urticarial",
+   "compartments": [
+    "Subcutis / fat"
+   ],
+   "primary": "Subcutis",
+   "layer_detail": "Fluid accumulates in subcutaneous tissue (vs dermis in a wheal)",
+   "target_or_mechanism": "Mast cell mediator-driven vascular leak",
+   "key_clue": "Asymmetric massive swelling of lip, eyelid, tongue, hand",
+   "inferred": false,
+   "band": "subcutis",
+   "bands": [
+    "subcutis"
+   ]
+  },
+  {
+   "condition": "Apocrine sweat gland",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Apocrine gland",
+    "Reticular dermis",
+    "Subcutis / fat",
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Secretory coil at dermis-hypodermis junction; duct empties into follicle",
+   "target_or_mechanism": "Decapitation secretion; active after puberty; bacteria -> odor",
+   "key_clue": "Axillae/genitals; absent in thick skin",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "reticular",
+    "subcutis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Eccrine sweat gland",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Eccrine gland",
+    "Reticular dermis",
+    "Subcutis / fat"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Coiled secretory tubule deep dermis/hypodermis; duct opens to skin pore",
+   "target_or_mechanism": "Merocrine; watery sweat, thermoregulation",
+   "key_clue": "Nearly all skin",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "reticular",
+    "subcutis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Pilosebaceous unit",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Hair follicle",
+    "Sebaceous gland",
+    "Reticular dermis"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Hair shaft + follicle + arrector pili + sebaceous gland",
+   "target_or_mechanism": "Arrector pili contraction = goosebumps",
+   "key_clue": "Goosebumps",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "reticular",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Pilosebaceous unit",
+   "lecture": "Acne, Rosacea, and Other Follicular Disorders",
+   "category": "Normal structure",
+   "compartments": [
+    "Hair follicle",
+    "Sebaceous gland"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Hair shaft + follicle, sebaceous gland, arrector pili muscle",
+   "target_or_mechanism": "Site of acne, rosacea, HS",
+   "key_clue": "Sebaceous glands have androgen receptors",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Sebaceous gland",
+   "lecture": "Histology of the Skin",
+   "category": "Normal structure",
+   "compartments": [
+    "Sebaceous gland",
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Acinar gland emptying into follicle; free-standing at lip (Fordyce), areola (Montgomery), genitals (Tyson), eyelid (meibomian)",
+   "target_or_mechanism": "Holocrine secretion of sebum",
+   "key_clue": "Absent from thick skin",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Acne vulgaris (inflammatory)",
+   "lecture": "Acne, Rosacea, and Other Follicular Disorders",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Hair follicle",
+    "Sebaceous gland",
+    "Dermis (whole)"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Distended follicle ruptures, spilling contents into dermis; neutrophils form pustules/cysts",
+   "target_or_mechanism": "C. acnes -> NLRP3/IL-1beta, TLR/IL-8, IL-12",
+   "key_clue": "Papules, pustules, nodules, cysts on face/trunk; T-zone teens, U-zone adult women",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Comedone",
+   "lecture": "Description of Skin Lesions",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Follicle/pore plugged with keratin",
+   "target_or_mechanism": "Open (blackhead) or closed (whitehead)",
+   "key_clue": "Acne vulgaris",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Comedones (open/closed)",
+   "lecture": "Acne, Rosacea, and Other Follicular Disorders",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Hair follicle",
+    "Sebaceous gland"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Follicle clogged with keratin debris and sebum; open = blackhead, closed = whitehead",
+   "target_or_mechanism": "Hyperkeratosis + androgen-driven sebum",
+   "key_clue": "Non-inflammatory acne lesion; absent in rosacea",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Favre-Racouchot syndrome",
+   "lecture": "Sunlight and the Skin",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Hair follicle",
+    "Dermis (whole)"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Comedones in photodamaged skin",
+   "target_or_mechanism": "Chronic sun",
+   "key_clue": "Comedones over zygomatic cheeks",
+   "inferred": true,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Hidradenitis suppurativa",
+   "lecture": "Acne, Rosacea, and Other Follicular Disorders",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Hair follicle",
+    "Dermis (whole)",
+    "Subcutis / fat"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Follicular occlusion and rupture; inflammation reaches subcutis; tunnels, fibrosis",
+   "target_or_mechanism": "TNF-alpha, IL-1beta, IL-36, IL-23/Th17 IL-17",
+   "key_clue": "Recurrent nodules/sinus tracts in axilla, groin; culture negative",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "subcutis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Hidrocystoma",
+   "lecture": "Benign Skin Lesions",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Eccrine gland",
+    "Dermis (whole)"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Sweat gland cyst in dermis",
+   "target_or_mechanism": "Sweat duct retention cyst",
+   "key_clue": "Clear fluid-filled cyst on eyelid",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Hyperhidrosis",
+   "lecture": "Histology of the Skin",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Eccrine gland"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Excess sweat production (axillae, palms, soles, head)",
+   "target_or_mechanism": "Primary focal most common; genetic",
+   "key_clue": "Rx aluminum chloride, anticholinergics, botox",
+   "inferred": true,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Nevus sebaceus",
+   "lecture": "Benign Skin Lesions",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Sebaceous gland",
+    "Hair follicle",
+    "Full-thickness epidermis"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Hamartoma of pilosebaceous units; epidermis becomes verrucous at puberty",
+   "target_or_mechanism": "Congenital hamartoma; rare secondary BCC",
+   "key_clue": "Yellow-orange hairless plaque on scalp at birth",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "fullepi",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Pilar (trichilemmal) cyst",
+   "lecture": "Benign Skin Lesions",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Hair follicle",
+    "Dermis (whole)"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Follicle-derived cyst in dermis; not connected to epidermis",
+   "target_or_mechanism": "Hair follicle (isthmus) epithelium; familial",
+   "key_clue": "Scalp, often multiple, no punctum, rarely ruptures",
+   "inferred": true,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Pseudofolliculitis barbae",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Ingrown beard hairs -> inflammatory follicular papules",
+   "target_or_mechanism": "Close shaving of curly hair",
+   "key_clue": "Beard papules after shaving; less keloid than AKN",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Rosacea, papulopustular",
+   "lecture": "Acne, Rosacea, and Other Follicular Disorders",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Hair follicle",
+    "Dermal vessels",
+    "Dermis (whole)"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Perifollicular and perivascular lymphocytic inflammation; no follicle plugging",
+   "target_or_mechanism": "TLR2 -> KLK5 -> cathelicidin (LL-37); Demodex",
+   "key_clue": "Papules/pustules on red face WITHOUT comedones",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Rosacea, phymatous (rhinophyma)",
+   "lecture": "Acne, Rosacea, and Other Follicular Disorders",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Sebaceous gland",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Thickened skin with sebaceous hyperplasia and dermal fibrosis",
+   "target_or_mechanism": "Chronic rosacea inflammation",
+   "key_clue": "Large bulbous red nose",
+   "inferred": true,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Sebaceous hyperplasia",
+   "lecture": "Benign Skin Lesions",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Sebaceous gland"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Enlarged sebaceous lobules around a central duct",
+   "target_or_mechanism": "Sebaceous gland enlargement",
+   "key_clue": "Yellow umbilicated papules on forehead/cheeks, middle age",
+   "inferred": true,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Syringoma",
+   "lecture": "Benign Skin Lesions",
+   "category": "Follicular/Adnexal",
+   "compartments": [
+    "Eccrine gland",
+    "Dermis (whole)"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Overgrowth of eccrine sweat ducts in dermis",
+   "target_or_mechanism": "Eccrine duct proliferation",
+   "key_clue": "Small periocular papules",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Acne keloidalis nuchae",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Hair",
+   "compartments": [
+    "Hair follicle",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Ingrown hairs inflame follicle -> dermal keloid scarring",
+   "target_or_mechanism": "Curly hairs after close clipper cut",
+   "key_clue": "Keloidal papules/plaques on the nape",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Alopecia areata",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Hair",
+   "compartments": [
+    "Hair follicle",
+    "Nail unit"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Peribulbar lymphocytes 'swarm of bees' around anagen hair bulb; non-scarring",
+   "target_or_mechanism": "T cells attack anagen hair bulbs (autoimmune)",
+   "key_clue": "Smooth coin-shaped patches, exclamation point hairs, regular nail pitting",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa",
+    "nail"
+   ]
+  },
+  {
+   "condition": "Anagen effluvium",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Hair",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Impaired mitosis in hair matrix -> tapered shaft breaks off",
+   "target_or_mechanism": "Chemotherapy",
+   "key_clue": "Diffuse loss over days during chemo",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Androgenetic alopecia",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Hair",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Follicular miniaturization -> shorter, finer hairs",
+   "target_or_mechanism": "Genetic follicle hypersensitivity to DHT (5-alpha reductase)",
+   "key_clue": "Temples/vertex (men); widened part, crown (women)",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Central centrifugal cicatricial alopecia (CCCA)",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Hair",
+   "compartments": [
+    "Hair follicle",
+    "Dermis (whole)"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Follicles replaced by scar; permanent",
+   "target_or_mechanism": "Unknown; genetic predisposition",
+   "key_clue": "Vertex alopecia spreading outward in Black women",
+   "inferred": true,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Discoid lupus of scalp (scarring alopecia)",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Hair",
+   "compartments": [
+    "Hair follicle",
+    "Dermal-epidermal junction / basement membrane",
+    "Dermis (whole)"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Follicles destroyed and scarred; follicular openings lost",
+   "target_or_mechanism": "Cutaneous lupus",
+   "key_clue": "Erythema, hypopigmentation, scale + alopecia; more common in Black patients",
+   "inferred": true,
+   "band": "adnexa",
+   "bands": [
+    "dej",
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Dissecting cellulitis of the scalp",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Hair",
+   "compartments": [
+    "Hair follicle",
+    "Dermis (whole)",
+    "Subcutis / fat"
+   ],
+   "primary": "Multiple",
+   "layer_detail": "Follicular occlusion -> deep abscesses and interconnecting sinus tracts; scarring",
+   "target_or_mechanism": "Follicular occlusion",
+   "key_clue": "Boggy tunneling scalp abscesses with alopecia",
+   "inferred": true,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "subcutis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Lichen planopilaris (incl. frontal fibrosing alopecia)",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Hair",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Perifollicular inflammation obliterates the follicle; scarring",
+   "target_or_mechanism": "Follicular variant of lichen planus",
+   "key_clue": "Violaceous perifollicular papules -> smooth hypopigmented patches",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Telogen effluvium",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Hair",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Many follicles shift into telogen and shed together; non-scarring",
+   "target_or_mechanism": "Stress, illness, postpartum, drugs, iron/thyroid issues",
+   "key_clue": "Diffuse shedding (bag of hair) ~3 months after trigger",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Traction alopecia",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Hair",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Tension on follicles; can become permanent (scarring) over time",
+   "target_or_mechanism": "Braids, ponytails pulling hair",
+   "key_clue": "Hair loss along temporal/frontal hairline",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Trichotillomania",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Hair",
+   "compartments": [
+    "Hair follicle",
+    "Dermis (whole)"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Perifollicular hemorrhage, pigment casts, distorted shafts",
+   "target_or_mechanism": "Repetitive mechanical hair pulling",
+   "key_clue": "Geometric patch, hairs of variable length, excoriations",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Follicular hyperkeratosis",
+   "lecture": "Acne, Rosacea, and Other Follicular Disorders",
+   "category": "Histologic term",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Excess keratin plugs the follicle",
+   "target_or_mechanism": "Abnormal keratinocyte shedding; target of retinoids/salicylic acid",
+   "key_clue": "First step in acne and HS",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Scarring vs non-scarring alopecia",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Histologic term",
+   "compartments": [
+    "Hair follicle",
+    "Dermis (whole)"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Scarring: follicular epithelium replaced by fibrosis; non-scarring: follicle intact",
+   "target_or_mechanism": "Follicle destruction vs reversible cycle/immune disruption",
+   "key_clue": "Follicular openings lost = scarring (permanent)",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "dermis",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Malassezia folliculitis",
+   "lecture": "Cutaneous Fungal Infections",
+   "category": "Infection-fungal",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Yeast in hair follicles",
+   "target_or_mechanism": "Malassezia",
+   "key_clue": "Itchy monomorphic acne-like papules, no comedones",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Tinea barbae",
+   "lecture": "Cutaneous Fungal Infections",
+   "category": "Infection-fungal",
+   "compartments": [
+    "Hair follicle",
+    "Stratum corneum"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Beard hair follicles",
+   "target_or_mechanism": "T. rubrum",
+   "key_clue": "Oral Rx (follicle involvement)",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "corneum",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Tinea capitis",
+   "lecture": "Cutaneous Fungal Infections",
+   "category": "Infection-fungal",
+   "compartments": [
+    "Hair follicle",
+    "Stratum corneum"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Hair follicle/shaft: endothrix (T. tonsurans) vs ectothrix (M. canis)",
+   "target_or_mechanism": "Dermatophytes need keratin",
+   "key_clue": "Scaly alopecia, kerion, occipital LAD; oral Rx",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "corneum",
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Head lice (pediculosis capitis)",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infestation",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Lives on scalp surface; nits cemented to hair shaft (not in skin)",
+   "target_or_mechanism": "Pediculus humanus capitis",
+   "key_clue": "Itchy scalp; nits glued to shaft (pseudonits slide)",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Pityriasis folliculorum (Demodex)",
+   "lecture": "Acne, Rosacea, and Other Follicular Disorders",
+   "category": "Infestation",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Demodex mites proliferate within follicles -> follicular spines",
+   "target_or_mechanism": "Demodex folliculorum overgrowth",
+   "key_clue": "Follicular spines, pinpoint pustules; scraping shows mites",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Pubic lice (pediculosis pubis)",
+   "lecture": "Infestations, Bites, & Stings",
+   "category": "Infestation",
+   "compartments": [
+    "Hair follicle"
+   ],
+   "primary": "Adnexa (follicle/glands)",
+   "layer_detail": "Clings to pubic hair, eyelashes, eyebrows; surface bites",
+   "target_or_mechanism": "Pthirus pubis; sexual contact",
+   "key_clue": "Pubic itch with pinpoint bites; eyelash lice",
+   "inferred": false,
+   "band": "adnexa",
+   "bands": [
+    "adnexa"
+   ]
+  },
+  {
+   "condition": "Green nail syndrome",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Infection-other",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Infection in moist space under lifted nail plate",
+   "target_or_mechanism": "Pseudomonas aeruginosa green pigment",
+   "key_clue": "Green nail complicating onycholysis",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "Paronychia",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Infection-other",
+   "compartments": [
+    "Nail unit",
+    "Dermis (whole)"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Abscess in the nail fold (skin around nail)",
+   "target_or_mechanism": "S. aureus (acute); Candida (chronic); hangnail entry",
+   "key_clue": "Red, swollen, pus-filled nail fold",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "dermis",
+    "nail"
+   ]
+  },
+  {
+   "condition": "Beau's lines",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Nail matrix temporarily stops producing plate -> transverse groove",
+   "target_or_mechanism": "Major illness or surgery",
+   "key_clue": "Transverse grooves on all nails at once",
+   "inferred": true,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "Clubbing",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Soft tissue under nail enlarges; Lovibond angle >180 deg",
+   "target_or_mechanism": "Pulmonary disease (lung cancer, CF, bronchiectasis, ILD)",
+   "key_clue": "Wide distal digit, upside-down spoon nails",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "Digital mucous (myxoid) cyst",
+   "lecture": "Benign Skin Lesions",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit",
+    "Dermis (whole)"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Joint fluid (mucin) leaks into skin of proximal nail fold, presses on matrix",
+   "target_or_mechanism": "DIP osteoarthritis",
+   "key_clue": "Clear gelatinous cyst at proximal nail fold + longitudinal nail groove",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "dermis",
+    "nail"
+   ]
+  },
+  {
+   "condition": "Habit-tic deformity",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Repeated trauma to proximal nail fold/matrix -> closely spaced transverse grooves",
+   "target_or_mechanism": "Repetitive picking/pushing of cuticle",
+   "key_clue": "Central washboard grooves, usually thumbs",
+   "inferred": true,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "Half-and-half (Lindsay's) nails",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Proximal 1/2 of nail bed pale, distal 1/2 normal",
+   "target_or_mechanism": "Renal disease",
+   "key_clue": "Half white / half normal nails",
+   "inferred": true,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "Koilonychia (spoon nails)",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Concave nail plate",
+   "target_or_mechanism": "Iron deficiency anemia",
+   "key_clue": "Spoon-shaped nails on multiple digits",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "Longitudinal melanonychia (benign causes)",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit",
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Pigment streak from nail matrix: melanocyte activation (multiple digits) or matrix nevus (single, regular)",
+   "target_or_mechanism": "Matrix melanocyte activation or nevus",
+   "key_clue": "Narrow uniform streak, nail fold clear = benign; normal in darker skin",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "basale",
+    "nail"
+   ]
+  },
+  {
+   "condition": "Nail psoriasis",
+   "lecture": "Psoriasis and Psoriatic Arthritis",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Nail matrix (pits) and nail bed (onycholysis, thickening) involvement",
+   "target_or_mechanism": "Psoriatic inflammation of nail unit",
+   "key_clue": "Pitting, oil-drop yellow-brown color, onycholysis; predicts psoriatic arthritis; needs systemic tx",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "Onychocryptosis (ingrown nail)",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit",
+    "Dermis (whole)"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Lateral nail plate pierces nail fold into dermis -> granulation tissue",
+   "target_or_mechanism": "Improper trimming, toe malalignment",
+   "key_clue": "Inflamed lateral great toenail fold",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "dermis",
+    "nail"
+   ]
+  },
+  {
+   "condition": "Onychogryphosis",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Marked thickening and curving of nail plate",
+   "target_or_mechanism": "Neglect, trauma, footwear, ischemia",
+   "key_clue": "Ram's-horn great toenail in elderly",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "Onycholysis",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Nail plate separates from nail bed",
+   "target_or_mechanism": "Trauma; psoriasis, fungus; photo-onycholysis (doxy, FQ, NSAIDs)",
+   "key_clue": "Distal lifting of nail plate",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "SCC of nail apparatus",
+   "lecture": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "SCC arising in nail apparatus",
+   "target_or_mechanism": "HPV type 16",
+   "key_clue": "Periungual/subungual keratotic lesion",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "Splinter hemorrhages",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit",
+    "Dermal vessels"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Linear bleeds from nail bed capillaries",
+   "target_or_mechanism": "Trauma (single nail); endocarditis (many nails)",
+   "key_clue": "Dark linear streaks in nail bed",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "dermis",
+    "nail"
+   ]
+  },
+  {
+   "condition": "Subungual hematoma",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Blood collects between nail bed and plate",
+   "target_or_mechanism": "Trauma",
+   "key_clue": "Painful black nail after crush; drain if >=25% or painful",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "Subungual melanoma",
+   "lecture": "Skin Cancer: Malignant Melanoma",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit",
+    "Melanocytes (basal layer)"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Arises from nail matrix melanocytes (ALM subtype); dx by nail matrix biopsy",
+   "target_or_mechanism": "Malignant matrix melanocytes",
+   "key_clue": "Broad irregular pigmented band, single digit, Hutchinson sign (nail fold pigment)",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "basale",
+    "nail"
+   ]
+  },
+  {
+   "condition": "Terry's nails",
+   "lecture": "Diseases of the Hair and Nails",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Proximal >=3/4 of nail bed pale, distal 1/4 normal",
+   "target_or_mechanism": "Liver disease",
+   "key_clue": "Mostly white nails, pink distal band",
+   "inferred": true,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  },
+  {
+   "condition": "Tinea unguium (onychomycosis)",
+   "lecture": "Cutaneous Fungal Infections",
+   "category": "Nail",
+   "compartments": [
+    "Nail unit"
+   ],
+   "primary": "Nail",
+   "layer_detail": "Nail plate with subungual chalky debris",
+   "target_or_mechanism": "T. rubrum (also Candida, molds cause onychomycosis)",
+   "key_clue": "Thick yellow asymmetric nails; confirm by KOH/culture; oral Rx",
+   "inferred": false,
+   "band": "nail",
+   "bands": [
+    "nail"
+   ]
+  }
+ ],
+ "lectures": [
+  {
+   "file": "brick_36.txt",
+   "title": "Histology of the Skin",
+   "week": 5,
+   "session": 1
+  },
+  {
+   "file": "brick_37.txt",
+   "title": "Description of Skin Lesions",
+   "week": 5,
+   "session": 1
+  },
+  {
+   "file": "brick_38.txt",
+   "title": "Sunlight and the Skin",
+   "week": 5,
+   "session": 1
+  },
+  {
+   "file": "brick_39.txt",
+   "title": "Disorders of Pigmentation",
+   "week": 5,
+   "session": 1
+  },
+  {
+   "file": "brick_40.txt",
+   "title": "Cutaneous Fungal Infections",
+   "week": 5,
+   "session": 1
+  },
+  {
+   "file": "brick_41.txt",
+   "title": "Supplemental Material: An Introduction to the Skin",
+   "week": 5,
+   "session": 1
+  },
+  {
+   "file": "brick_42.txt",
+   "title": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+   "week": 5,
+   "session": 2
+  },
+  {
+   "file": "brick_43.txt",
+   "title": "Skin Cancer: Malignant Melanoma",
+   "week": 5,
+   "session": 2
+  },
+  {
+   "file": "brick_44.txt",
+   "title": "Benign Skin Lesions",
+   "week": 5,
+   "session": 2
+  },
+  {
+   "file": "brick_46.txt",
+   "title": "Inflammatory Skin Diseases",
+   "week": 6,
+   "session": 1
+  },
+  {
+   "file": "brick_47.txt",
+   "title": "Vesiculobullous Skin Disorders",
+   "week": 6,
+   "session": 1
+  },
+  {
+   "file": "brick_48.txt",
+   "title": "Dermatitis",
+   "week": 6,
+   "session": 1
+  },
+  {
+   "file": "brick_49.txt",
+   "title": "Urticaria and Pruritus",
+   "week": 6,
+   "session": 1
+  },
+  {
+   "file": "brick_50.txt",
+   "title": "Psoriasis and Psoriatic Arthritis",
+   "week": 6,
+   "session": 2
+  },
+  {
+   "file": "brick_51.txt",
+   "title": "The Skin in Autoimmune Diseases",
+   "week": 6,
+   "session": 2
+  },
+  {
+   "file": "brick_52.txt",
+   "title": "Cutaneous T cell Lymphoma",
+   "week": 6,
+   "session": 2
+  },
+  {
+   "file": "brick_53.txt",
+   "title": "Diseases of the Hair and Nails",
+   "week": 6,
+   "session": 3
+  },
+  {
+   "file": "brick_54.txt",
+   "title": "Acne, Rosacea, and Other Follicular Disorders",
+   "week": 6,
+   "session": 3
+  },
+  {
+   "file": "brick_55.txt",
+   "title": "Infestations, Bites, & Stings",
+   "week": 6,
+   "session": 3
+  }
+ ]
+}
