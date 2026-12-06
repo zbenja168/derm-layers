@@ -129,6 +129,8 @@
    "target_or_mechanism": "Main barrier; keratin in lipid matrix; acidic pH <=5.5; AMPs retained",
    "key_clue": "Dead, no nuclei; sloughing blocks microbes",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -146,6 +148,8 @@
    "target_or_mechanism": "Anti-Jo-1; DM + ILD",
    "key_clue": "Thick scaly fissured fingers in DM with lung disease",
    "inferred": true,
+   "type": "autoimmune",
+   "sub": "",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -163,6 +167,8 @@
    "target_or_mechanism": "Increased keratin layer",
    "key_clue": "Chronic atopic dermatitis; chronic scaly lesions",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -180,6 +186,8 @@
    "target_or_mechanism": "Neutrophil recruitment (IL-17)",
    "key_clue": "Psoriasis",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -197,6 +205,8 @@
    "target_or_mechanism": "Rapid keratinocyte turnover",
    "key_clue": "Psoriasis scale",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -215,6 +225,8 @@
    "target_or_mechanism": "Neutrophils",
    "key_clue": "Pus-filled; AGEP vs pustular psoriasis",
    "inferred": true,
+   "type": "terms",
+   "sub": "",
    "band": "corneum",
    "bands": [
     "corneum",
@@ -233,6 +245,8 @@
    "target_or_mechanism": "Epidermal hyperproliferation or increased corneocyte cohesion",
    "key_clue": "Dry flaky surface (psoriasis)",
    "inferred": true,
+   "type": "terms",
+   "sub": "",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -251,6 +265,8 @@
    "target_or_mechanism": "Fluid accumulation",
    "key_clue": "Clear fluid; tense bullae in bullous pemphigoid",
    "inferred": true,
+   "type": "terms",
+   "sub": "",
    "band": "corneum",
    "bands": [
     "corneum",
@@ -269,6 +285,8 @@
    "target_or_mechanism": "Candida albicans; risk: immunosuppression, DM, zinc deficiency",
    "key_clue": "Bright red intertrigo with satellite papules/pustules; pseudohyphae",
    "inferred": true,
+   "type": "infect",
+   "sub": "Fungal",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -286,6 +304,8 @@
    "target_or_mechanism": "Malassezia furfur (lipophilic normal flora)",
    "key_clue": "Fine-scaled hypo/hyper/pink patches on chest/back; KOH spaghetti and meatballs; yellow-orange Wood's",
    "inferred": false,
+   "type": "infect",
+   "sub": "Fungal",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -303,6 +323,8 @@
    "target_or_mechanism": "T. rubrum; M. canis (animal, more inflamed/blistery)",
    "key_clue": "Annular scaly border with central clearing",
    "inferred": true,
+   "type": "infect",
+   "sub": "Fungal",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -320,6 +342,8 @@
    "target_or_mechanism": "T. rubrum",
    "key_clue": "Advancing scaly border; spares scrotum; one hand-two feet",
    "inferred": true,
+   "type": "infect",
+   "sub": "Fungal",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -337,6 +361,8 @@
    "target_or_mechanism": "Hortaea werneckii (pigmented mold)",
    "key_clue": "Brown-black palm macule mimics melanoma",
    "inferred": true,
+   "type": "infect",
+   "sub": "Fungal",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -355,6 +381,8 @@
    "target_or_mechanism": "Staph epidermolytic (exfoliative) toxin",
    "key_clue": "Fragile blisters turning to crusts in kids; mimic of LABD",
    "inferred": false,
+   "type": "infect",
+   "sub": "Bacterial & other",
    "band": "corneum",
    "bands": [
     "corneum",
@@ -373,6 +401,8 @@
    "target_or_mechanism": "Sarcoptes scabiei",
    "key_clue": "Web spaces, wrists, genitals",
    "inferred": true,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -390,6 +420,8 @@
    "target_or_mechanism": "S. scabiei in immunodeficient host",
    "key_clue": "Psoriasis-like crusts; highly contagious",
    "inferred": true,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -407,6 +439,8 @@
    "target_or_mechanism": "Sarcoptes scabiei",
    "key_clue": "Night itch, burrows in finger webs/wrists/genitals; spares face in adults",
    "inferred": true,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -424,6 +458,8 @@
    "target_or_mechanism": "Xerosis-driven eczematous dermatitis",
    "key_clue": "Broad areas of red cracked skin",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -443,6 +479,8 @@
    "target_or_mechanism": "FLG (filaggrin) loss-of-barrier + Th2 (IL-4, -5, -13, IL-31 itch) + low antimicrobial peptides",
    "key_clue": "Atopic triad; flexural itchy plaques (cheeks/extensors in infants); Dennie-Morgan folds; staph superinfection",
    "inferred": false,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "corneum",
    "bands": [
     "corneum",
@@ -462,6 +500,8 @@
    "target_or_mechanism": "Cumulative toxicity of chemicals/solvents/water (not immune)",
    "key_clue": "Dry, chapped, fissured hands (frequent washing, retinoids)",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -480,6 +520,8 @@
    "target_or_mechanism": "IL-36 pathway (spesolimab); triggers: steroid withdrawal, pregnancy, infection, drugs",
    "key_clue": "Abrupt erythema + pustules, fever, leukocytosis, hypocalcemia; life-threatening",
    "inferred": true,
+   "type": "rash",
+   "sub": "Papulosquamous",
    "band": "corneum",
    "bands": [
     "corneum"
@@ -498,6 +540,8 @@
    "target_or_mechanism": "Triggered by prior strep pharyngitis",
    "key_clue": "Sudden many <1 cm papules on trunk in young adult after sore throat",
    "inferred": true,
+   "type": "rash",
+   "sub": "Papulosquamous",
    "band": "corneum",
    "bands": [
     "corneum",
@@ -517,6 +561,8 @@
    "target_or_mechanism": "Same IL-23/Th17 pathogenesis",
    "key_clue": "Red, well-defined intertriginous plaques involving scrotum/vulva (tinea spares genitals)",
    "inferred": true,
+   "type": "rash",
+   "sub": "Papulosquamous",
    "band": "corneum",
    "bands": [
     "corneum",
@@ -539,6 +585,8 @@
    "target_or_mechanism": "IL-23/Th17 axis (IL-17, IL-22) + TNF-a -> keratinocyte hyperproliferation",
    "key_clue": "Salmon plaques with silvery scale on extensors/scalp; Auspitz, Koebner; nail pits",
    "inferred": false,
+   "type": "rash",
+   "sub": "Papulosquamous",
    "band": "corneum",
    "bands": [
     "corneum",
@@ -560,6 +608,8 @@
    "target_or_mechanism": "Contains eleiden -> keratin",
    "key_clue": "Absent in thin skin",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "lucidum",
    "bands": [
     "lucidum"
@@ -578,6 +628,8 @@
    "target_or_mechanism": "Thick skin lacks hair, sebaceous + apocrine glands",
    "key_clue": "Palms/soles; plantar wart cryo more painful",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "lucidum",
    "bands": [
     "corneum",
@@ -596,6 +648,8 @@
    "target_or_mechanism": "Keratohyalin granules (keratin cross-linking); lamellar bodies (lipid water barrier)",
    "key_clue": "Granules visible",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "granulosum",
    "bands": [
     "granulosum"
@@ -614,6 +668,8 @@
    "target_or_mechanism": "IgG vs desmoglein 1 only",
    "key_clue": "Cutaneous-only disease; responds better than PV",
    "inferred": true,
+   "type": "blister",
+   "sub": "",
    "band": "granulosum",
    "bands": [
     "corneum",
@@ -633,6 +689,8 @@
    "target_or_mechanism": "Depth of invasion",
    "key_clue": "Single most important prognostic factor; <1 mm WLE only, >=1 mm + SLNB",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "granulosum",
    "bands": [
     "granulosum",
@@ -651,6 +709,8 @@
    "target_or_mechanism": "Accelerated maturation skips granular layer",
    "key_clue": "Psoriasis",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "granulosum",
    "bands": [
     "granulosum"
@@ -670,6 +730,8 @@
    "target_or_mechanism": "Zinc deficiency (SLC39A4); acquired in Crohn's",
    "key_clue": "Scaly erosive periorificial/acral rash at weaning + diarrhea + alopecia",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "granulosum",
    "bands": [
     "corneum",
@@ -690,6 +752,8 @@
    "target_or_mechanism": "Primary skin APC; Birbeck (tennis-racket) granules; S100+, CD207/langerin+",
    "key_clue": "Birbeck granules on EM",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "spinosum",
    "bands": [
     "spinosum",
@@ -708,6 +772,8 @@
    "target_or_mechanism": "Tonofibrils end at numerous desmosomes",
    "key_clue": "'Spines'/prickles at cell surface",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "spinosum",
    "bands": [
     "spinosum"
@@ -726,6 +792,8 @@
    "target_or_mechanism": "Type II HSR: IgG vs desmoglein 3 (+/- 1) in desmosomes",
    "key_clue": "Flaccid bullae, + Nikolsky, oral erosions first; DIF net-like intercellular IgG",
    "inferred": false,
+   "type": "blister",
+   "sub": "",
    "band": "spinosum",
    "bands": [
     "spinosum"
@@ -743,6 +811,8 @@
    "target_or_mechanism": "Desmosome disruption (e.g., anti-desmoglein)",
    "key_clue": "Intraepidermal blister of pemphigus; + Nikolsky",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "spinosum",
    "bands": [
     "spinosum"
@@ -761,6 +831,8 @@
    "target_or_mechanism": "Keratinocyte hyperplasia",
    "key_clue": "Chronic atopic dermatitis; psoriasis",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "spinosum",
    "bands": [
     "spinosum",
@@ -780,6 +852,8 @@
    "target_or_mechanism": "Keratinocyte hyperproliferation",
    "key_clue": "Regular psoriasiform hyperplasia",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "spinosum",
    "bands": [
     "spinosum",
@@ -798,6 +872,8 @@
    "target_or_mechanism": "Atypical T cells",
    "key_clue": "Lymphocytic (not neutrophilic) microabscess = MF",
    "inferred": true,
+   "type": "terms",
+   "sub": "",
    "band": "spinosum",
    "bands": [
     "spinosum"
@@ -816,6 +892,8 @@
    "target_or_mechanism": "Fluid accumulation between keratinocytes",
    "key_clue": "Hallmark of dermatitis/eczema",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "spinosum",
    "bands": [
     "spinosum",
@@ -835,6 +913,8 @@
    "target_or_mechanism": "Level of split determines blister roof thickness",
    "key_clue": "Flaccid (PV, bullous impetigo) vs tense (BP, LABD, DH)",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "spinosum",
    "bands": [
     "spinosum",
@@ -854,6 +934,8 @@
    "target_or_mechanism": "Dog/cat hookworm (Ancylostoma) larvae via bare feet",
    "key_clue": "Slow serpiginous track on foot after beach/sand",
    "inferred": true,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "spinosum",
    "bands": [
     "spinosum",
@@ -874,6 +956,8 @@
    "target_or_mechanism": "Type IV (delayed) HSR to hapten-protein complex; T cells effectors",
    "key_clue": "Geometric/linear weepy rash at contact site 48-72 h after exposure (nickel, poison ivy); patch test",
    "inferred": false,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "spinosum",
    "bands": [
     "spinosum",
@@ -893,6 +977,8 @@
    "target_or_mechanism": "Eczematous dermatitis",
    "key_clue": "Vesicles on the digits",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "spinosum",
    "bands": [
     "corneum",
@@ -913,6 +999,8 @@
    "target_or_mechanism": "HHV-6/7 reactivation",
    "key_clue": "Herald patch then Christmas-tree trunk rash; spares face/hands (vs 2nd syphilis)",
    "inferred": true,
+   "type": "rash",
+   "sub": "Papulosquamous",
    "band": "spinosum",
    "bands": [
     "corneum",
@@ -933,6 +1021,8 @@
    "target_or_mechanism": "~28-day cycle",
    "key_clue": "Only dermal injury scars",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "basale",
    "bands": [
     "corneum",
@@ -952,6 +1042,8 @@
    "target_or_mechanism": "Neural crest-derived; melanin in melanosomes transferred to keratinocytes",
    "key_clue": "Melanin caps nucleus like umbrella",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -971,6 +1063,8 @@
    "target_or_mechanism": "Slow-adapting light touch/pressure receptor",
    "key_clue": "Abundant in fingertips",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -989,6 +1083,8 @@
    "target_or_mechanism": "Hemidesmosomes anchor to basal lamina; desmosomes laterally",
    "key_clue": "Houses melanocytes + Merkel cells",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1007,6 +1103,8 @@
    "target_or_mechanism": "SLE autoimmunity; ANA and dsDNA +",
    "key_clue": "Butterfly rash sparing nasolabial folds; nearly always SLE",
    "inferred": true,
+   "type": "autoimmune",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1026,6 +1124,8 @@
    "target_or_mechanism": "Autoimmune; anti-TIF1-gamma (malignancy), Jo-1 (ILD)",
    "key_clue": "Violaceous eyelids + papules over knuckles; screen for cancer",
    "inferred": true,
+   "type": "autoimmune",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1047,6 +1147,8 @@
    "target_or_mechanism": "Cutaneous autoimmunity; smoking risk; only ~20% ANA +",
    "key_clue": "Scarred scaly plaques on face/scalp/ears, hypopigmentation",
    "inferred": true,
+   "type": "autoimmune",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1068,6 +1170,8 @@
    "target_or_mechanism": "Maternal anti-Ro/La IgG crossing placenta",
    "key_clue": "Annular periorbital/scalp macules + congenital heart block",
    "inferred": true,
+   "type": "autoimmune",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1087,6 +1191,8 @@
    "target_or_mechanism": "Anti-Ro/SSA (~90%); 1/3 drug-induced (HCTZ, PPI, ACEi, terbinafine)",
    "key_clue": "Annular scaly patches on V of chest, back, dorsal forearms",
    "inferred": true,
+   "type": "autoimmune",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1105,6 +1211,8 @@
    "target_or_mechanism": "Hereditary: keratin 5/14 mutation",
    "key_clue": "Inherited mechanical blistering; intraepidermal level",
    "inferred": false,
+   "type": "blister",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1123,6 +1231,8 @@
    "target_or_mechanism": "Skin-homing neoplastic T cells",
    "key_clue": "Hallmark of mycosis fungoides",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "basale",
    "bands": [
     "spinosum",
@@ -1142,6 +1252,8 @@
    "target_or_mechanism": "T-cell attack on melanocytes",
    "key_clue": "Mole with depigmented ring; kids/vitiligo; solitary in adult -> biopsy",
    "inferred": false,
+   "type": "benign",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1161,6 +1273,8 @@
    "target_or_mechanism": "Malignant melanocytes; not UV-linked",
    "key_clue": "Irregular tan-brown patch on sole/palm; most common in dark-skinned pts",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1179,6 +1293,8 @@
    "target_or_mechanism": "UV damage; SCC precursor (0.1-10% progress)",
    "key_clue": "Scaly papule with yellow scale-crust on sun-exposed skin, no thick base; on lip = actinic cheilitis",
    "inferred": false,
+   "type": "cancer",
+   "sub": "",
    "band": "basale",
    "bands": [
     "spinosum",
@@ -1198,6 +1314,8 @@
    "target_or_mechanism": "PTCH loss -> constitutive SMO/Hedgehog -> GLI (Rx vismodegib, sonidegib)",
    "key_clue": "Pearly papule, arborizing telangiectasias, rolled border; upper lip; locally destructive, ~0.1% mets",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1217,6 +1335,8 @@
    "target_or_mechanism": "Germline PTCH mutation, autosomal dominant",
    "key_clue": "Many BCCs before age 20, palmar/plantar pits, odontogenic keratocysts, medulloblastoma",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1236,6 +1356,8 @@
    "target_or_mechanism": "Chronic UV; precursor to LMM",
    "key_clue": "Slow freckle-like patch on heavily sun-damaged face; mistaken for solar lentigo",
    "inferred": false,
+   "type": "cancer",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1254,6 +1376,8 @@
    "target_or_mechanism": "Chronic UV",
    "key_clue": "Very slow-growing; better prognosis than nodular/ALM",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1273,6 +1397,8 @@
    "target_or_mechanism": "Malignant melanocytes (from stratum basale)",
    "key_clue": "Very good prognosis",
    "inferred": false,
+   "type": "cancer",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1292,6 +1418,8 @@
    "target_or_mechanism": "UV damage + Merkel cell polyomavirus; aggressive neuroendocrine",
    "key_clue": "AEIOU; painless red-violet nodule head/neck",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1311,6 +1439,8 @@
    "target_or_mechanism": "Hedgehog pathway (PTCH); topical 5-FU or imiquimod OK",
    "key_clue": "Erythematous well-circumscribed patch/plaque on upper trunk/shoulders",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1331,6 +1461,8 @@
    "target_or_mechanism": "Atypical melanocytes; BRAF V600E ~50% of melanomas",
    "key_clue": "Most common (~70%); flat variegated ABCDE lesion; back (men), legs (women)",
    "inferred": false,
+   "type": "cancer",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1351,6 +1483,8 @@
    "target_or_mechanism": "Chronic sun",
    "key_clue": "V-shaped neck/chest, central neck spared",
    "inferred": true,
+   "type": "sun",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale",
@@ -1369,6 +1503,8 @@
    "target_or_mechanism": "High ACTH/MSH stimulates melanocytes",
    "key_clue": "Palmar creases, buccal mucosa, new scars",
    "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1386,24 +1522,8 @@
    "target_or_mechanism": "AR; tyrosinase (OCA1), OCA2, TYRP1 (OCA3), MATP (OCA4)",
    "key_clue": "Diffuse pale skin, white hair, eye problems; skin cancer risk",
    "inferred": false,
-   "band": "basale",
-   "bands": [
-    "basale"
-   ]
-  },
-  {
-   "condition": "Cafe-au-lait macule",
-   "lecture": "Benign Skin Lesions",
-   "category": "Pigmentation",
-   "compartments": [
-    "Stratum basale",
-    "Melanocytes (basal layer)"
-   ],
-   "primary": "Epidermis",
-   "layer_detail": "Increased basal melanin, normal melanocyte number",
-   "target_or_mechanism": "Congenital fixed melanin increase",
-   "key_clue": "Does not darken with sun; >=6 suggests neurofibromatosis",
-   "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1411,7 +1531,7 @@
   },
   {
    "condition": "Cafe-au-lait macules",
-   "lecture": "Disorders of Pigmentation",
+   "lecture": "Disorders of Pigmentation · Benign Skin Lesions",
    "category": "Pigmentation",
    "compartments": [
     "Stratum basale",
@@ -1422,6 +1542,8 @@
    "target_or_mechanism": "Multiple -> NF1 (>=6)",
    "key_clue": "Uniform tan-brown patches from birth/childhood",
    "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1429,7 +1551,7 @@
   },
   {
    "condition": "Freckle (ephelis)",
-   "lecture": "Disorders of Pigmentation",
+   "lecture": "Disorders of Pigmentation · Benign Skin Lesions",
    "category": "Pigmentation",
    "compartments": [
     "Melanocytes (basal layer)",
@@ -1440,24 +1562,8 @@
    "target_or_mechanism": "UV response; MC1R variants",
    "key_clue": "Darken in summer, fade in winter",
    "inferred": false,
-   "band": "basale",
-   "bands": [
-    "basale"
-   ]
-  },
-  {
-   "condition": "Freckle (ephelis)",
-   "lecture": "Benign Skin Lesions",
-   "category": "Pigmentation",
-   "compartments": [
-    "Stratum basale",
-    "Melanocytes (basal layer)"
-   ],
-   "primary": "Epidermis",
-   "layer_detail": "More melanin, normal melanocyte number (basal layer)",
-   "target_or_mechanism": "Local increase in melanin; UV-induced",
-   "key_clue": "Small macules face/forearms, darken with sun, early childhood",
-   "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1476,6 +1582,8 @@
    "target_or_mechanism": "Hormonal (pregnancy, OCPs) + sun",
    "key_clue": "Brown facial patches, 'mask of pregnancy'",
    "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1493,6 +1601,8 @@
    "target_or_mechanism": "AD",
    "key_clue": "White forelock; + deafness/heterochromia = Waardenburg",
    "inferred": false,
+   "type": "pigment",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1511,6 +1621,8 @@
    "target_or_mechanism": "Not sun-related",
    "key_clue": "<5 mm tan macules in children; mucosa too",
    "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1529,6 +1641,8 @@
    "target_or_mechanism": "Chronic sun exposure",
    "key_clue": "Brown macules dorsal hands, face, chest",
    "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1547,6 +1661,8 @@
    "target_or_mechanism": "UVA = immediate darkening (oxidation); UVB = delayed (2-3 d) new synthesis",
    "key_clue": "Response to DNA damage; beta-endorphins",
    "inferred": false,
+   "type": "pigment",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1564,6 +1680,8 @@
    "target_or_mechanism": "Immune dysregulation; assoc autoimmune thyroid, T1DM, pernicious anemia, Addison",
    "key_clue": "Depigmented macules/patches face, hands, genitals",
    "inferred": false,
+   "type": "pigment",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1581,6 +1699,8 @@
    "target_or_mechanism": "Melanocyte loss",
    "key_clue": "Trichrome pattern",
    "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "basale",
    "bands": [
     "basale"
@@ -1598,6 +1718,8 @@
    "target_or_mechanism": "PRRs (TLRs, NLRs); beta-defensins; IL-1b, IL-6, TNF-a, IL-10, TGF-b",
    "key_clue": "Immunologically active cytokine producers",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -1615,6 +1737,8 @@
    "target_or_mechanism": "UVB",
    "key_clue": "Sun benefit",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -1633,6 +1757,8 @@
    "target_or_mechanism": "Autoimmune; anti-ECM-1 antibodies",
    "key_clue": "Postmenopausal vulvar white atrophic plaques, purpura, introital narrowing; Rx clobetasol; SCC risk",
    "inferred": false,
+   "type": "autoimmune",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -1652,6 +1778,8 @@
    "target_or_mechanism": "Drug-induced keratinocyte apoptosis (anticonvulsants, sulfa)",
    "key_clue": "Eyes, mouth, genital mucositis; target-like lesions; ocular scarring",
    "inferred": false,
+   "type": "blister",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -1671,6 +1799,8 @@
    "target_or_mechanism": "Drug-induced keratinocyte death; Rx cyclosporine/IVIG, no steroids",
    "key_clue": "Sheet-like sloughing; 30-50% mortality (sepsis); SCORTEN",
    "inferred": false,
+   "type": "blister",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -1691,6 +1821,8 @@
    "target_or_mechanism": "Varies",
    "key_clue": "Thin skin (striae)",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -1710,6 +1842,8 @@
    "target_or_mechanism": "Deepest layer involved",
    "key_clue": "Clark staging of melanoma",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -1727,6 +1861,8 @@
    "target_or_mechanism": "Liquid nitrogen",
    "key_clue": "Pigment change common; scarring rare",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -1744,6 +1880,8 @@
    "target_or_mechanism": "Superficial loss",
    "key_clue": "Heals without scarring",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -1751,7 +1889,7 @@
   },
   {
    "condition": "Excoriation",
-   "lecture": "Description of Skin Lesions",
+   "lecture": "Description of Skin Lesions · Urticaria and Pruritus",
    "category": "Histologic term",
    "compartments": [
     "Full-thickness epidermis"
@@ -1761,23 +1899,8 @@
    "target_or_mechanism": "External trauma",
    "key_clue": "Linear, scratch-induced",
    "inferred": false,
-   "band": "fullepi",
-   "bands": [
-    "fullepi"
-   ]
-  },
-  {
-   "condition": "Excoriation",
-   "lecture": "Urticaria and Pruritus",
-   "category": "Histologic term",
-   "compartments": [
-    "Full-thickness epidermis"
-   ],
-   "primary": "Epidermis",
-   "layer_detail": "Erosion (epidermal loss) from fingernail trauma",
-   "target_or_mechanism": "Scratching",
-   "key_clue": "Linear erosions; mid-back spared in chronic itch",
-   "inferred": true,
+   "type": "terms",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -1796,6 +1919,8 @@
    "target_or_mechanism": "Caused by disease process itself",
    "key_clue": "Linear crack (hand eczema)",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -1804,7 +1929,7 @@
   },
   {
    "condition": "Lichenification",
-   "lecture": "Description of Skin Lesions",
+   "lecture": "Description of Skin Lesions · Dermatitis",
    "category": "Histologic term",
    "compartments": [
     "Full-thickness epidermis",
@@ -1815,25 +1940,8 @@
    "target_or_mechanism": "Chronic rubbing/scratching",
    "key_clue": "Accentuated skin lines (lichen simplex chronicus)",
    "inferred": true,
-   "band": "fullepi",
-   "bands": [
-    "corneum",
-    "fullepi"
-   ]
-  },
-  {
-   "condition": "Lichenification",
-   "lecture": "Dermatitis",
-   "category": "Histologic term",
-   "compartments": [
-    "Full-thickness epidermis",
-    "Stratum corneum"
-   ],
-   "primary": "Epidermis",
-   "layer_detail": "Epidermal thickening (acanthosis + hyperkeratosis) from chronic scratching/rubbing",
-   "target_or_mechanism": "Chronic rubbing/scratching",
-   "key_clue": "Thick leathery plaques, accentuated skin lines; lichen simplex chronicus",
-   "inferred": true,
+   "type": "terms",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "corneum",
@@ -1852,6 +1960,8 @@
    "target_or_mechanism": "Malignant melanocyte migration upward",
    "key_clue": "Hallmark of melanoma (SSM)",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -1870,6 +1980,8 @@
    "target_or_mechanism": "Deep tissue loss",
    "key_clue": "Heals with scarring",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -1888,6 +2000,8 @@
    "target_or_mechanism": "Eczematous dermatitis",
    "key_clue": "Coin-shaped plaques",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -1907,6 +2021,8 @@
    "target_or_mechanism": "Chronic itch-scratch cycle; primary or secondary (lymphoma, neuropathic, atopic)",
    "key_clue": "Symmetric very itchy nodules on extensors; more common in Black patients; dupilumab/nemolizumab",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -1927,6 +2043,8 @@
    "target_or_mechanism": "Malassezia lipases on sebum -> oleic/arachidonic acid, ROS -> inflammation",
    "key_clue": "Greasy yellow scale on scalp (dandruff/cradle cap), face, ears; Parkinson disease",
    "inferred": false,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -1946,6 +2064,8 @@
    "target_or_mechanism": "Friction; obesity, diabetes",
    "key_clue": "Soft stalked papule in axilla/groin",
    "inferred": true,
+   "type": "benign",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -1965,6 +2085,8 @@
    "target_or_mechanism": "Benign keratinocyte growth",
    "key_clue": "Waxy stuck-on rough plaque; sudden eruption = Leser-Trelat (GI/lung ca)",
    "inferred": false,
+   "type": "benign",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "corneum",
@@ -1983,6 +2105,8 @@
    "target_or_mechanism": "Pyrimidine (thymine) dimers -> C->T signature mutations",
    "key_clue": "Chronic sun-exposed skin",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -2000,6 +2124,8 @@
    "target_or_mechanism": "UV (p53); SCC precursor",
    "key_clue": "Enlarging well-demarcated red scaly/crusted plaque",
    "inferred": false,
+   "type": "cancer",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -2019,6 +2145,8 @@
    "target_or_mechanism": "UV-induced TP53 mutation; immunosuppression, HPV",
    "key_clue": "Hyperkeratotic crusted tender papule/plaque, keratin horn; lower lip; high risk >2 cm, >=4 mm deep, ear/lip/genitals, scar",
    "inferred": false,
+   "type": "cancer",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -2038,6 +2166,8 @@
    "target_or_mechanism": "Low-grade SCC variant; also from BRAF inhibitors",
    "key_clue": "Erupts quickly; smooth border, cup-shaped with central keratin",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -2057,6 +2187,8 @@
    "target_or_mechanism": "UVB particularly carcinogenic; thymine dimers",
    "key_clue": "Cumulative sun exposure",
    "inferred": false,
+   "type": "cancer",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "basale",
@@ -2076,6 +2208,8 @@
    "target_or_mechanism": "Unstable psoriasis; topical steroid withdrawal",
    "key_clue": "Red and scaly head to toe; sepsis, heart failure risk",
    "inferred": true,
+   "type": "rash",
+   "sub": "Papulosquamous",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -2095,6 +2229,8 @@
    "target_or_mechanism": "Delayed-type hypersensitivity: sulfa, HCTZ, amiodarone, oxybenzone/PABA",
    "key_clue": "Itchy > painful",
    "inferred": true,
+   "type": "sun",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi",
@@ -2113,6 +2249,8 @@
    "target_or_mechanism": "Drug lowers burn threshold: doxycycline, naproxen, FQs, voriconazole, vemurafenib",
    "key_clue": "Painful > itchy; photo-onycholysis",
    "inferred": true,
+   "type": "sun",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -2130,6 +2268,8 @@
    "target_or_mechanism": "UVB (280-315 nm) toxic to keratinocytes",
    "key_clue": "Erythema -> blister if severe -> desquamation",
    "inferred": false,
+   "type": "sun",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -2148,6 +2288,8 @@
    "target_or_mechanism": "AR defect in nucleotide excision repair (pyrimidine dimers unrepaired)",
    "key_clue": "Extreme photosensitivity, early freckling, ~1000x skin cancer risk, +/- neurodegeneration",
    "inferred": true,
+   "type": "sun",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "basale",
@@ -2167,6 +2309,8 @@
    "target_or_mechanism": "Hyperinsulinemia/insulin resistance; paraneoplastic (gastric adenoCA)",
    "key_clue": "Velvety plaques axilla, posterior neck",
    "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "spinosum",
@@ -2186,6 +2330,8 @@
    "target_or_mechanism": "Dry sensitive skin",
    "key_clue": "Kids; face and arms",
    "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "corneum",
@@ -2204,6 +2350,8 @@
    "target_or_mechanism": "Cytokines after inflammation (acne, psoriasis, burns)",
    "key_clue": "Darker skin at higher risk; slow to resolve",
    "inferred": false,
+   "type": "pigment",
+   "sub": "",
    "band": "fullepi",
    "bands": [
     "fullepi"
@@ -2222,6 +2370,8 @@
    "target_or_mechanism": "Type II HSR: IgG vs hemidesmosome BP180 (NC16A) and BP230",
    "key_clue": "Elderly; urticarial prodrome then tense pruritic bullae, - Nikolsky; DIF linear IgG at DEJ; DPP-4 inhibitors",
    "inferred": false,
+   "type": "blister",
+   "sub": "",
    "band": "dej",
    "bands": [
     "dej"
@@ -2241,6 +2391,8 @@
    "target_or_mechanism": "Hereditary: COL7A1 (type VII collagen, anchoring fibrils)",
    "key_clue": "Inherited blistering with scarring",
    "inferred": false,
+   "type": "blister",
+   "sub": "",
    "band": "dej",
    "bands": [
     "dej",
@@ -2260,6 +2412,8 @@
    "target_or_mechanism": "IgG vs type VII collagen",
    "key_clue": "Trauma-induced blisters, scarring, milia in adults; +/- Crohn disease",
    "inferred": true,
+   "type": "blister",
+   "sub": "",
    "band": "dej",
    "bands": [
     "dej"
@@ -2278,6 +2432,8 @@
    "target_or_mechanism": "Hereditary: laminin-332 or collagen XVII mutation",
    "key_clue": "Inherited blistering at the junction",
    "inferred": true,
+   "type": "blister",
+   "sub": "",
    "band": "dej",
    "bands": [
     "dej"
@@ -2296,6 +2452,8 @@
    "target_or_mechanism": "IgA vs BP180 (hemidesmosome); drugs esp. vancomycin",
    "key_clue": "Children ('chronic bullous disease of childhood') or older adults; 'string of pearls' tense bullae; DIF linear IgA at DEJ",
    "inferred": false,
+   "type": "blister",
+   "sub": "",
    "band": "dej",
    "bands": [
     "dej"
@@ -2314,6 +2472,8 @@
    "target_or_mechanism": "Cytotoxic T cells vs basal layer",
    "key_clue": "LP, lichenoid drug eruption, lichen striatus",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "dej",
    "bands": [
     "basale",
@@ -2334,6 +2494,8 @@
    "target_or_mechanism": "Resident T cells re-activated by intermittent drug (naproxen, sulfa, fluconazole)",
    "key_clue": "Same round dusky patch recurs at same site (lip, genitals, hands)",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "dej",
    "bands": [
     "basale",
@@ -2354,6 +2516,8 @@
    "target_or_mechanism": "FAMMM: CDKN2A (also pancreatic cancer)",
    "key_clue": "ABCDE-like mole; re-excise moderate/severe",
    "inferred": true,
+   "type": "benign",
+   "sub": "",
    "band": "dej",
    "bands": [
     "dej",
@@ -2373,6 +2537,8 @@
    "target_or_mechanism": "Benign melanocyte proliferation",
    "key_clue": "Raised and pigmented; hair growth common",
    "inferred": false,
+   "type": "benign",
+   "sub": "",
    "band": "dej",
    "bands": [
     "dej",
@@ -2393,6 +2559,8 @@
    "target_or_mechanism": "Present at birth; melanoma risk rises with size",
    "key_clue": "Large, cobblestone, hairy; giant ones -> neurocutaneous melanosis",
    "inferred": true,
+   "type": "benign",
+   "sub": "",
    "band": "dej",
    "bands": [
     "dej",
@@ -2413,6 +2581,8 @@
    "target_or_mechanism": "Benign melanocyte proliferation",
    "key_clue": "Flat and pigmented",
    "inferred": false,
+   "type": "benign",
+   "sub": "",
    "band": "dej",
    "bands": [
     "basale",
@@ -2433,6 +2603,8 @@
    "target_or_mechanism": "T-cell mediated, idiopathic; assoc hepatitis C",
    "key_clue": "Purple pruritic polygonal papules, Wickham striae, Koebner; oral lacy plaques -> oral SCC risk",
    "inferred": false,
+   "type": "rash",
+   "sub": "Papulosquamous",
    "band": "dej",
    "bands": [
     "basale",
@@ -2453,6 +2625,8 @@
    "target_or_mechanism": "Presumed viral trigger, not contagious",
    "key_clue": "Child with single linear band of papules; resolves ~1 yr",
    "inferred": true,
+   "type": "rash",
+   "sub": "Papulosquamous",
    "band": "dej",
    "bands": [
     "basale",
@@ -2472,6 +2646,8 @@
    "target_or_mechanism": "Checkpoint inhibitors, beta blockers, ACEi, HCTZ",
    "key_clue": "LP mimic without oral lesions, larger BSA",
    "inferred": false,
+   "type": "rash",
+   "sub": "Papulosquamous",
    "band": "dej",
    "bands": [
     "basale",
@@ -2491,6 +2667,8 @@
    "target_or_mechanism": "Uroporphyrinogen decarboxylase deficiency; iron, HCV, HIV, estrogen, alcohol",
    "key_clue": "Pink urine fluorescence on Wood's lamp; hypertrichosis",
    "inferred": true,
+   "type": "sun",
+   "sub": "",
    "band": "dej",
    "bands": [
     "dej"
@@ -2509,6 +2687,8 @@
    "target_or_mechanism": "Phototoxic drug (naproxen, voriconazole, doxycycline) or hemodialysis",
    "key_clue": "Normal urine porphyrins",
    "inferred": true,
+   "type": "sun",
+   "sub": "",
    "band": "dej",
    "bands": [
     "dej"
@@ -2527,6 +2707,8 @@
    "target_or_mechanism": "Fast-adapting; light touch, low-freq vibration",
    "key_clue": "Fingertips",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "papillary",
    "bands": [
     "papillary",
@@ -2545,6 +2727,8 @@
    "target_or_mechanism": "Contains capillaries + Meissner corpuscles",
    "key_clue": "First dermal layer below epidermis",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "papillary",
    "bands": [
     "papillary"
@@ -2564,6 +2748,8 @@
    "target_or_mechanism": "IgA anti-tTG cross-reacts with epidermal transglutaminase (TG3); granular IgA at papillary tips",
    "key_clue": "Celiac disease; grouped very itchy vesicles on extensors (elbows, knees, buttocks); dapsone + GFD",
    "inferred": false,
+   "type": "blister",
+   "sub": "",
    "band": "papillary",
    "bands": [
     "dej",
@@ -2582,6 +2768,8 @@
    "target_or_mechanism": "Keratinous microcyst",
    "key_clue": "1-2 mm white papules around eyes; adult women",
    "inferred": true,
+   "type": "follicle",
+   "sub": "",
    "band": "papillary",
    "bands": [
     "papillary"
@@ -2599,6 +2787,8 @@
    "target_or_mechanism": "Deepest layer involved",
    "key_clue": "Clark staging of melanoma",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "papillary",
    "bands": [
     "papillary"
@@ -2616,6 +2806,8 @@
    "target_or_mechanism": "Deepest layer involved",
    "key_clue": "Clark staging of melanoma",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "papillary",
    "bands": [
     "papillary"
@@ -2634,6 +2826,8 @@
    "target_or_mechanism": "Neovascularization",
    "key_clue": "Pinpoint bleeding when scale is removed (Auspitz)",
    "inferred": true,
+   "type": "terms",
+   "sub": "",
    "band": "papillary",
    "bands": [
     "papillary",
@@ -2653,6 +2847,8 @@
    "target_or_mechanism": "Drug metabolites + HHV-6 reactivation; allopurinol, sulfa, anticonvulsants",
    "key_clue": "Rash involving face + fever, LAD, liver injury 1-3 wks after drug; Rx long steroid taper",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "papillary",
    "bands": [
     "papillary",
@@ -2672,6 +2868,8 @@
    "target_or_mechanism": "Immune-mediated; assoc thyroid dz, DM, hyperlipidemia",
    "key_clue": "Non-scaly annular plaques, dorsal hands/feet; no organ involvement",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "papillary",
    "bands": [
     "papillary",
@@ -2691,6 +2889,8 @@
    "target_or_mechanism": "Hypersensitivity; antibiotics, anticonvulsants",
    "key_clue": "Measles-like trunk rash days after drug start; face spared",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "papillary",
    "bands": [
     "papillary",
@@ -2711,6 +2911,8 @@
    "target_or_mechanism": "Clonal CD4+ T cells with cerebriform nuclei",
    "key_clue": "Scaly patches in bathing-suit area misdiagnosed as eczema/psoriasis",
    "inferred": false,
+   "type": "cancer",
+   "sub": "",
    "band": "papillary",
    "bands": [
     "spinosum",
@@ -2731,6 +2933,8 @@
    "target_or_mechanism": "Malignant melanocytes",
    "key_clue": "Rapidly growing dark nodule, ulcerates/bleeds; worst prognosis of main subtypes",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "papillary",
    "bands": [
     "papillary",
@@ -2738,28 +2942,8 @@
    ]
   },
   {
-   "condition": "Urticaria (wheal)",
-   "lecture": "Urticaria and Pruritus",
-   "category": "Urticarial",
-   "compartments": [
-    "Papillary dermis",
-    "Dermis (whole)",
-    "Dermal vessels"
-   ],
-   "primary": "Dermis",
-   "layer_detail": "Dermal edema from leaky dermal vessels; no epidermal change (no scale)",
-   "target_or_mechanism": "Type I HSR: IgE mast cell degranulation (histamine, LTC4, PGD2); chronic: anti-FceRI autoAb",
-   "key_clue": "Transient (<24 h) non-scaly wheals; acute <6 wk, chronic >6 wk (H. pylori, autoimmune thyroid)",
-   "inferred": false,
-   "band": "papillary",
-   "bands": [
-    "papillary",
-    "dermis"
-   ]
-  },
-  {
    "condition": "Wheal (urticaria)",
-   "lecture": "Description of Skin Lesions",
+   "lecture": "Description of Skin Lesions · Urticaria and Pruritus",
    "category": "Urticarial",
    "compartments": [
     "Papillary dermis",
@@ -2770,6 +2954,8 @@
    "target_or_mechanism": "Edematous plateau lesion",
    "key_clue": "Edematous, erythematous, no scale",
    "inferred": true,
+   "type": "rash",
+   "sub": "Urticaria",
    "band": "papillary",
    "bands": [
     "papillary",
@@ -2789,6 +2975,8 @@
    "target_or_mechanism": "Fast-adapting; deep pressure, high-freq vibration",
    "key_clue": "Deep pressure/vibration",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "reticular",
    "bands": [
     "reticular",
@@ -2807,6 +2995,8 @@
    "target_or_mechanism": "Contains follicles, sweat + sebaceous glands, Pacinian corpuscles, Ruffini endings",
    "key_clue": "Strength + elasticity",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "reticular",
    "bands": [
     "reticular"
@@ -2825,29 +3015,12 @@
    "target_or_mechanism": "Slow-adapting; skin stretch, sustained pressure",
    "key_clue": "Stretch",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "reticular",
    "bands": [
     "reticular",
     "dermis"
-   ]
-  },
-  {
-   "condition": "Epidermal inclusion cyst",
-   "lecture": "Benign Skin Lesions",
-   "category": "Follicular/Adnexal",
-   "compartments": [
-    "Reticular dermis",
-    "Subcutis / fat"
-   ],
-   "primary": "Dermis",
-   "layer_detail": "Invaginated epidermis lining a keratin-filled sac in dermis/subcutis; rupture -> sterile dermal inflammation",
-   "target_or_mechanism": "Keratin-producing epidermal lining (not sebum)",
-   "key_clue": "Firm nodule with central punctum; ruptured = sterile, no anti-staph abx",
-   "inferred": false,
-   "band": "reticular",
-   "bands": [
-    "reticular",
-    "subcutis"
    ]
   },
   {
@@ -2862,6 +3035,8 @@
    "target_or_mechanism": "Deepest layer involved",
    "key_clue": "Clark staging of melanoma",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "reticular",
    "bands": [
     "reticular"
@@ -2880,6 +3055,8 @@
    "target_or_mechanism": "Dermal melanocyte proliferation",
    "key_clue": "Uniform blue papule; face, scalp, dorsal hands/feet, sacrum; little melanoma risk",
    "inferred": true,
+   "type": "benign",
+   "sub": "",
    "band": "reticular",
    "bands": [
     "reticular",
@@ -2899,6 +3076,8 @@
    "target_or_mechanism": "TGF-beta1 driven collagen excess",
    "key_clue": "Grows past wound edge, no regression, recurs; sternum, shoulders, earlobes",
    "inferred": false,
+   "type": "benign",
+   "sub": "",
    "band": "reticular",
    "bands": [
     "reticular",
@@ -2918,6 +3097,8 @@
    "target_or_mechanism": "Failed neural crest migration",
    "key_clue": "Blue-gray sacral patch in infants",
    "inferred": false,
+   "type": "pigment",
+   "sub": "",
    "band": "reticular",
    "bands": [
     "reticular",
@@ -2936,6 +3117,8 @@
    "target_or_mechanism": "Resident dDCs express CD206 (vs LC)",
    "key_clue": "CD206+",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -2953,6 +3136,8 @@
    "target_or_mechanism": "Histamine, IL-31, neurotransmitters",
    "key_clue": "Itch carried by C fibers with pain/temperature; neuropathic itch = nerve root, not skin",
    "inferred": true,
+   "type": "normal",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -2972,6 +3157,8 @@
    "target_or_mechanism": "Inflammation/wound healing; mast cell granule mediators (allergy)",
    "key_clue": "Mast cells near vessels",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis",
@@ -2991,6 +3178,8 @@
    "target_or_mechanism": "Memory T cells home via CLA -> E-selectin",
    "key_clue": "~2x T cells vs blood; essentially no B cells",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "fullepi",
@@ -3009,6 +3198,8 @@
    "target_or_mechanism": "Antiphospholipid Abs; thrombosis",
    "key_clue": "Purpura and necrosis of fingertips/toes",
    "inferred": false,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3027,6 +3218,8 @@
    "target_or_mechanism": "ANCA vs PR3/MPO activate neutrophils; no immune complexes",
    "key_clue": "Palpable purpura plus necrosis/gangrene",
    "inferred": true,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis",
@@ -3045,6 +3238,8 @@
    "target_or_mechanism": "HLA-B51; Rx apremilast, colchicine",
    "key_clue": "Recurrent oral + anogenital ulcers, uveitis; Mediterranean/West Asian",
    "inferred": true,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3063,6 +3258,8 @@
    "target_or_mechanism": "Dystrophic calcification in damaged tissue",
    "key_clue": "Firm white deposits; children with DM or CREST",
    "inferred": true,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis",
@@ -3081,6 +3278,8 @@
    "target_or_mechanism": "TGF-beta upregulation -> collagen overproduction; anti-Scl-70",
    "key_clue": "Diffuse skin thickening, mask-like face, early lung/kidney",
    "inferred": false,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3098,6 +3297,8 @@
    "target_or_mechanism": "IgA immune complexes",
    "key_clue": "Child with palpable purpura, arthritis, abdominal pain, orchitis, nephritis",
    "inferred": false,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3116,6 +3317,8 @@
    "target_or_mechanism": "Immune complex (IgG/IgM/IgA) deposition; infections, drugs",
    "key_clue": "Non-blanching palpable purpura on dependent legs",
    "inferred": false,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "papillary",
@@ -3135,6 +3338,8 @@
    "target_or_mechanism": "Anti-centromere Abs; TGF-beta fibrosis",
    "key_clue": "Calcinosis, Raynaud, esophageal dysmotility, sclerodactyly, telangiectasias",
    "inferred": false,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3152,6 +3357,8 @@
    "target_or_mechanism": "Antiphospholipid Abs -> hypercoagulability",
    "key_clue": "Net-like violaceous mottling; miscarriages, DVT",
    "inferred": false,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3169,6 +3376,8 @@
    "target_or_mechanism": "Localized collagen overproduction",
    "key_clue": "Indurated ivory-white plaque with lilac border",
    "inferred": false,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3187,6 +3396,8 @@
    "target_or_mechanism": "CTD microvasculopathy",
    "key_clue": "Nail fold erythema; dilated loops on magnification",
    "inferred": false,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis",
@@ -3205,6 +3416,8 @@
    "target_or_mechanism": "Endothelial dysfunction, inflammation, fibrosis",
    "key_clue": "White -> blue -> red digits with cold",
    "inferred": false,
+   "type": "autoimmune",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3223,6 +3436,8 @@
    "target_or_mechanism": "Foreign-body reaction to hair",
    "key_clue": "Sacrococcygeal cleft, young men; mimics infection",
    "inferred": true,
+   "type": "follicle",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis",
@@ -3241,6 +3456,8 @@
    "target_or_mechanism": "Vascular hyperreactivity; LL-37 promotes angiogenesis (VEGF)",
    "key_clue": "Central facial flushing/erythema with triggers (alcohol, heat, spice)",
    "inferred": false,
+   "type": "follicle",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3258,6 +3475,8 @@
    "target_or_mechanism": "Increased blood flow, usually inflammation",
    "key_clue": "Blanches with pressure",
    "inferred": true,
+   "type": "terms",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3275,6 +3494,8 @@
    "target_or_mechanism": "Keratinization by SCC cells",
    "key_clue": "Hallmark of invasive SCC",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3292,6 +3513,8 @@
    "target_or_mechanism": "BCC tumor-stroma interface",
    "key_clue": "Hallmark of BCC",
    "inferred": true,
+   "type": "terms",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3310,6 +3533,8 @@
    "target_or_mechanism": "Petechiae <5 mm (platelets), purpura 5-9 mm (vessel), ecchymosis >1 cm (coagulation)",
    "key_clue": "Does NOT blanch; palpable round = vasculitis",
    "inferred": true,
+   "type": "terms",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3327,6 +3552,8 @@
    "target_or_mechanism": "Dermal injury -> repair (only dermal injury scars)",
    "key_clue": "Color/texture deformity",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3344,6 +3571,8 @@
    "target_or_mechanism": "Vessel dilation",
    "key_clue": "Visible vessel (e.g., necrobiosis lipoidica)",
    "inferred": true,
+   "type": "terms",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3362,6 +3591,8 @@
    "target_or_mechanism": "Blastomyces, Histoplasma, Cryptococcus",
    "key_clue": "Non-healing crusted ulcerated papules; dx biopsy",
    "inferred": false,
+   "type": "infect",
+   "sub": "Fungal",
    "band": "dermis",
    "bands": [
     "dermis",
@@ -3381,6 +3612,8 @@
    "target_or_mechanism": "Trypanosoma cruzi via reduviid bug feces",
    "key_clue": "Unilateral periorbital edema (Romana sign)",
    "inferred": true,
+   "type": "infect",
+   "sub": "Bacterial & other",
    "band": "dermis",
    "bands": [
     "dermis",
@@ -3399,6 +3632,8 @@
    "target_or_mechanism": "Leishmania spp. via sandfly",
    "key_clue": "Nonhealing ulcer or crust; mucocutaneous form destroys nasal midline",
    "inferred": true,
+   "type": "infect",
+   "sub": "Bacterial & other",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3416,6 +3651,8 @@
    "target_or_mechanism": "Infection",
    "key_clue": "Well-defined border vs cellulitis",
    "inferred": false,
+   "type": "infect",
+   "sub": "Bacterial & other",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3434,6 +3671,8 @@
    "target_or_mechanism": "Borrelia burgdorferi via tick attached 24-36 h",
    "key_clue": "Expanding annular rash after tick bite; doxycycline",
    "inferred": true,
+   "type": "infect",
+   "sub": "Bacterial & other",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3451,6 +3690,8 @@
    "target_or_mechanism": "Rickettsia rickettsii (tick)",
    "key_clue": "Fever, headache, petechiae starting distally and spreading centrally",
    "inferred": true,
+   "type": "infect",
+   "sub": "Bacterial & other",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3469,6 +3710,8 @@
    "target_or_mechanism": "Hypersensitivity to bite saliva",
    "key_clue": "Itchy papules with central punctum; bed bugs in 'breakfast, lunch, dinner' line",
    "inferred": true,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3488,6 +3731,8 @@
    "target_or_mechanism": "Sphingomyelinase D venom",
    "key_clue": "Painful purpuric blister becoming necrotic; hemolysis rare",
    "inferred": true,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "dermis",
    "bands": [
     "dermis",
@@ -3507,6 +3752,8 @@
    "target_or_mechanism": "Dermatobia hominis (human botfly)",
    "key_clue": "Boil-like nodule with central punctum after Latin America travel",
    "inferred": true,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "dermis",
    "bands": [
     "dermis",
@@ -3525,6 +3772,8 @@
    "target_or_mechanism": "Strongyloides stercoralis",
    "key_clue": "Fast-moving urticarial track, often perianal",
    "inferred": true,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3543,6 +3792,8 @@
    "target_or_mechanism": "Hyperinfection in immunocompromised host",
    "key_clue": "Purpura around umbilicus in immunosuppressed patient",
    "inferred": true,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3560,6 +3811,8 @@
    "target_or_mechanism": "Tick head left in skin after pulling by body",
    "key_clue": "Persistent nodule at old tick bite",
    "inferred": true,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3577,6 +3830,8 @@
    "target_or_mechanism": "Idiopathic granulomatous; elevated ACE",
    "key_clue": "Red-brown non-annular papules/plaques; hilar adenopathy; Lofgren = EN + hilar LAD + arthritis",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3595,6 +3850,8 @@
    "target_or_mechanism": "Inflammatory response to cold, damp, nonfreezing exposure",
    "key_clue": "Tender violaceous papules on fingers/toes/ears; check for lupus if persistent",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3613,6 +3870,8 @@
    "target_or_mechanism": "Venous edema of the extremity",
    "key_clue": "Bright red weepy itchy leg rash mistaken for cellulitis; not painful",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3631,6 +3890,8 @@
    "target_or_mechanism": "Congenital vascular malformation; Rx vascular laser",
    "key_clue": "Flat red patch at birth, darkens/cobblestones, no regression; V1 -> Sturge-Weber",
    "inferred": true,
+   "type": "benign",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "papillary",
@@ -3650,6 +3911,8 @@
    "target_or_mechanism": "Vascular proliferation; increases with age",
    "key_clue": "Red dome papules on trunk, more with age",
    "inferred": true,
+   "type": "benign",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "papillary",
@@ -3668,6 +3931,8 @@
    "target_or_mechanism": "Persistent lymphocytic reaction to bite",
    "key_clue": "Bite that won't resolve; exaggerated bites suggest CLL",
    "inferred": true,
+   "type": "benign",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3685,6 +3950,8 @@
    "target_or_mechanism": "Reaction to minor trauma/bite/folliculitis",
    "key_clue": "Firm small papule; dimple sign on pinch",
    "inferred": false,
+   "type": "benign",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3692,7 +3959,7 @@
   },
   {
    "condition": "Epidermal inclusion cyst",
-   "lecture": "Description of Skin Lesions",
+   "lecture": "Description of Skin Lesions · Benign Skin Lesions",
    "category": "Neoplasm-benign",
    "compartments": [
     "Dermis (whole)"
@@ -3702,6 +3969,8 @@
    "target_or_mechanism": "Cyst",
    "key_clue": "Central punctum",
    "inferred": true,
+   "type": "benign",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3719,6 +3988,8 @@
    "target_or_mechanism": "Tension/burn wound healing",
    "key_clue": "Stays within wound, improves in months-1 yr",
    "inferred": true,
+   "type": "benign",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3738,6 +4009,8 @@
    "target_or_mechanism": "Vascular tumor; Rx propranolol / topical timolol",
    "key_clue": "Absent at birth, grows ~6 mo, then involutes to fibrofatty scar",
    "inferred": true,
+   "type": "benign",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis",
@@ -3756,6 +4029,8 @@
    "target_or_mechanism": "Benign melanocyte proliferation",
    "key_clue": "Raised, NOT pigmented (skin-colored)",
    "inferred": false,
+   "type": "benign",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3774,6 +4049,8 @@
    "target_or_mechanism": "Lymphovascular spread",
    "key_clue": "Satellite papules/nodules (often amelanotic) between primary and nodes; worst prognosis",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis",
@@ -3792,6 +4069,8 @@
    "target_or_mechanism": "Chronic inflammation/scarring",
    "key_clue": "SCC in scar present ~30-35 yrs; high-risk SCC",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3810,6 +4089,8 @@
    "target_or_mechanism": "Hedgehog pathway (PTCH)",
    "key_clue": "White/pink firm scar-like depressed plaque",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "reticular",
@@ -3828,6 +4109,8 @@
    "target_or_mechanism": "Clonal CD4+ T cells (monoclonal TCR rearrangement)",
    "key_clue": "Thick plaques then tumor nodules; erythroderma late",
    "inferred": false,
+   "type": "cancer",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3845,6 +4128,8 @@
    "target_or_mechanism": "Hedgehog pathway (PTCH)",
    "key_clue": "Pearly pink papule with telangiectasias, central umbilication/ulcer",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3864,6 +4149,8 @@
    "target_or_mechanism": "Leukemic CTCL; >1000 Sezary cells/mL",
    "key_clue": "Erythroderma >80% BSA with chills; dx by peripheral smear",
    "inferred": true,
+   "type": "cancer",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "fullepi",
@@ -3882,6 +4169,8 @@
    "target_or_mechanism": "UVA (315-400 nm)",
    "key_clue": "Wrinkles, atrophy, lost elasticity",
    "inferred": false,
+   "type": "sun",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3899,6 +4188,8 @@
    "target_or_mechanism": "Idiopathic; first intense spring sun on winter-covered skin",
    "key_clue": "Forearms/trunk; recurs yearly; dx of exclusion",
    "inferred": true,
+   "type": "sun",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3916,6 +4207,8 @@
    "target_or_mechanism": "Chronic cumulative UV (UVA)",
    "key_clue": "Yellow skin; cutis rhomboidalis nuchae on neck",
    "inferred": false,
+   "type": "sun",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3934,6 +4227,8 @@
    "target_or_mechanism": "Chronic sun + age >60",
    "key_clue": "Bruises on forearms/dorsal hands from minor trauma",
    "inferred": false,
+   "type": "sun",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3951,6 +4246,8 @@
    "target_or_mechanism": "Amiodarone, minocycline, hydroxychloroquine, silver, alkylators, kratom",
    "key_clue": "Blue-gray, sun-exposed (amiodarone nose)",
    "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3969,6 +4266,8 @@
    "target_or_mechanism": "Chronic heat (heating pad, space heater)",
    "key_clue": "Net-like pattern on back/legs",
    "inferred": true,
+   "type": "pigment",
+   "sub": "",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -3987,6 +4286,8 @@
    "target_or_mechanism": "Mast cell degranulation by pressure, cold, heat, water, exercise, sun",
    "key_clue": "Linear wheal after stroking skin ('skin writing'); pressure most common",
    "inferred": true,
+   "type": "rash",
+   "sub": "Urticaria",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -4004,6 +4305,8 @@
    "target_or_mechanism": "Vasculitis; low complement = systemic disease",
    "key_clue": "Painful > itchy wheals lasting >24 h that leave bruising",
    "inferred": true,
+   "type": "rash",
+   "sub": "Urticaria",
    "band": "dermis",
    "bands": [
     "dermis"
@@ -4022,6 +4325,8 @@
    "target_or_mechanism": "Medium-vessel vasculitis",
    "key_clue": "Necrosis/gangrene suggests medium-vessel disease",
    "inferred": true,
+   "type": "autoimmune",
+   "sub": "",
    "band": "subcutis",
    "bands": [
     "dermis",
@@ -4040,6 +4345,8 @@
    "target_or_mechanism": "Deepest layer involved",
    "key_clue": "Clark staging of melanoma",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "subcutis",
    "bands": [
     "subcutis"
@@ -4057,6 +4364,8 @@
    "target_or_mechanism": "Infection",
    "key_clue": "Diffuse, ill-defined border",
    "inferred": false,
+   "type": "infect",
+   "sub": "Bacterial & other",
    "band": "subcutis",
    "bands": [
     "subcutis"
@@ -4074,6 +4383,8 @@
    "target_or_mechanism": "Panniculitis",
    "key_clue": "Tender nodules",
    "inferred": true,
+   "type": "rash",
+   "sub": "Dermatitis & eczema",
    "band": "subcutis",
    "bands": [
     "subcutis"
@@ -4081,7 +4392,7 @@
   },
   {
    "condition": "Lipoma",
-   "lecture": "Description of Skin Lesions",
+   "lecture": "Description of Skin Lesions · Benign Skin Lesions",
    "category": "Neoplasm-benign",
    "compartments": [
     "Subcutis / fat"
@@ -4091,23 +4402,8 @@
    "target_or_mechanism": "Benign adipocyte tumor",
    "key_clue": "Large soft nodule",
    "inferred": true,
-   "band": "subcutis",
-   "bands": [
-    "subcutis"
-   ]
-  },
-  {
-   "condition": "Lipoma",
-   "lecture": "Benign Skin Lesions",
-   "category": "Neoplasm-benign",
-   "compartments": [
-    "Subcutis / fat"
-   ],
-   "primary": "Subcutis",
-   "layer_detail": "Encapsulated benign adipose tumor in subcutis",
-   "target_or_mechanism": "Fat; familial multiple lipomatosis",
-   "key_clue": "Soft compressible subcutaneous mass; <1% liposarcoma",
-   "inferred": false,
+   "type": "benign",
+   "sub": "",
    "band": "subcutis",
    "bands": [
     "subcutis"
@@ -4125,6 +4421,8 @@
    "target_or_mechanism": "Mast cell mediator-driven vascular leak",
    "key_clue": "Asymmetric massive swelling of lip, eyelid, tongue, hand",
    "inferred": false,
+   "type": "rash",
+   "sub": "Urticaria",
    "band": "subcutis",
    "bands": [
     "subcutis"
@@ -4145,6 +4443,8 @@
    "target_or_mechanism": "Decapitation secretion; active after puberty; bacteria -> odor",
    "key_clue": "Axillae/genitals; absent in thick skin",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "reticular",
@@ -4166,6 +4466,8 @@
    "target_or_mechanism": "Merocrine; watery sweat, thermoregulation",
    "key_clue": "Nearly all skin",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "reticular",
@@ -4175,7 +4477,7 @@
   },
   {
    "condition": "Pilosebaceous unit",
-   "lecture": "Histology of the Skin",
+   "lecture": "Histology of the Skin · Acne, Rosacea, and Other Follicular Disorders",
    "category": "Normal structure",
    "compartments": [
     "Hair follicle",
@@ -4187,27 +4489,11 @@
    "target_or_mechanism": "Arrector pili contraction = goosebumps",
    "key_clue": "Goosebumps",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "reticular",
-    "adnexa"
-   ]
-  },
-  {
-   "condition": "Pilosebaceous unit",
-   "lecture": "Acne, Rosacea, and Other Follicular Disorders",
-   "category": "Normal structure",
-   "compartments": [
-    "Hair follicle",
-    "Sebaceous gland"
-   ],
-   "primary": "Adnexa (follicle/glands)",
-   "layer_detail": "Hair shaft + follicle, sebaceous gland, arrector pili muscle",
-   "target_or_mechanism": "Site of acne, rosacea, HS",
-   "key_clue": "Sebaceous glands have androgen receptors",
-   "inferred": false,
-   "band": "adnexa",
-   "bands": [
     "adnexa"
    ]
   },
@@ -4224,6 +4510,8 @@
    "target_or_mechanism": "Holocrine secretion of sebum",
    "key_clue": "Absent from thick skin",
    "inferred": false,
+   "type": "normal",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4243,6 +4531,8 @@
    "target_or_mechanism": "C. acnes -> NLRP3/IL-1beta, TLR/IL-8, IL-12",
    "key_clue": "Papules, pustules, nodules, cysts on face/trunk; T-zone teens, U-zone adult women",
    "inferred": false,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4251,7 +4541,7 @@
   },
   {
    "condition": "Comedone",
-   "lecture": "Description of Skin Lesions",
+   "lecture": "Description of Skin Lesions · Acne, Rosacea, and Other Follicular Disorders",
    "category": "Follicular/Adnexal",
    "compartments": [
     "Hair follicle"
@@ -4261,24 +4551,8 @@
    "target_or_mechanism": "Open (blackhead) or closed (whitehead)",
    "key_clue": "Acne vulgaris",
    "inferred": false,
-   "band": "adnexa",
-   "bands": [
-    "adnexa"
-   ]
-  },
-  {
-   "condition": "Comedones (open/closed)",
-   "lecture": "Acne, Rosacea, and Other Follicular Disorders",
-   "category": "Follicular/Adnexal",
-   "compartments": [
-    "Hair follicle",
-    "Sebaceous gland"
-   ],
-   "primary": "Adnexa (follicle/glands)",
-   "layer_detail": "Follicle clogged with keratin debris and sebum; open = blackhead, closed = whitehead",
-   "target_or_mechanism": "Hyperkeratosis + androgen-driven sebum",
-   "key_clue": "Non-inflammatory acne lesion; absent in rosacea",
-   "inferred": false,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4297,6 +4571,8 @@
    "target_or_mechanism": "Chronic sun",
    "key_clue": "Comedones over zygomatic cheeks",
    "inferred": true,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4317,6 +4593,8 @@
    "target_or_mechanism": "TNF-alpha, IL-1beta, IL-36, IL-23/Th17 IL-17",
    "key_clue": "Recurrent nodules/sinus tracts in axilla, groin; culture negative",
    "inferred": false,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4337,6 +4615,8 @@
    "target_or_mechanism": "Sweat duct retention cyst",
    "key_clue": "Clear fluid-filled cyst on eyelid",
    "inferred": false,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4355,6 +4635,8 @@
    "target_or_mechanism": "Primary focal most common; genetic",
    "key_clue": "Rx aluminum chloride, anticholinergics, botox",
    "inferred": true,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4374,6 +4656,8 @@
    "target_or_mechanism": "Congenital hamartoma; rare secondary BCC",
    "key_clue": "Yellow-orange hairless plaque on scalp at birth",
    "inferred": false,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "fullepi",
@@ -4393,6 +4677,8 @@
    "target_or_mechanism": "Hair follicle (isthmus) epithelium; familial",
    "key_clue": "Scalp, often multiple, no punctum, rarely ruptures",
    "inferred": true,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4411,6 +4697,8 @@
    "target_or_mechanism": "Close shaving of curly hair",
    "key_clue": "Beard papules after shaving; less keloid than AKN",
    "inferred": false,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4430,6 +4718,8 @@
    "target_or_mechanism": "TLR2 -> KLK5 -> cathelicidin (LL-37); Demodex",
    "key_clue": "Papules/pustules on red face WITHOUT comedones",
    "inferred": false,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4449,6 +4739,8 @@
    "target_or_mechanism": "Chronic rosacea inflammation",
    "key_clue": "Large bulbous red nose",
    "inferred": true,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4467,6 +4759,8 @@
    "target_or_mechanism": "Sebaceous gland enlargement",
    "key_clue": "Yellow umbilicated papules on forehead/cheeks, middle age",
    "inferred": true,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4485,6 +4779,8 @@
    "target_or_mechanism": "Eccrine duct proliferation",
    "key_clue": "Small periocular papules",
    "inferred": false,
+   "type": "follicle",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4504,6 +4800,8 @@
    "target_or_mechanism": "Curly hairs after close clipper cut",
    "key_clue": "Keloidal papules/plaques on the nape",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Hair",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4523,6 +4821,8 @@
    "target_or_mechanism": "T cells attack anagen hair bulbs (autoimmune)",
    "key_clue": "Smooth coin-shaped patches, exclamation point hairs, regular nail pitting",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Hair",
    "band": "adnexa",
    "bands": [
     "adnexa",
@@ -4541,6 +4841,8 @@
    "target_or_mechanism": "Chemotherapy",
    "key_clue": "Diffuse loss over days during chemo",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Hair",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4558,6 +4860,8 @@
    "target_or_mechanism": "Genetic follicle hypersensitivity to DHT (5-alpha reductase)",
    "key_clue": "Temples/vertex (men); widened part, crown (women)",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Hair",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4576,6 +4880,8 @@
    "target_or_mechanism": "Unknown; genetic predisposition",
    "key_clue": "Vertex alopecia spreading outward in Black women",
    "inferred": true,
+   "type": "hairnail",
+   "sub": "Hair",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4596,6 +4902,8 @@
    "target_or_mechanism": "Cutaneous lupus",
    "key_clue": "Erythema, hypopigmentation, scale + alopecia; more common in Black patients",
    "inferred": true,
+   "type": "hairnail",
+   "sub": "Hair",
    "band": "adnexa",
    "bands": [
     "dej",
@@ -4617,6 +4925,8 @@
    "target_or_mechanism": "Follicular occlusion",
    "key_clue": "Boggy tunneling scalp abscesses with alopecia",
    "inferred": true,
+   "type": "hairnail",
+   "sub": "Hair",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4636,6 +4946,8 @@
    "target_or_mechanism": "Follicular variant of lichen planus",
    "key_clue": "Violaceous perifollicular papules -> smooth hypopigmented patches",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Hair",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4653,6 +4965,8 @@
    "target_or_mechanism": "Stress, illness, postpartum, drugs, iron/thyroid issues",
    "key_clue": "Diffuse shedding (bag of hair) ~3 months after trigger",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Hair",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4670,6 +4984,8 @@
    "target_or_mechanism": "Braids, ponytails pulling hair",
    "key_clue": "Hair loss along temporal/frontal hairline",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Hair",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4688,6 +5004,8 @@
    "target_or_mechanism": "Repetitive mechanical hair pulling",
    "key_clue": "Geometric patch, hairs of variable length, excoriations",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Hair",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4706,6 +5024,8 @@
    "target_or_mechanism": "Abnormal keratinocyte shedding; target of retinoids/salicylic acid",
    "key_clue": "First step in acne and HS",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4724,6 +5044,8 @@
    "target_or_mechanism": "Follicle destruction vs reversible cycle/immune disruption",
    "key_clue": "Follicular openings lost = scarring (permanent)",
    "inferred": false,
+   "type": "terms",
+   "sub": "",
    "band": "adnexa",
    "bands": [
     "dermis",
@@ -4742,6 +5064,8 @@
    "target_or_mechanism": "Malassezia",
    "key_clue": "Itchy monomorphic acne-like papules, no comedones",
    "inferred": false,
+   "type": "infect",
+   "sub": "Fungal",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4760,6 +5084,8 @@
    "target_or_mechanism": "T. rubrum",
    "key_clue": "Oral Rx (follicle involvement)",
    "inferred": false,
+   "type": "infect",
+   "sub": "Fungal",
    "band": "adnexa",
    "bands": [
     "corneum",
@@ -4779,6 +5105,8 @@
    "target_or_mechanism": "Dermatophytes need keratin",
    "key_clue": "Scaly alopecia, kerion, occipital LAD; oral Rx",
    "inferred": false,
+   "type": "infect",
+   "sub": "Fungal",
    "band": "adnexa",
    "bands": [
     "corneum",
@@ -4797,6 +5125,8 @@
    "target_or_mechanism": "Pediculus humanus capitis",
    "key_clue": "Itchy scalp; nits glued to shaft (pseudonits slide)",
    "inferred": false,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4814,6 +5144,8 @@
    "target_or_mechanism": "Demodex folliculorum overgrowth",
    "key_clue": "Follicular spines, pinpoint pustules; scraping shows mites",
    "inferred": false,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4831,6 +5163,8 @@
    "target_or_mechanism": "Pthirus pubis; sexual contact",
    "key_clue": "Pubic itch with pinpoint bites; eyelash lice",
    "inferred": false,
+   "type": "infect",
+   "sub": "Infestations & bites",
    "band": "adnexa",
    "bands": [
     "adnexa"
@@ -4848,6 +5182,8 @@
    "target_or_mechanism": "Pseudomonas aeruginosa green pigment",
    "key_clue": "Green nail complicating onycholysis",
    "inferred": false,
+   "type": "infect",
+   "sub": "Bacterial & other",
    "band": "nail",
    "bands": [
     "nail"
@@ -4866,6 +5202,8 @@
    "target_or_mechanism": "S. aureus (acute); Candida (chronic); hangnail entry",
    "key_clue": "Red, swollen, pus-filled nail fold",
    "inferred": false,
+   "type": "infect",
+   "sub": "Bacterial & other",
    "band": "nail",
    "bands": [
     "dermis",
@@ -4884,6 +5222,8 @@
    "target_or_mechanism": "Major illness or surgery",
    "key_clue": "Transverse grooves on all nails at once",
    "inferred": true,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
@@ -4901,6 +5241,8 @@
    "target_or_mechanism": "Pulmonary disease (lung cancer, CF, bronchiectasis, ILD)",
    "key_clue": "Wide distal digit, upside-down spoon nails",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
@@ -4919,6 +5261,8 @@
    "target_or_mechanism": "DIP osteoarthritis",
    "key_clue": "Clear gelatinous cyst at proximal nail fold + longitudinal nail groove",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "dermis",
@@ -4937,6 +5281,8 @@
    "target_or_mechanism": "Repetitive picking/pushing of cuticle",
    "key_clue": "Central washboard grooves, usually thumbs",
    "inferred": true,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
@@ -4954,6 +5300,8 @@
    "target_or_mechanism": "Renal disease",
    "key_clue": "Half white / half normal nails",
    "inferred": true,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
@@ -4971,6 +5319,8 @@
    "target_or_mechanism": "Iron deficiency anemia",
    "key_clue": "Spoon-shaped nails on multiple digits",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
@@ -4989,6 +5339,8 @@
    "target_or_mechanism": "Matrix melanocyte activation or nevus",
    "key_clue": "Narrow uniform streak, nail fold clear = benign; normal in darker skin",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "basale",
@@ -5007,6 +5359,8 @@
    "target_or_mechanism": "Psoriatic inflammation of nail unit",
    "key_clue": "Pitting, oil-drop yellow-brown color, onycholysis; predicts psoriatic arthritis; needs systemic tx",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
@@ -5025,6 +5379,8 @@
    "target_or_mechanism": "Improper trimming, toe malalignment",
    "key_clue": "Inflamed lateral great toenail fold",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "dermis",
@@ -5043,6 +5399,8 @@
    "target_or_mechanism": "Neglect, trauma, footwear, ischemia",
    "key_clue": "Ram's-horn great toenail in elderly",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
@@ -5060,6 +5418,8 @@
    "target_or_mechanism": "Trauma; psoriasis, fungus; photo-onycholysis (doxy, FQ, NSAIDs)",
    "key_clue": "Distal lifting of nail plate",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
@@ -5077,6 +5437,8 @@
    "target_or_mechanism": "HPV type 16",
    "key_clue": "Periungual/subungual keratotic lesion",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
@@ -5095,6 +5457,8 @@
    "target_or_mechanism": "Trauma (single nail); endocarditis (many nails)",
    "key_clue": "Dark linear streaks in nail bed",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "dermis",
@@ -5113,6 +5477,8 @@
    "target_or_mechanism": "Trauma",
    "key_clue": "Painful black nail after crush; drain if >=25% or painful",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
@@ -5131,6 +5497,8 @@
    "target_or_mechanism": "Malignant matrix melanocytes",
    "key_clue": "Broad irregular pigmented band, single digit, Hutchinson sign (nail fold pigment)",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "basale",
@@ -5149,6 +5517,8 @@
    "target_or_mechanism": "Liver disease",
    "key_clue": "Mostly white nails, pink distal band",
    "inferred": true,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
@@ -5166,6 +5536,8 @@
    "target_or_mechanism": "T. rubrum (also Candida, molds cause onychomycosis)",
    "key_clue": "Thick yellow asymmetric nails; confirm by KOH/culture; oral Rx",
    "inferred": false,
+   "type": "hairnail",
+   "sub": "Nail",
    "band": "nail",
    "bands": [
     "nail"
