@@ -4,181 +4,98 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skin Layers Map</title>
-<meta name="description" content="Skin & MSK dermatology by type of disorder and by where in the skin it happens: epidermal layers, junction, dermis, subcutis, adnexa.">
+<meta name="description" content="Skin & MSK dermatology laid out next to the layer of skin where each condition happens.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#fbf8f4; --panel:#ffffff; --ink:#2a2220; --muted:#6f625c; --line:#eadfd6; --soft:#f4ede6;
-  --accent:#0f7c86; --accent-soft:#e1f2f3; --star:#a1502e; --shadow:0 1px 2px rgba(60,30,20,.06),0 4px 14px rgba(60,30,20,.05);
-  --g-epi:#c97b5a; --g-dej:#6b52b5; --g-der:#c4566e; --g-sub:#c79a1e; --g-adn:#3f7f4f; --g-nail:#5d6b7a;
+  --bg:#fbf9f6; --panel:#ffffff; --ink:#2a2422; --muted:#7a6e68; --line:#ece4dc; --soft:#f5f0ea; --accent:#0f7c86; --star:#a1502e;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --bg:#191513; --panel:#221d1b; --ink:#f1e9e4; --muted:#b2a59e; --line:#3a312d; --soft:#2b2421;
-  --accent:#5cc6cf; --accent-soft:#1d3436; --star:#e59a72; --shadow:none;
+  --bg:#191614; --panel:#211c1a; --ink:#f0e9e4; --muted:#a99c95; --line:#342c28; --soft:#29221f; --accent:#5cc6cf; --star:#e59a72;
 }}
 :root[data-theme="dark"]{
-  --bg:#191513; --panel:#221d1b; --ink:#f1e9e4; --muted:#b2a59e; --line:#3a312d; --soft:#2b2421;
-  --accent:#5cc6cf; --accent-soft:#1d3436; --star:#e59a72; --shadow:none;
+  --bg:#191614; --panel:#211c1a; --ink:#f0e9e4; --muted:#a99c95; --line:#342c28; --soft:#29221f; --accent:#5cc6cf; --star:#e59a72;
 }
 *{box-sizing:border-box}
-html{scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
-button{font:inherit;color:inherit}
-header{max-width:1200px;margin:0 auto;padding:26px 16px 6px;display:flex;gap:16px;align-items:flex-start;justify-content:space-between}
-h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(25px,3.6vw,34px);margin:0 0 4px;letter-spacing:-.01em;cursor:pointer}
-.sub{color:var(--muted);margin:0;max-width:640px}
-.pill{border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:5px 11px;font-weight:500;font-size:13px;cursor:pointer;white-space:nowrap}
-.pill.on{background:var(--accent);border-color:var(--accent);color:#fff}
-.wrap{max-width:1200px;margin:0 auto;padding:10px 16px 50px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:26px;align-items:start}
-aside{position:sticky;top:12px}
-.diagram{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:var(--shadow)}
-.diagram h3{margin:2px 4px 8px;font-size:13px;color:var(--muted);font-weight:600}
-.diagram svg{width:100%;height:auto;display:block}
-.band{cursor:pointer;transition:opacity .15s, filter .15s}
-.band:hover{filter:brightness(1.06) saturate(1.1)}
-svg.filtering .band:not(.on){opacity:.3}
-.lbl{font:600 10.5px Inter,sans-serif;fill:#3b2a24;pointer-events:none}
-.lbl.light{fill:#fff}
-.cnt{font:600 10.5px Inter,sans-serif;fill:var(--muted);pointer-events:none}
-.extra{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
-.hint{color:var(--muted);font-size:12px;margin:8px 2px 0}
-.typebar{position:sticky;top:0;z-index:6;background:var(--bg);padding:10px 0 8px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin}
-.typebar:empty{display:none}
-.tchip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:500;cursor:pointer;white-space:nowrap}
-.tchip i{width:9px;height:9px;border-radius:50%;flex:none}
-.tchip.on{color:#fff;border-color:transparent}
-.tchip.on i{background:#fff!important}
-.tchip small{opacity:.7;font-weight:600}
-.intro{margin:4px 0 14px;color:var(--muted)}
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-.tile{position:relative;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px 18px;cursor:pointer;box-shadow:var(--shadow);transition:transform .15s,border-color .15s;overflow:hidden}
-.tile::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c)}
-.tile:hover{transform:translateY(-2px);border-color:var(--c)}
-.tile h3{margin:0 0 2px;font-size:16px}
-.tile .n{color:var(--muted);font-size:13px}
-.tile .ex{color:var(--muted);font-size:13px;margin:8px 0 10px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.tiles.ref .tile .where{margin-top:8px}
-.where{display:flex;height:7px;border-radius:4px;overflow:hidden;background:var(--soft)}
-.where span{display:block;height:100%}
-.legend{display:flex;flex-wrap:wrap;gap:4px 12px;margin:16px 0 0;font-size:12px;color:var(--muted)}
-.legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;vertical-align:-1px}
-.refh{margin:22px 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
-.tiles.ref .tile{padding:11px 14px 11px 18px}
-.listhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 12px}
-.listhead h2{margin:0;font-size:22px;font-family:Fraunces,Georgia,serif;font-weight:600;margin-right:auto}
-.listhead input{flex:1 1 200px;max-width:320px;min-width:0;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 12px;font:inherit;color:var(--ink)}
-.subs{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 12px}
-.chipf{display:inline-flex;align-items:center;gap:6px;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:5px 9px 5px 12px;font-weight:600;font-size:13px}
-.chipf button{border:0;background:none;cursor:pointer;font-size:15px;line-height:1;padding:0 2px;color:inherit}
-.layer{margin-bottom:18px}
-.layer h4{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
-.layer h4 .dot{width:10px;height:10px;border-radius:3px}
-.layer h4 small{font-weight:500;text-transform:none;letter-spacing:0}
-.rows{background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
-.rows details{border-top:1px solid var(--line)}
-.rows details:first-child{border-top:0}
-main{min-width:0}
-.rows summary{list-style:none;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr) 136px;gap:12px;align-items:baseline;padding:9px 12px;cursor:pointer}
-.rows summary::-webkit-details-marker{display:none}
-.rows summary:hover{background:var(--soft)}
-.rows details[open] summary{background:var(--soft)}
-summary .nm{font-weight:600}
-summary .wh{color:var(--muted);font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-details[open] summary .wh{white-space:normal;color:var(--ink)}
-summary .tg{justify-self:end;font-size:11.5px;color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1px 6px;white-space:nowrap}
-.body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 18px;padding:10px 12px 8px;font-size:14px}
-.body div b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:1px}
-.tags{display:flex;flex-wrap:wrap;gap:4px;padding:2px 12px 12px}
-.tag{font-size:11.5px;border-radius:6px;padding:1px 6px;background:var(--soft);color:var(--muted);border:1px solid var(--line)}
-.star{color:var(--star);font-weight:700;margin-left:2px;cursor:help}
-.empty{color:var(--muted);padding:30px 0;text-align:center}
-footer{max-width:1200px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:13px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+button,select,input{font:inherit;color:inherit}
+.page{max-width:920px;margin:0 auto;padding:34px 16px 50px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(25px,4vw,32px);margin:0;letter-spacing:-.01em}
+.lede{color:var(--muted);margin:4px 0 22px}
+.ghost{border:0;background:none;color:var(--muted);cursor:pointer;padding:4px 0;font-size:13.5px}
+.ghost:hover{color:var(--accent)}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.controls label{color:var(--muted);font-size:14px}
+.controls select,.controls input{border:1px solid var(--line);background:var(--panel);border-radius:9px;padding:8px 11px;min-width:0}
+#type{font-weight:600}
+.controls input{flex:1 1 160px;max-width:260px;margin-left:auto}
+/* the skin */
+.skin{display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:6px}
+.grp{display:contents}
+.bracket{border-radius:6px;color:#fff;font:600 10.5px Inter,sans-serif;letter-spacing:.12em;writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;justify-content:center;margin:1px 0}
+.rows{display:flex;flex-direction:column}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);min-height:30px}
+.swatch span{background:rgba(255,250,244,.72);border-radius:4px;padding:0 4px;margin-left:-4px}
+.s-basale span,.s-dej span{background:none}
+.swatch{position:relative;padding:6px 10px;font-size:12px;font-weight:600;color:#3b2a24;display:flex;align-items:flex-start;line-height:1.25}
+.row.empty .swatch{padding-top:5px;padding-bottom:5px}
+.names{padding:6px 0 7px 14px;border-bottom:1px dashed var(--line);font-size:14.5px;line-height:1.35;display:flex;flex-wrap:wrap;gap:5px 18px;align-content:flex-start}
+.row:last-child .names{border-bottom:0}
+.row.empty .names{color:var(--line);font-size:13px}
+.nm{border:0;background:none;padding:0;cursor:pointer;color:var(--ink);text-align:left}
+.nm:hover,.nm.on{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.sep{color:var(--muted);opacity:.5;margin:0 7px}
+.star{color:var(--star);font-weight:600;margin-left:1px}
+.card{flex:1 0 100%;margin:4px 0 2px;padding:10px 12px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;background:var(--panel);font-size:14px;line-height:1.5}
+.card h4{margin:0 0 4px;font-size:15px}
+.card div{margin-top:3px}
+.card b{font-weight:600;color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;margin-right:6px}
+.card .x{float:right;border:0;background:none;color:var(--muted);cursor:pointer;font-size:18px;line-height:1;padding:0 2px}
+/* layer looks */
+.s-corneum{background:repeating-linear-gradient(180deg,#f1e2c4 0 6px,#e6d2ab 6px 7px)}
+.s-lucidum{background:#fbf4e6}
+.s-granulosum{background:radial-gradient(circle,#8a553a 1.2px,transparent 1.6px) 0 0/8px 8px,#ecc59f}
+.s-spinosum{background:radial-gradient(circle at 50% 50%,transparent 5px,rgba(154,95,72,.28) 5.5px,transparent 6.5px) 0 0/14px 12px,#e8b49a}
+.s-basale{background:radial-gradient(circle,#3d2318 3px,transparent 3.5px) 22px 50%/46px 100% repeat-x,#a35d45;color:#fff}
+.s-fullepi{background:linear-gradient(180deg,#f1e2c4,#ecc59f 30%,#e8b49a 60%,#a35d45)}
+.s-dej{background:#6b52b5;color:#fff}
+.s-papillary{background:radial-gradient(ellipse at 50% 100%,transparent 6px,rgba(176,90,112,.25) 6.5px,transparent 7.5px) 0 0/16px 14px,#f6c6cf}
+.s-reticular{background:repeating-linear-gradient(170deg,#e59aa8 0 7px,#d9879a 7px 9px)}
+.s-dermis{background:repeating-linear-gradient(170deg,#eaa9b5 0 7px,#e099a8 7px 9px)}
+.s-subcutis{background:radial-gradient(circle,#fff6d6 7px,#d8b44a 7.5px,transparent 8.5px) 0 0/20px 18px,#f3d57f}
+.s-adnexa{background:linear-gradient(90deg,transparent 46%,#3d2318 46% 49%,transparent 49%) 0 0/40px 100%,#cfe2c8}
+.s-nail{background:linear-gradient(180deg,#f1e6e2,#e3d3cf)}
+.gap{height:14px}
+.extra .bracket{background:#8c8580}
+footer{max-width:920px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:12.5px}
 footer summary{cursor:pointer}
-footer ul{columns:2;padding-left:18px}
-.layerstrip{display:none}
-@media (max-width:860px){
-  .wrap{grid-template-columns:minmax(0,1fr)}
-  aside{display:none}
-  .layerstrip{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px}
-}
+footer ul{padding-left:18px}
 @media (max-width:640px){
-  header{flex-direction:column;gap:8px}
-  .rows summary{grid-template-columns:minmax(0,1fr) auto}
-  summary .wh{grid-column:1/-1;grid-row:2}
-  .body{grid-template-columns:1fr}
-  footer ul{columns:1}
-  .tiles{grid-template-columns:1fr 1fr;gap:8px}
-  .tile{padding:11px 11px 10px 15px}
-  .tile h3{font-size:14.5px}
-  .tile .ex{display:none}
-  .tile .where{margin-top:8px}
+  .row{grid-template-columns:92px minmax(0,1fr)}
+  .swatch{font-size:11px;padding:6px 7px}
+  .names{padding-left:10px;font-size:14px;flex-direction:column;gap:6px}
+  .controls input{max-width:none;margin-left:0}
+  .skin{grid-template-columns:18px minmax(0,1fr);column-gap:4px}
+  .bracket{font-size:9px}
 }
 </style>
 </head>
 <body>
-<header>
-  <div>
-    <h1 id="home">Where it happens in the skin</h1>
-    <p class="sub">The Skin &amp; MSK derm lectures by type of disorder, then by where in the skin each one happens.</p>
+<div class="page">
+  <div class="top"><h1>Where it happens in the skin</h1><button class="ghost" id="theme" type="button">Dark mode</button></div>
+  <p class="lede">Skin &amp; MSK derm, laid out next to the layer where each condition happens. Tap a name for details.</p>
+  <div class="controls">
+    <label for="type">Show</label>
+    <select id="type"></select>
+    <select id="sub" aria-label="Kind" hidden></select>
+    <input id="q" type="search" placeholder="Search" autocomplete="off">
   </div>
-  <button class="pill" id="theme" type="button">Dark mode</button>
-</header>
-<div class="wrap">
-  <aside>
-    <div class="diagram">
-      <h3 id="dtitle">Tap a layer</h3>
-      <svg id="skin" viewBox="0 0 290 520" role="img" aria-label="Skin cross-section; tap a layer to filter">
-        <defs>
-          <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.3" fill="#7a4a2e" opacity=".55"/></pattern>
-          <pattern id="cells" width="16" height="12" patternUnits="userSpaceOnUse"><path d="M0 6 L4 0 H12 L16 6 L12 12 H4 Z" fill="none" stroke="#9a5f48" stroke-opacity=".35"/></pattern>
-          <pattern id="fibers" width="30" height="10" patternUnits="userSpaceOnUse"><path d="M0 5 Q7.5 0 15 5 T30 5" fill="none" stroke="#8d2f45" stroke-opacity=".35" stroke-width="1.6"/></pattern>
-          <pattern id="loose" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M2 10 Q7 2 12 9" fill="none" stroke="#b05a70" stroke-opacity=".3"/></pattern>
-          <pattern id="fat" width="26" height="22" patternUnits="userSpaceOnUse"><circle cx="13" cy="11" r="9.5" fill="#fff6d6" stroke="#c9a33a" stroke-opacity=".55"/></pattern>
-        </defs>
-        <g class="band" data-b="subcutis"><rect x="34" y="392" width="226" height="128" fill="#f6dc8e"/><rect x="34" y="392" width="226" height="128" fill="url(#fat)"/></g>
-        <g class="band" data-b="reticular"><rect x="34" y="250" width="226" height="142" fill="#e59aa8"/><rect x="34" y="250" width="226" height="142" fill="url(#fibers)"/></g>
-        <g class="band" data-b="papillary"><path d="M34 250 V196 Q46 168 59 196 T84 196 T109 196 T134 196 T159 196 T184 196 T209 196 T234 196 T259 196 V250 Z" fill="#f6c6cf"/><path d="M34 250 V196 Q46 168 59 196 T84 196 T109 196 T134 196 T159 196 T184 196 T209 196 T234 196 T259 196 V250 Z" fill="url(#loose)"/></g>
-        <g class="band" data-b="corneum"><rect x="34" y="20" width="226" height="34" fill="#f1e2c4"/><path d="M34 28 H260 M34 36 H260 M34 44 H260" stroke="#c9ab7c" stroke-opacity=".7"/></g>
-        <g class="band" data-b="lucidum"><rect x="34" y="54" width="226" height="12" fill="#fbf4e6"/></g>
-        <g class="band" data-b="granulosum"><rect x="34" y="66" width="226" height="28" fill="#ecc59f"/><rect x="34" y="66" width="226" height="28" fill="url(#dots)"/></g>
-        <g class="band" data-b="spinosum"><path d="M34 94 H260 V178 Q246 154 234 180 T209 180 T184 180 T159 180 T134 180 T109 180 T84 180 T59 180 Q46 154 34 178 Z" fill="#e8b49a"/><path d="M34 94 H260 V178 Q246 154 234 180 T209 180 T184 180 T159 180 T134 180 T109 180 T84 180 T59 180 Q46 154 34 178 Z" fill="url(#cells)"/></g>
-        <g class="band" data-b="basale"><path d="M34 182 Q46 158 59 186 T84 186 T109 186 T134 186 T159 186 T184 186 T209 186 T234 186 T259 186" fill="none" stroke="#9b5640" stroke-width="11"/>
-          <circle cx="96" cy="187" r="3.4" fill="#3d2318"/><circle cx="171" cy="187" r="3.4" fill="#3d2318"/><circle cx="246" cy="186" r="3.4" fill="#3d2318"/></g>
-        <g class="band" data-b="dej"><path d="M34 191 Q46 166 59 193 T84 193 T109 193 T134 193 T159 193 T184 193 T209 193 T234 193 T259 193" fill="none" stroke="#6b52b5" stroke-width="3.5"/><path d="M34 191 Q46 166 59 193 T84 193 T109 193 T134 193 T159 193 T184 193 T209 193 T234 193 T259 193" fill="none" stroke="transparent" stroke-width="12" pointer-events="stroke"/></g>
-        <g class="band" data-b="adnexa">
-          <path d="M196 6 L200 20 L201 360 Q201 384 210 386 Q219 384 219 360 L220 20 L224 6" fill="#d9a07f" stroke="#7d4a33" stroke-width="1.2"/>
-          <path d="M210 0 L210 370" stroke="#3d2318" stroke-width="2.4"/>
-          <ellipse cx="190" cy="232" rx="11" ry="16" fill="#f3e3a0" stroke="#a88a2a"/>
-          <path d="M78 196 L78 330 Q66 352 78 360 Q92 368 86 350 Q80 336 92 344" fill="none" stroke="#3f7f4f" stroke-width="3.4" stroke-linecap="round"/>
-        </g>
-        <g class="band" data-b="fullepi"><rect x="0" y="20" width="28" height="164" rx="5" fill="#c97b5a"/><text class="lbl light" transform="translate(18 102) rotate(-90)" text-anchor="middle">EPIDERMIS</text></g>
-        <g class="band" data-b="dermis"><rect x="0" y="198" width="28" height="194" rx="5" fill="#c4566e"/><text class="lbl light" transform="translate(18 295) rotate(-90)" text-anchor="middle">DERMIS</text></g>
-        <g class="band" data-b="subcutis"><rect x="0" y="398" width="28" height="122" rx="5" fill="#c79a1e"/><text class="lbl light" transform="translate(18 459) rotate(-90)" text-anchor="middle">SUBCUTIS</text></g>
-        <text class="lbl" x="40" y="41">Corneum</text>
-        <text class="lbl" x="40" y="63.5" style="font-size:9px">Lucidum</text>
-        <text class="lbl" x="40" y="84">Granulosum</text>
-        <text class="lbl" x="40" y="128">Spinosum</text>
-        <text class="lbl" x="104" y="170">Basale</text>
-        <text class="lbl" x="96" y="214" fill="#4b3699">Basement membrane</text>
-        <text class="lbl" x="96" y="240">Papillary dermis</text>
-        <text class="lbl" x="96" y="320">Reticular dermis</text>
-        <text class="lbl" x="96" y="460">Subcutaneous fat</text>
-        <text class="lbl" x="226" y="300" style="font-size:9.5px" transform="rotate(-90 236 300)">Follicle</text>
-        <g id="counts"></g>
-      </svg>
-      <div class="extra" id="extra"></div>
-      <p class="hint">Numbers = conditions in that layer for what you're viewing. Tap again to clear.</p>
-    </div>
-  </aside>
-  <main>
-    <nav class="typebar" id="typebar" aria-label="Type of disorder"></nav>
-    <div class="layerstrip" id="layerstrip"></div>
-    <div id="out"></div>
-  </main>
+  <div class="skin" id="skin"></div>
 </div>
 <footer>
-  <p><span class="star">*</span> = the lecture describes the finding but doesn't name the layer, so it's placed from standard pathology. Made from the AWSOM Skin &amp; MSK lectures; check anything that matters against the lecture.</p>
+  <p><span class="star">*</span> Layer placed from standard pathology; the lecture describes it without naming the layer. Made from the AWSOM Skin &amp; MSK lectures.</p>
   <details><summary>Lectures covered</summary><ul id="lecs"></ul></details>
 </footer>
 <script>
@@ -186,129 +103,68 @@ const DATA = {"bands": [{"key": "corneum", "label": "Stratum corneum", "group": 
 const BANDS = DATA.bands, ROWS = DATA.rows, TYPES = DATA.types;
 const BY = Object.fromEntries(BANDS.map(b => [b.key, b]));
 const TY = Object.fromEntries(TYPES.map(t => [t.key, t]));
-const GROUPS = [['Epidermis','var(--g-epi)'],['Junction','var(--g-dej)'],['Dermis','var(--g-der)'],['Below the dermis','var(--g-sub)'],['Adnexa','var(--g-adn)'],['Nail','var(--g-nail)']];
-const GCOL = Object.fromEntries(GROUPS);
-const GSHORT = {Epidermis:'Epidermis',Junction:'Junction',Dermis:'Dermis','Below the dermis':'Subcutis',Adnexa:'Follicles & glands',Nail:'Nail'};
-const st = {type:'', band:'', sub:'', q:''};
+const GROUPS = [
+  {label:'EPIDERMIS', color:'#c97b5a', bands:['corneum','lucidum','granulosum','spinosum','basale','fullepi']},
+  {label:'', color:'#6b52b5', bands:['dej']},
+  {label:'DERMIS', color:'#c4566e', bands:['papillary','reticular','dermis']},
+  {label:'FAT', color:'#c79a1e', bands:['subcutis']},
+  {label:'', color:'', bands:[], gap:true},
+  {label:'ALSO', color:'#8c8580', bands:['adnexa','nail']},
+];
+const SHORT = {fullepi:'Whole epidermis', dej:'Basement membrane (DEJ)', dermis:'Whole dermis, vessels, nerves', adnexa:'Follicles & glands'};
+const st = {type:'blister', sub:'', q:'', open:''};
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const star = r => r.inferred ? '<span class="star" title="Layer placed from standard pathology">*</span>' : '';
-const svg = document.getElementById('skin');
-const out = document.getElementById('out');
 const isRef = r => TY[r.type].ref;
+const key = r => r.condition + '|' + r.lecture;
 
-// #infect, #infect/basale, #all/basale
-function readHash() {
-  const [t, b] = decodeURIComponent(location.hash.slice(1)).split('/');
-  st.type = (TY[t] || t === 'all') ? t : ''; st.band = BY[b] ? b : ''; st.sub = ''; st.q = '';
-  if (st.band && !st.type) st.type = 'all';
-}
-function writeHash() {
-  const h = st.type ? '#' + st.type + (st.band ? '/' + st.band : '') : '';
-  if (location.hash !== h) history.replaceState(null, '', h || location.pathname);
-}
-addEventListener('hashchange', () => { readHash(); render(); });
+try { const h = decodeURIComponent(location.hash.slice(1)); if (TY[h] || h === 'all') st.type = h; } catch (e) {}
 
-const pool = () => ROWS.filter(r => !st.type || st.type === 'all' ? !isRef(r) : r.type === st.type);
-function visible() {
-  return pool().filter(r => (!st.band || r.bands.includes(st.band)) && (!st.sub || r.sub === st.sub) &&
-    (!st.q || [r.condition, r.layer_detail, r.target_or_mechanism, r.key_clue, r.lecture, r.sub, ...(r.compartments||[])].join(' ').toLowerCase().includes(st.q)));
-}
+const typeSel = document.getElementById('type'), subSel = document.getElementById('sub'), q = document.getElementById('q');
+const n = k => ROWS.filter(r => r.type === k).length;
+typeSel.innerHTML = `<option value="all">All diseases (${ROWS.filter(r => !isRef(r)).length})</option>` +
+  TYPES.filter(t => !t.ref).map(t => `<option value="${t.key}">${esc(t.label)} (${n(t.key)})</option>`).join('') +
+  `<optgroup label="Reference">${TYPES.filter(t => t.ref).map(t => `<option value="${t.key}">${esc(t.label)} (${n(t.key)})</option>`).join('')}</optgroup>`;
+typeSel.value = st.type;
 
-const countPos = {corneum:41, lucidum:63.5, granulosum:84, spinosum:128, basale:176, dej:212, papillary:240, reticular:320, subcutis:460};
-function drawCounts() {
-  const p = pool();
-  const n = k => p.filter(r => r.bands.includes(k)).length;
-  document.getElementById('counts').innerHTML = Object.entries(countPos).map(([k, y]) =>
-    `<text class="cnt" x="287" y="${y}" text-anchor="end">${n(k) || ''}</text>`).join('');
-  document.getElementById('extra').innerHTML = ['fullepi','dermis','adnexa','nail'].map(k => n(k)
-    ? `<button class="pill${st.band === k ? ' on' : ''}" data-b="${k}" type="button">${esc(BY[k].label)} · ${n(k)}</button>` : '').join('');
-  document.getElementById('layerstrip').innerHTML = `<button class="pill${!st.band ? ' on' : ''}" data-b="" type="button">All layers</button>` +
-    BANDS.map(b => n(b.key) ? `<button class="pill${st.band === b.key ? ' on' : ''}" data-b="${b.key}" type="button">${esc(b.label)} · ${n(b.key)}</button>` : '').join('');
-  svg.classList.toggle('filtering', !!st.band);
-  svg.querySelectorAll('.band').forEach(el => el.classList.toggle('on', el.dataset.b === st.band));
-  document.getElementById('dtitle').textContent = st.band ? BY[st.band].label : 'Tap a layer';
-}
+const pool = () => ROWS.filter(r => st.type === 'all' ? !isRef(r) : r.type === st.type);
+const visible = () => pool().filter(r => (!st.sub || r.sub === st.sub) &&
+  (!st.q || [r.condition, r.layer_detail, r.target_or_mechanism, r.key_clue, r.lecture, r.sub].join(' ').toLowerCase().includes(st.q)));
 
-function typebar() {
-  const chip = (k, label, color, n) => `<button class="tchip${st.type === k ? ' on' : ''}" data-t="${k}" type="button"${st.type === k ? ` style="background:${color}"` : ''}><i style="background:${color}"></i>${esc(label)} <small>${n}</small></button>`;
-  document.getElementById('typebar').innerHTML = st.type
-    ? chip('all', 'All diseases', 'var(--accent)', ROWS.filter(r => !isRef(r)).length) +
-      TYPES.map(t => chip(t.key, t.label, t.color, ROWS.filter(r => r.type === t.key).length)).join('')
-    : '';
-}
-
-function whereBar(rs) {
-  const n = rs.length || 1;
-  return '<div class="where">' + GROUPS.map(([g, c]) => {
-    const k = rs.filter(r => BY[r.band].group === g).length;
-    return k ? `<span style="width:${100 * k / n}%;background:${c}" title="${GSHORT[g]}: ${k}"></span>` : '';
-  }).join('') + '</div>';
-}
-
-function landing() {
-  const examples = rs => [...new Set(rs.map(r => r.condition.replace(/ \(.*/, '')))].slice(0, 5).join(', ');
-  const tile = t => { const rs = ROWS.filter(r => r.type === t.key);
-    return `<button class="tile" data-t="${t.key}" type="button" style="--c:${t.color}"><h3>${esc(t.label)}</h3><div class="n">${rs.length} ${t.ref ? 'entries' : 'conditions'}</div>
-      ${t.ref ? '' : `<div class="ex">${esc(examples(rs))}…</div>`}${whereBar(rs)}</button>`; };
-  const dis = ROWS.filter(r => !isRef(r));
-  out.innerHTML = `<p class="intro">Pick a type of disorder, or tap a layer on the skin to see everything that happens there.</p>
-    <div class="tiles">${TYPES.filter(t => !t.ref).map(tile).join('')}
-      <button class="tile" data-t="all" type="button" style="--c:var(--accent)"><h3>All diseases</h3><div class="n">${dis.length} conditions</div><div class="ex">Every type together, sorted by layer</div>${whereBar(dis)}</button></div>
-    <div class="legend">Bars show where each type happens: ${GROUPS.map(([g, c]) => `<span><i style="background:${c}"></i>${GSHORT[g]}</span>`).join('')}</div>
-    <div class="refh">Reference</div>
-    <div class="tiles ref">${TYPES.filter(t => t.ref).map(tile).join('')}</div>`;
-}
-
-function rowHtml(r) {
-  return `<details><summary><span class="nm">${esc(r.condition)}${star(r)}</span><span class="wh">${esc(r.layer_detail)}</span>${r.sub && !st.sub ? `<span class="tg">${esc(r.sub)}</span>` : '<span></span>'}</summary>
-    <div class="body"><div><b>Target / mechanism</b>${esc(r.target_or_mechanism) || '—'}</div><div><b>Clue</b>${esc(r.key_clue) || '—'}</div><div><b>Lecture</b>${esc(r.lecture)}</div></div>
-    <div class="tags">${(r.compartments||[]).map(c => `<span class="tag">${esc(c)}</span>`).join('')}</div></details>`;
-}
-
-function listBody() {
-  const rs = visible();
-  if (!rs.length) return '<p class="empty">Nothing matches.</p>';
-  return BANDS.map(b => {
-    const items = rs.filter(r => (st.band || r.band) === b.key);
-    if (!items.length) return '';
-    return `<section class="layer"><h4><span class="dot" style="background:${GCOL[b.group]}"></span>${esc(b.label)} <small>· ${items.length}</small></h4><div class="rows">${items.map(rowHtml).join('')}</div></section>`;
-  }).join('');
-}
-
-function list() {
-  const t = TY[st.type];
-  const title = t ? t.label : 'All diseases';
-  const subs = [...new Set(pool().map(r => r.sub).filter(Boolean))];
-  out.innerHTML = `<div class="listhead"><h2>${esc(title)}</h2>
-    ${st.band ? `<span class="chipf">${esc(BY[st.band].label)}<button type="button" data-clear="band" aria-label="Clear layer">×</button></span>` : ''}
-    <button class="pill" type="button" id="xall">Open all</button>
-    <input id="q" type="search" placeholder="Search ${esc(title.toLowerCase())}…" value="${esc(st.q)}" autocomplete="off"></div>
-    ${subs.length > 1 ? `<div class="subs"><button class="pill${!st.sub ? ' on' : ''}" data-s="" type="button">All</button>${subs.map(s =>
-      `<button class="pill${st.sub === s ? ' on' : ''}" data-s="${esc(s)}" type="button">${esc(s)} · ${pool().filter(r => r.sub === s).length}</button>`).join('')}</div>` : ''}
-    <div id="lst">${listBody()}</div>`;
-  const q = document.getElementById('q');
-  q.oninput = () => { st.q = q.value.trim().toLowerCase(); document.getElementById('lst').innerHTML = listBody(); };
-  document.getElementById('xall').onclick = e => { const all = [...out.querySelectorAll('#lst details')]; const open = !all.every(d => d.open);
-    all.forEach(d => d.open = open); e.target.textContent = open ? 'Close all' : 'Open all'; };
+function card(r) {
+  return `<div class="card"><button class="x" type="button" data-close aria-label="Close">×</button><h4>${esc(r.condition)}${r.inferred ? '<span class="star">*</span>' : ''}</h4>
+    <div><b>Where</b>${esc(r.layer_detail)}</div>
+    ${r.target_or_mechanism ? `<div><b>Mechanism</b>${esc(r.target_or_mechanism)}</div>` : ''}
+    ${r.key_clue ? `<div><b>Clue</b>${esc(r.key_clue)}</div>` : ''}
+    <div><b>Lecture</b>${esc(r.lecture)}</div></div>`;
 }
 
 function render() {
-  typebar(); drawCounts(); writeHash();
-  if (!st.type) landing(); else list();
+  const subs = [...new Set(pool().map(r => r.sub).filter(Boolean))];
+  subSel.hidden = subs.length < 2;
+  subSel.innerHTML = '<option value="">Every kind</option>' + subs.map(s => `<option${st.sub === s ? ' selected' : ''}>${esc(s)}</option>`).join('');
+  const rs = visible();
+  document.getElementById('skin').innerHTML = GROUPS.map(g => {
+    if (g.gap) return '<div class="gap"></div><div class="gap"></div>';
+    const rows = g.bands.map(b => {
+      const items = rs.filter(r => r.band === b);
+      const open = items.find(r => key(r) === st.open);
+      return `<div class="row${items.length ? '' : ' empty'}"><div class="swatch s-${b}"><span>${esc(SHORT[b] || BY[b].label)}</span></div>
+        <div class="names">${items.length ? items.map(r => `<button class="nm${open === r ? ' on' : ''}" type="button" data-k="${esc(key(r))}">${esc(r.condition)}${r.inferred ? '<span class="star">*</span>' : ''}</button>`).join('') : '—'}
+        ${open ? card(open) : ''}</div></div>`;
+    }).join('');
+    return `<div class="bracket" style="background:${g.color}">${g.label}</div><div class="rows">${rows}</div>`;
+  }).join('');
+  const h = '#' + st.type;
+  if (location.hash !== h) history.replaceState(null, '', h || location.pathname + location.search);
 }
-function go(patch) { Object.assign(st, patch); render(); if (st.type) window.scrollTo({top: Math.min(scrollY, document.querySelector('main').offsetTop - 8)}); }
 
-function setBand(k) { go({band: st.band === k ? '' : k, sub: '', type: st.type || 'all'}); }
-svg.addEventListener('click', e => { const b = e.target.closest('.band'); if (b) setBand(b.dataset.b); });
-document.getElementById('extra').addEventListener('click', e => { const b = e.target.closest('[data-b]'); if (b) setBand(b.dataset.b); });
-document.getElementById('layerstrip').addEventListener('click', e => { const b = e.target.closest('[data-b]'); if (b) go({band: b.dataset.b, sub: '', type: st.type || 'all'}); });
-document.getElementById('typebar').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) go({type: b.dataset.t, sub: '', q: ''}); });
-out.addEventListener('click', e => {
-  const t = e.target.closest('.tile[data-t]'); if (t) { go({type: t.dataset.t, band: '', sub: '', q: ''}); return; }
-  const s = e.target.closest('[data-s]'); if (s) { st.sub = s.dataset.s; list(); return; }
-  if (e.target.closest('[data-clear="band"]')) setBand(st.band);
+typeSel.onchange = () => { st.type = typeSel.value; st.sub = ''; st.open = ''; render(); };
+subSel.onchange = () => { st.sub = subSel.value; st.open = ''; render(); };
+q.oninput = () => { st.q = q.value.trim().toLowerCase(); st.open = ''; render(); };
+document.getElementById('skin').addEventListener('click', e => {
+  const b = e.target.closest('.nm'); if (b) { st.open = st.open === b.dataset.k ? '' : b.dataset.k; render(); return; }
+  if (e.target.closest('[data-close]')) { st.open = ''; render(); }
 });
-document.getElementById('home').onclick = () => go({type: '', band: '', sub: '', q: ''});
 document.getElementById('lecs').innerHTML = DATA.lectures.map(l => `<li>W${l.week}S${l.session} · ${esc(l.title)}</li>`).join('');
 
 const tb = document.getElementById('theme');
@@ -317,7 +173,7 @@ function applyTheme(t) { if (t) document.documentElement.dataset.theme = t; else
 let theme = ''; try { theme = localStorage.getItem('dl-theme') || ''; } catch (e) {}
 applyTheme(theme);
 tb.onclick = () => { theme = tb.textContent === 'Dark mode' ? 'dark' : 'light'; try { localStorage.setItem('dl-theme', theme); } catch (e) {} applyTheme(theme); };
-readHash(); render();
+render();
 </script>
 </body>
 </html>
